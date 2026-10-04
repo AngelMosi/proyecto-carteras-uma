@@ -1,0 +1,40 @@
+FUENTES OFICIALES - PROYECTO CARTERAS HIPOTECARIAS UMA
+Equipo: Angel Monsiváis Lara, Daniela Ochoa Romero, Diego Emiliano Sixtos Genis, Daniel Jimenez Cortes
+Fecha de descarga principal: 02 de octubre de 2026
+
+====================================================
+1. SALARIO MÍNIMO
+====================================================
+Institución: Comisión Nacional de los Salarios Mínimos (CONASAMI)
+Página principal de tablas:
+https://www.gob.mx/conasami/documentos/tabla-de-salarios-minimos-generales-y-profesionales-por-areas-geograficas
+
+Archivos descargados:
+- Tablas de salarios mínimos vigentes 2015 a 2026 (PDFs oficiales)
+Ubicación en el repositorio: data/external/fuentes_oficiales/salarios_minimos/
+
+====================================================
+2. UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA)
+====================================================
+Institución: Instituto Nacional de Estadística y Geografía (INEGI)
+
+Página oficial de valores históricos:
+https://www.inegi.org.mx/temas/uma/
+
+Comunicado de prensa UMA 2026:
+https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf
+
+Archivos descargados / generados:
+- INEGI_tabla_historica_UMA_2016_2026.pdf   → Impresión a PDF de la página oficial de INEGI
+- INEGI_comunicado_UMA_2026.pdf             → Comunicado de prensa oficial (8 enero 2026)
+- Tabla_UMA.xlsx                            → Tabla de valores diarios, mensuales y anuales 2016-2026 
+                                              (elaborada a partir de la página oficial de INEGI)
+
+Ubicación en el repositorio: data/external/fuentes_oficiales/uma/
+
+====================================================
+NOTAS
+====================================================
+- Todos los valores de salario mínimo corresponden a la Zona del Salario Mínimo General (antes "Resto del país").
+- La UMA entra en vigor el 1 de febrero de cada año.
+- El salario mínimo entra en vigor el 1 de enero de cada año (excepto ajustes extraordinarios como el de diciembre 2017).
