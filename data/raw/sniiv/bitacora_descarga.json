@@ -1,0 +1,386 @@
+{
+ "fuente": "SNIIV, SEDATU. API CuboAPI/GetFOVISSSTE",
+ "documentacion": "https://sniiv.sedatu.gob.mx/Reporte/Datos_abiertos",
+ "fecha_descarga_utc": "2026-11-17T21:17:21+00:00",
+ "hilos": 8,
+ "segundos": 3.02,
+ "consultas": 42,
+ "consultas_con_error": 0,
+ "reintentos": 0,
+ "calidad": {
+  "perfil": {
+   "filas": 1264,
+   "acciones": 45971,
+   "monto": 28530039202.879997,
+   "anios": [
+    2015,
+    2026
+   ],
+   "filas_duplicadas": 0,
+   "acciones_no_disponible_pct": 20.24,
+   "filas_monto_cero": 44
+  },
+  "esquema": {
+   "filas": 1200,
+   "acciones": 45971,
+   "monto": 28530039202.88,
+   "anios": [
+    2015,
+    2026
+   ],
+   "filas_duplicadas": 0,
+   "acciones_no_disponible_pct": 18.12,
+   "filas_monto_cero": 44
+  },
+  "producto": {
+   "filas": 1222,
+   "acciones": 45971,
+   "monto": 28530039202.879997,
+   "anios": [
+    2015,
+    2026
+   ],
+   "filas_duplicadas": 0,
+   "acciones_no_disponible_pct": 0.0,
+   "filas_monto_cero": 42
+  }
+ },
+ "detalle": [
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2013,2013/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 0,
+   "segundos": 0.444,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2014,2014/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 0,
+   "segundos": 0.375,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2015,2015/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 126,
+   "segundos": 0.552,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2016,2016/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 127,
+   "segundos": 0.561,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2017,2017/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 123,
+   "segundos": 0.578,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2018,2018/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 99,
+   "segundos": 0.562,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2019,2019/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 97,
+   "segundos": 0.617,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2020,2020/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 104,
+   "segundos": 0.54,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2021,2021/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 106,
+   "segundos": 0.556,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2022,2022/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 114,
+   "segundos": 0.587,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2023,2023/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 99,
+   "segundos": 0.498,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2024,2024/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 109,
+   "segundos": 0.552,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2025,2025/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 90,
+   "segundos": 0.498,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2026,2026/09/000/anio,genero,rango_edad,rango_salarial,valor_vivienda",
+   "ok": true,
+   "registros": 70,
+   "segundos": 0.503,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2013,2013/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 0,
+   "segundos": 1.45,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2014,2014/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 0,
+   "segundos": 0.408,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2015,2015/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 139,
+   "segundos": 0.597,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2016,2016/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 139,
+   "segundos": 0.568,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2017,2017/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 116,
+   "segundos": 0.504,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2018,2018/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 93,
+   "segundos": 0.527,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2019,2019/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 95,
+   "segundos": 0.51,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2020,2020/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 110,
+   "segundos": 0.504,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2021,2021/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 94,
+   "segundos": 0.454,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2022,2022/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 93,
+   "segundos": 0.42,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2023,2023/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 88,
+   "segundos": 0.495,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2024,2024/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 88,
+   "segundos": 0.494,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2025,2025/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 84,
+   "segundos": 0.436,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2026,2026/09/000/anio,esquema,genero,rango_edad,rango_salarial",
+   "ok": true,
+   "registros": 61,
+   "segundos": 0.392,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2013,2013/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 0,
+   "segundos": 0.393,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2014,2014/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 0,
+   "segundos": 0.411,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2015,2015/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 85,
+   "segundos": 0.51,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2016,2016/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 155,
+   "segundos": 0.61,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2017,2017/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 136,
+   "segundos": 0.642,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2018,2018/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 116,
+   "segundos": 0.51,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2019,2019/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 107,
+   "segundos": 0.559,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2020,2020/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 121,
+   "segundos": 0.576,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2021,2021/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 103,
+   "segundos": 0.459,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2022,2022/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 88,
+   "segundos": 0.487,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2023,2023/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 87,
+   "segundos": 0.495,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2024,2024/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 88,
+   "segundos": 0.524,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2025,2025/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 85,
+   "segundos": 0.459,
+   "intentos": 1,
+   "error": null
+  },
+  {
+   "url": "https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/2026,2026/09/000/anio,mes,esquema,modalidad,linea_credito",
+   "ok": true,
+   "registros": 51,
+   "segundos": 0.45,
+   "intentos": 1,
+   "error": null
+  }
+ ]
+}

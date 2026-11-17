@@ -1,30 +1,30 @@
 {
   "modelo_elegido": "XGBoost",
-  "umbral": 0.3151376470303371,
+  "umbral": 0.35954786603042743,
   "criterio_umbral": "maximiza F2 en validación cruzada",
   "objetivo": "llegar a 6 o más mensualidades vencidas en los 12 meses siguientes (oct. 2025 a oct. 2026)",
   "metricas_prueba": {
-    "auc_roc": 0.9497,
-    "auc_cv": 0.9322,
-    "auc_pr": 0.8542,
-    "ks": 0.8452,
-    "brier": 0.0088,
-    "recall": 0.8248,
-    "precision": 0.8248,
-    "f2": 0.8248,
-    "senalados_pct": 3.3293,
-    "segundos": 17.8951
+    "auc_roc": 0.9505,
+    "auc_cv": 0.9454,
+    "auc_pr": 0.8461,
+    "ks": 0.8353,
+    "brier": 0.0109,
+    "recall": 0.8052,
+    "precision": 0.8552,
+    "f2": 0.8147,
+    "senalados_pct": 3.7497,
+    "segundos": 23.0053
   },
   "regla_mecanica_prueba": {
-    "auc_roc": 0.9342,
+    "auc_roc": 0.9246,
     "auc_cv": NaN,
-    "auc_pr": 0.631,
-    "ks": 0.8446,
+    "auc_pr": 0.6194,
+    "ks": 0.833,
     "brier": NaN,
-    "recall": 0.8358,
-    "precision": 0.8179,
-    "f2": 0.8321,
-    "senalados_pct": 3.4022,
+    "recall": 0.8279,
+    "precision": 0.8095,
+    "f2": 0.8242,
+    "senalados_pct": 4.0729,
     "segundos": 0.0
   },
   "hiperparametros": {
@@ -35,15 +35,15 @@
       "max_depth": "8"
     },
     "XGBoost": {
-      "max_depth": "5",
+      "max_depth": "3",
       "n_estimators": "200"
     },
     "Red neuronal (MLP)": {
-      "alpha": "0.001",
-      "hidden_layer_sizes": "(32,)"
+      "alpha": "0.1",
+      "hidden_layer_sizes": "(64, 32)"
     }
   },
-  "n_entrenamiento": 24689,
-  "n_prueba": 8230,
+  "n_entrenamiento": 23200,
+  "n_prueba": 7734,
   "semilla": 801
 }

@@ -1,0 +1,1265 @@
+cve_ent,anio,sexo,grupo_edad,rango_salarial,valor_vivienda,acciones,monto
+09,2015,Hombre,No disponible,2.6 o menos,No disponible,225,0.0
+09,2015,Hombre,No disponible,2.61 a 4.00,No disponible,855,0.0
+09,2015,Hombre,No disponible,4.01 a 6.00,No disponible,339,0.0
+09,2015,Hombre,No disponible,6.01 a 9.00,No disponible,355,0.0
+09,2015,Hombre,No disponible,9.01 a 12.00,No disponible,103,0.0
+09,2015,Hombre,No disponible,Más de 12,No disponible,6,0.0
+09,2015,Hombre,29 o menos,2.6 o menos,Tradicional,1,374893.28
+09,2015,Hombre,29 o menos,2.61 a 4.00,Popular,1,420600.0
+09,2015,Hombre,29 o menos,2.61 a 4.00,Tradicional,27,12664829.94
+09,2015,Hombre,29 o menos,2.61 a 4.00,Media,30,11172599.22
+09,2015,Hombre,29 o menos,4.01 a 6.00,Tradicional,19,10790457.24
+09,2015,Hombre,29 o menos,4.01 a 6.00,Media,26,13843476.29
+09,2015,Hombre,29 o menos,4.01 a 6.00,Residencial,3,386739.38
+09,2015,Hombre,29 o menos,6.01 a 9.00,Tradicional,5,3211000.0
+09,2015,Hombre,29 o menos,6.01 a 9.00,Media,105,93120478.78
+09,2015,Hombre,29 o menos,6.01 a 9.00,Residencial,4,3225689.6
+09,2015,Hombre,29 o menos,9.01 a 12.00,Media,23,21393227.46
+09,2015,Hombre,29 o menos,9.01 a 12.00,Residencial,2,632033.94
+09,2015,Hombre,30 a 59,2.6 o menos,Popular,4,1286730.46
+09,2015,Hombre,30 a 59,2.6 o menos,Tradicional,4,1268082.64
+09,2015,Hombre,30 a 59,2.6 o menos,Media,13,4686207.13
+09,2015,Hombre,30 a 59,2.61 a 4.00,Popular,1,418000.0
+09,2015,Hombre,30 a 59,2.61 a 4.00,Tradicional,125,59774652.86
+09,2015,Hombre,30 a 59,2.61 a 4.00,Media,219,93088568.84
+09,2015,Hombre,30 a 59,2.61 a 4.00,Residencial,21,5736091.32
+09,2015,Hombre,30 a 59,2.61 a 4.00,Residencial plus,2,969368.72
+09,2015,Hombre,30 a 59,4.01 a 6.00,Tradicional,72,41895193.32
+09,2015,Hombre,30 a 59,4.01 a 6.00,Media,190,114146123.67
+09,2015,Hombre,30 a 59,4.01 a 6.00,Residencial,32,11103572.47
+09,2015,Hombre,30 a 59,4.01 a 6.00,Residencial plus,4,1278552.62
+09,2015,Hombre,30 a 59,6.01 a 9.00,Tradicional,23,12854161.23
+09,2015,Hombre,30 a 59,6.01 a 9.00,Media,697,615476519.63
+09,2015,Hombre,30 a 59,6.01 a 9.00,Residencial,109,76046427.53
+09,2015,Hombre,30 a 59,6.01 a 9.00,Residencial plus,25,10053902.88
+09,2015,Hombre,30 a 59,9.01 a 12.00,Popular,1,259489.0
+09,2015,Hombre,30 a 59,9.01 a 12.00,Tradicional,5,2994244.75
+09,2015,Hombre,30 a 59,9.01 a 12.00,Media,303,288406262.73
+09,2015,Hombre,30 a 59,9.01 a 12.00,Residencial,117,81283533.61
+09,2015,Hombre,30 a 59,9.01 a 12.00,Residencial plus,40,23669539.46
+09,2015,Hombre,30 a 59,Más de 12,Media,14,14747768.52
+09,2015,Hombre,30 a 59,Más de 12,Residencial,9,5181064.48
+09,2015,Hombre,60 o más,2.6 o menos,Media,2,550014.2
+09,2015,Hombre,60 o más,2.6 o menos,Residencial,1,198857.91
+09,2015,Hombre,60 o más,2.6 o menos,Residencial plus,1,429185.28
+09,2015,Hombre,60 o más,2.61 a 4.00,Tradicional,9,4763724.71
+09,2015,Hombre,60 o más,2.61 a 4.00,Media,3,899940.26
+09,2015,Hombre,60 o más,4.01 a 6.00,Tradicional,5,2928508.59
+09,2015,Hombre,60 o más,4.01 a 6.00,Media,15,9295335.88
+09,2015,Hombre,60 o más,4.01 a 6.00,Residencial,1,813835.31
+09,2015,Hombre,60 o más,6.01 a 9.00,Popular,1,319815.03
+09,2015,Hombre,60 o más,6.01 a 9.00,Tradicional,2,738320.85
+09,2015,Hombre,60 o más,6.01 a 9.00,Media,45,41428794.63
+09,2015,Hombre,60 o más,6.01 a 9.00,Residencial,11,9460980.82
+09,2015,Hombre,60 o más,6.01 a 9.00,Residencial plus,2,1909394.88
+09,2015,Hombre,60 o más,9.01 a 12.00,Tradicional,2,911084.56
+09,2015,Hombre,60 o más,9.01 a 12.00,Media,49,44979666.38
+09,2015,Hombre,60 o más,9.01 a 12.00,Residencial,27,25953032.53
+09,2015,Hombre,60 o más,9.01 a 12.00,Residencial plus,6,3643646.67
+09,2015,Hombre,60 o más,Más de 12,Media,10,9226023.2
+09,2015,Hombre,60 o más,Más de 12,Residencial,3,2767729.81
+09,2015,Hombre,60 o más,Más de 12,Residencial plus,2,1229380.0
+09,2015,Mujer,No disponible,2.6 o menos,No disponible,271,0.0
+09,2015,Mujer,No disponible,2.61 a 4.00,No disponible,931,0.0
+09,2015,Mujer,No disponible,4.01 a 6.00,No disponible,449,0.0
+09,2015,Mujer,No disponible,6.01 a 9.00,No disponible,302,0.0
+09,2015,Mujer,No disponible,9.01 a 12.00,No disponible,110,0.0
+09,2015,Mujer,No disponible,Más de 12,No disponible,7,0.0
+09,2015,Mujer,29 o menos,2.6 o menos,Tradicional,1,355131.94
+09,2015,Mujer,29 o menos,2.6 o menos,Media,2,791913.5
+09,2015,Mujer,29 o menos,2.6 o menos,Residencial,1,391635.38
+09,2015,Mujer,29 o menos,2.61 a 4.00,Tradicional,39,18553055.78
+09,2015,Mujer,29 o menos,2.61 a 4.00,Media,49,21384177.38
+09,2015,Mujer,29 o menos,2.61 a 4.00,Residencial,6,2391025.85
+09,2015,Mujer,29 o menos,4.01 a 6.00,Tradicional,22,13721179.63
+09,2015,Mujer,29 o menos,4.01 a 6.00,Media,36,19935197.44
+09,2015,Mujer,29 o menos,4.01 a 6.00,Residencial,3,1262167.85
+09,2015,Mujer,29 o menos,6.01 a 9.00,Tradicional,3,2098000.0
+09,2015,Mujer,29 o menos,6.01 a 9.00,Media,96,80612175.85
+09,2015,Mujer,29 o menos,6.01 a 9.00,Residencial,8,6380256.18
+09,2015,Mujer,29 o menos,6.01 a 9.00,Residencial plus,1,258627.44
+09,2015,Mujer,29 o menos,9.01 a 12.00,Tradicional,1,574000.0
+09,2015,Mujer,29 o menos,9.01 a 12.00,Media,40,36140754.93
+09,2015,Mujer,29 o menos,9.01 a 12.00,Residencial,6,5259898.85
+09,2015,Mujer,30 a 59,2.6 o menos,Económica,1,197367.73
+09,2015,Mujer,30 a 59,2.6 o menos,Popular,4,1589087.72
+09,2015,Mujer,30 a 59,2.6 o menos,Tradicional,17,6598496.2
+09,2015,Mujer,30 a 59,2.6 o menos,Media,24,8620622.98
+09,2015,Mujer,30 a 59,2.61 a 4.00,Económica,1,240680.0
+09,2015,Mujer,30 a 59,2.61 a 4.00,Popular,7,2832115.07
+09,2015,Mujer,30 a 59,2.61 a 4.00,Tradicional,188,92893562.79
+09,2015,Mujer,30 a 59,2.61 a 4.00,Media,238,107482024.08
+09,2015,Mujer,30 a 59,2.61 a 4.00,Residencial,36,14820631.09
+09,2015,Mujer,30 a 59,4.01 a 6.00,Económica,1,230759.64
+09,2015,Mujer,30 a 59,4.01 a 6.00,Popular,2,592265.05
+09,2015,Mujer,30 a 59,4.01 a 6.00,Tradicional,122,73967261.53
+09,2015,Mujer,30 a 59,4.01 a 6.00,Media,285,178783003.78
+09,2015,Mujer,30 a 59,4.01 a 6.00,Residencial,44,19247224.4
+09,2015,Mujer,30 a 59,4.01 a 6.00,Residencial plus,3,1419892.35
+09,2015,Mujer,30 a 59,6.01 a 9.00,Tradicional,24,14434960.89
+09,2015,Mujer,30 a 59,6.01 a 9.00,Media,827,723674462.25
+09,2015,Mujer,30 a 59,6.01 a 9.00,Residencial,91,67864897.19
+09,2015,Mujer,30 a 59,6.01 a 9.00,Residencial plus,14,6921851.86
+09,2015,Mujer,30 a 59,9.01 a 12.00,Popular,1,404000.0
+09,2015,Mujer,30 a 59,9.01 a 12.00,Tradicional,4,2073064.76
+09,2015,Mujer,30 a 59,9.01 a 12.00,Media,370,361970730.69
+09,2015,Mujer,30 a 59,9.01 a 12.00,Residencial,161,113084494.96
+09,2015,Mujer,30 a 59,9.01 a 12.00,Residencial plus,20,12923645.04
+09,2015,Mujer,30 a 59,Más de 12,Media,12,10945210.52
+09,2015,Mujer,30 a 59,Más de 12,Residencial,7,6314968.05
+09,2015,Mujer,30 a 59,Más de 12,Residencial plus,4,1744962.3
+09,2015,Mujer,60 o más,2.6 o menos,Tradicional,1,438314.78
+09,2015,Mujer,60 o más,2.6 o menos,Media,1,98203.63
+09,2015,Mujer,60 o más,2.61 a 4.00,Tradicional,7,3332745.52
+09,2015,Mujer,60 o más,2.61 a 4.00,Media,7,3080627.93
+09,2015,Mujer,60 o más,4.01 a 6.00,Popular,1,248995.0
+09,2015,Mujer,60 o más,4.01 a 6.00,Tradicional,8,4500947.69
+09,2015,Mujer,60 o más,4.01 a 6.00,Media,7,4536778.79
+09,2015,Mujer,60 o más,6.01 a 9.00,Tradicional,4,1944258.6
+09,2015,Mujer,60 o más,6.01 a 9.00,Media,31,27103652.64
+09,2015,Mujer,60 o más,6.01 a 9.00,Residencial,6,5060775.48
+09,2015,Mujer,60 o más,6.01 a 9.00,Residencial plus,1,1088464.25
+09,2015,Mujer,60 o más,9.01 a 12.00,Tradicional,2,660609.87
+09,2015,Mujer,60 o más,9.01 a 12.00,Media,28,26138369.72
+09,2015,Mujer,60 o más,9.01 a 12.00,Residencial,20,15964770.51
+09,2015,Mujer,60 o más,9.01 a 12.00,Residencial plus,7,5098859.2
+09,2015,Mujer,60 o más,Más de 12,Residencial,1,530386.94
+09,2016,Mujer,30 a 59,4.01 a 6.00,Residencial,29,14137128.18
+09,2016,Mujer,No disponible,2.6 o menos,No disponible,307,0.0
+09,2016,Hombre,29 o menos,9.01 a 12.00,Residencial,2,2050749.76
+09,2016,Hombre,60 o más,2.61 a 4.00,Residencial,2,694879.63
+09,2016,Hombre,29 o menos,6.01 a 9.00,Tradicional,5,3645000.0
+09,2016,Mujer,30 a 59,4.01 a 6.00,Residencial plus,1,838673.31
+09,2016,Hombre,No disponible,2.61 a 4.00,No disponible,971,0.0
+09,2016,Mujer,30 a 59,9.01 a 12.00,Media,378,385114888.68
+09,2016,Hombre,30 a 59,6.01 a 9.00,Residencial,91,68680658.36
+09,2016,Mujer,30 a 59,2.6 o menos,Tradicional,10,3952592.66
+09,2016,Mujer,30 a 59,2.61 a 4.00,Residencial,27,11640783.75
+09,2016,Mujer,No disponible,9.01 a 12.00,No disponible,140,0.0
+09,2016,Hombre,29 o menos,2.61 a 4.00,Tradicional,19,9555738.16
+09,2016,Hombre,30 a 59,Más de 12,Media,15,15336981.19
+09,2016,Hombre,60 o más,9.01 a 12.00,Residencial,24,25351300.88
+09,2016,Mujer,30 a 59,4.01 a 6.00,Media,301,192794951.59
+09,2016,Mujer,30 a 59,9.01 a 12.00,Residencial,102,78109658.75
+09,2016,Mujer,30 a 59,Más de 12,Residencial plus,2,1101968.38
+09,2016,Hombre,60 o más,2.6 o menos,Tradicional,1,453636.09
+09,2016,Hombre,29 o menos,6.01 a 9.00,Residencial,4,4110131.57
+09,2016,Mujer,30 a 59,6.01 a 9.00,Media,785,704485860.29
+09,2016,Hombre,No disponible,9.01 a 12.00,No disponible,117,0.0
+09,2016,Mujer,No disponible,2.61 a 4.00,No disponible,987,0.0
+09,2016,Hombre,29 o menos,6.01 a 9.00,Residencial plus,1,238993.25
+09,2016,Mujer,No disponible,4.01 a 6.00,No disponible,499,0.0
+09,2016,Hombre,No disponible,4.01 a 6.00,No disponible,352,0.0
+09,2016,Hombre,30 a 59,4.01 a 6.00,Popular,1,303647.0
+09,2016,Hombre,60 o más,4.01 a 6.00,Residencial,3,975152.04
+09,2016,Hombre,60 o más,6.01 a 9.00,Media,46,45414118.73
+09,2016,Mujer,60 o más,9.01 a 12.00,Residencial plus,2,1798571.84
+09,2016,Hombre,60 o más,Más de 12,Media,2,2110064.31
+09,2016,Mujer,60 o más,9.01 a 12.00,Residencial,15,16400928.77
+09,2016,Mujer,30 a 59,6.01 a 9.00,Tradicional,25,16056652.48
+09,2016,Mujer,30 a 59,Más de 12,Media,14,13233773.75
+09,2016,Mujer,30 a 59,2.6 o menos,Residencial,2,527800.82
+09,2016,Hombre,60 o más,6.01 a 9.00,Tradicional,2,854145.06
+09,2016,Mujer,29 o menos,2.6 o menos,Media,1,376107.59
+09,2016,Hombre,30 a 59,4.01 a 6.00,Residencial plus,3,998237.21
+09,2016,Mujer,No disponible,6.01 a 9.00,No disponible,353,0.0
+09,2016,Mujer,60 o más,9.01 a 12.00,Media,38,39108486.63
+09,2016,Mujer,30 a 59,2.61 a 4.00,Popular,4,1658885.04
+09,2016,Mujer,29 o menos,4.01 a 6.00,Tradicional,32,18605150.82
+09,2016,Hombre,29 o menos,2.61 a 4.00,Residencial,5,1396202.98
+09,2016,Mujer,30 a 59,6.01 a 9.00,Residencial plus,15,6646706.88
+09,2016,Hombre,60 o más,4.01 a 6.00,Tradicional,5,2139250.73
+09,2016,Hombre,60 o más,9.01 a 12.00,Residencial plus,8,4565715.73
+09,2016,Hombre,30 a 59,9.01 a 12.00,Residencial,93,77073871.79
+09,2016,Mujer,29 o menos,2.61 a 4.00,Tradicional,54,26358195.09
+09,2016,Hombre,No disponible,2.6 o menos,No disponible,240,0.0
+09,2016,Hombre,60 o más,2.61 a 4.00,Media,11,4934227.1
+09,2016,Hombre,30 a 59,2.61 a 4.00,Residencial,33,12344108.48
+09,2016,Mujer,29 o menos,2.61 a 4.00,Media,47,17794728.25
+09,2016,Hombre,30 a 59,9.01 a 12.00,Popular,1,442299.0
+09,2016,Mujer,30 a 59,2.6 o menos,Popular,4,1572770.69
+09,2016,Hombre,30 a 59,2.6 o menos,Media,9,3882638.01
+09,2016,Hombre,29 o menos,2.61 a 4.00,Popular,2,848332.16
+09,2016,Hombre,29 o menos,4.01 a 6.00,Tradicional,8,4768504.13
+09,2016,Hombre,29 o menos,4.01 a 6.00,Media,29,17201437.13
+09,2016,Hombre,29 o menos,2.6 o menos,Tradicional,1,395101.47
+09,2016,Mujer,29 o menos,6.01 a 9.00,Residencial,13,9890987.04
+09,2016,Hombre,30 a 59,9.01 a 12.00,Media,281,276898506.53
+09,2016,Hombre,No disponible,6.01 a 9.00,No disponible,400,0.0
+09,2016,Mujer,29 o menos,2.61 a 4.00,Residencial,4,999839.47
+09,2016,Mujer,60 o más,6.01 a 9.00,Media,31,25933417.63
+09,2016,Hombre,29 o menos,4.01 a 6.00,Residencial,1,163355.75
+09,2016,Mujer,60 o más,6.01 a 9.00,Residencial,6,6419922.76
+09,2016,Hombre,30 a 59,4.01 a 6.00,Media,174,111717875.13
+09,2016,Hombre,29 o menos,6.01 a 9.00,Media,74,67160672.77
+09,2016,Hombre,30 a 59,4.01 a 6.00,Tradicional,66,40072188.97
+09,2016,Mujer,60 o más,2.6 o menos,Tradicional,1,413297.63
+09,2016,Hombre,29 o menos,2.6 o menos,Media,3,1229197.88
+09,2016,Hombre,30 a 59,6.01 a 9.00,Residencial plus,15,5494471.39
+09,2016,Hombre,60 o más,Más de 12,Residencial plus,1,602868.94
+09,2016,Hombre,60 o más,2.61 a 4.00,Tradicional,7,3776713.68
+09,2016,Mujer,30 a 59,4.01 a 6.00,Tradicional,104,65099586.8
+09,2016,Mujer,30 a 59,9.01 a 12.00,Residencial plus,20,14712492.25
+09,2016,Mujer,60 o más,4.01 a 6.00,Media,14,8765483.74
+09,2016,Hombre,30 a 59,4.01 a 6.00,Residencial,30,13275085.3
+09,2016,Mujer,60 o más,2.61 a 4.00,Residencial,2,1073952.0
+09,2016,Mujer,No disponible,Más de 12,No disponible,2,0.0
+09,2016,Mujer,29 o menos,2.6 o menos,Tradicional,4,1589024.56
+09,2016,Hombre,30 a 59,2.61 a 4.00,Tradicional,129,65166190.21
+09,2016,Hombre,60 o más,6.01 a 9.00,Residencial plus,2,600156.25
+09,2016,Hombre,No disponible,Más de 12,No disponible,5,0.0
+09,2016,Hombre,29 o menos,9.01 a 12.00,Residencial plus,1,43531.26
+09,2016,Mujer,29 o menos,4.01 a 6.00,Media,39,24165650.82
+09,2016,Mujer,60 o más,2.61 a 4.00,Media,10,5354939.63
+09,2016,Mujer,30 a 59,2.6 o menos,Media,14,5537471.38
+09,2016,Hombre,60 o más,2.61 a 4.00,Residencial plus,1,338852.34
+09,2016,Mujer,60 o más,6.01 a 9.00,Tradicional,3,1035668.22
+09,2016,Mujer,29 o menos,6.01 a 9.00,Media,86,75895262.88
+09,2016,Hombre,60 o más,2.6 o menos,Media,1,220271.42
+09,2016,Mujer,30 a 59,2.61 a 4.00,Residencial plus,1,33616.41
+09,2016,Hombre,30 a 59,2.6 o menos,Popular,1,358000.0
+09,2016,Mujer,30 a 59,2.61 a 4.00,Media,270,124712298.59
+09,2016,Mujer,30 a 59,6.01 a 9.00,Residencial,117,82541999.46
+09,2016,Mujer,30 a 59,6.01 a 9.00,Popular,2,736648.59
+09,2016,Mujer,29 o menos,6.01 a 9.00,Tradicional,7,4477000.0
+09,2016,Mujer,60 o más,4.01 a 6.00,Tradicional,4,2164105.78
+09,2016,Hombre,29 o menos,9.01 a 12.00,Media,24,21574695.05
+09,2016,Hombre,30 a 59,2.6 o menos,Tradicional,11,4189022.03
+09,2016,Mujer,30 a 59,9.01 a 12.00,Tradicional,7,3707556.36
+09,2016,Hombre,60 o más,6.01 a 9.00,Residencial,8,7486791.22
+09,2016,Mujer,60 o más,2.61 a 4.00,Económica,1,209960.0
+09,2016,Mujer,60 o más,9.01 a 12.00,Tradicional,2,972197.62
+09,2016,Hombre,30 a 59,6.01 a 9.00,Media,593,535501378.24
+09,2016,Hombre,60 o más,4.01 a 6.00,Media,13,8578317.03
+09,2016,Hombre,60 o más,9.01 a 12.00,Media,66,69583846.75
+09,2016,Mujer,30 a 59,2.61 a 4.00,Tradicional,199,103384880.45
+09,2016,Hombre,30 a 59,2.61 a 4.00,Media,202,93067527.99
+09,2016,Hombre,30 a 59,2.6 o menos,Residencial,1,84864.93
+09,2016,Hombre,60 o más,4.01 a 6.00,Residencial plus,2,726286.63
+09,2016,Mujer,60 o más,2.6 o menos,Media,1,318713.91
+09,2016,Mujer,60 o más,2.61 a 4.00,Tradicional,6,3333732.18
+09,2016,Hombre,30 a 59,Más de 12,Residencial plus,3,2564943.81
+09,2016,Hombre,30 a 59,2.61 a 4.00,Popular,4,1649927.56
+09,2016,Mujer,60 o más,2.6 o menos,Residencial,1,370426.13
+09,2016,Hombre,30 a 59,9.01 a 12.00,Tradicional,5,3423408.44
+09,2016,Hombre,60 o más,9.01 a 12.00,Tradicional,1,486098.81
+09,2016,Hombre,30 a 59,9.01 a 12.00,Residencial plus,46,24322396.31
+09,2016,Mujer,29 o menos,2.61 a 4.00,Popular,1,438000.0
+09,2016,Hombre,60 o más,Más de 12,Residencial,1,1424711.88
+09,2016,Hombre,30 a 59,6.01 a 9.00,Tradicional,17,10714250.78
+09,2016,Mujer,30 a 59,Más de 12,Residencial,4,2951444.01
+09,2016,Mujer,29 o menos,9.01 a 12.00,Media,28,26477569.82
+09,2016,Hombre,30 a 59,Más de 12,Residencial,8,5179345.17
+09,2016,Hombre,29 o menos,2.61 a 4.00,Media,39,13289896.99
+09,2017,Hombre,29 o menos,2.6 o menos,No disponible,1,0.0
+09,2017,Hombre,29 o menos,2.6 o menos,Tradicional,2,792971.75
+09,2017,Hombre,29 o menos,2.61 a 4.00,No disponible,13,0.0
+09,2017,Hombre,29 o menos,2.61 a 4.00,Popular,1,434766.72
+09,2017,Hombre,29 o menos,2.61 a 4.00,Tradicional,17,7718577.46
+09,2017,Hombre,29 o menos,2.61 a 4.00,Media,20,8221400.92
+09,2017,Hombre,29 o menos,2.61 a 4.00,Residencial,3,497154.87
+09,2017,Hombre,29 o menos,4.01 a 6.00,No disponible,2,0.0
+09,2017,Hombre,29 o menos,4.01 a 6.00,Tradicional,8,5028112.85
+09,2017,Hombre,29 o menos,4.01 a 6.00,Media,12,4835058.32
+09,2017,Hombre,29 o menos,4.01 a 6.00,Residencial,4,1985007.93
+09,2017,Hombre,29 o menos,6.01 a 9.00,No disponible,5,0.0
+09,2017,Hombre,29 o menos,6.01 a 9.00,Tradicional,6,4328000.0
+09,2017,Hombre,29 o menos,6.01 a 9.00,Media,63,55069180.19
+09,2017,Hombre,29 o menos,6.01 a 9.00,Residencial,2,400255.31
+09,2017,Hombre,29 o menos,6.01 a 9.00,Residencial plus,1,255798.09
+09,2017,Hombre,29 o menos,9.01 a 12.00,Media,14,14716245.34
+09,2017,Hombre,29 o menos,9.01 a 12.00,Residencial,4,2105294.57
+09,2017,Hombre,29 o menos,9.01 a 12.00,Residencial plus,1,357487.22
+09,2017,Hombre,30 a 59,2.6 o menos,No disponible,25,0.0
+09,2017,Hombre,30 a 59,2.6 o menos,Tradicional,5,1947249.81
+09,2017,Hombre,30 a 59,2.6 o menos,Media,11,3370578.71
+09,2017,Hombre,30 a 59,2.6 o menos,Residencial,1,423017.41
+09,2017,Hombre,30 a 59,2.61 a 4.00,No disponible,192,0.0
+09,2017,Hombre,30 a 59,2.61 a 4.00,Económica,2,417817.37
+09,2017,Hombre,30 a 59,2.61 a 4.00,Popular,2,911000.0
+09,2017,Hombre,30 a 59,2.61 a 4.00,Tradicional,74,39399686.56
+09,2017,Hombre,30 a 59,2.61 a 4.00,Media,142,67764132.58
+09,2017,Hombre,30 a 59,2.61 a 4.00,Residencial,23,6853883.27
+09,2017,Hombre,30 a 59,2.61 a 4.00,Residencial plus,3,746301.1
+09,2017,Hombre,30 a 59,4.01 a 6.00,No disponible,75,0.0
+09,2017,Hombre,30 a 59,4.01 a 6.00,Tradicional,46,30116706.45
+09,2017,Hombre,30 a 59,4.01 a 6.00,Media,139,87292917.83
+09,2017,Hombre,30 a 59,4.01 a 6.00,Residencial,33,16239598.96
+09,2017,Hombre,30 a 59,4.01 a 6.00,Residencial plus,4,831627.89
+09,2017,Hombre,30 a 59,6.01 a 9.00,No disponible,82,0.0
+09,2017,Hombre,30 a 59,6.01 a 9.00,Tradicional,13,9306338.88
+09,2017,Hombre,30 a 59,6.01 a 9.00,Media,392,366289134.4
+09,2017,Hombre,30 a 59,6.01 a 9.00,Residencial,91,59521049.82
+09,2017,Hombre,30 a 59,6.01 a 9.00,Residencial plus,36,20281826.1
+09,2017,Hombre,30 a 59,9.01 a 12.00,No disponible,30,0.0
+09,2017,Hombre,30 a 59,9.01 a 12.00,Tradicional,1,769000.0
+09,2017,Hombre,30 a 59,9.01 a 12.00,Media,207,213446105.36
+09,2017,Hombre,30 a 59,9.01 a 12.00,Residencial,99,74282755.58
+09,2017,Hombre,30 a 59,9.01 a 12.00,Residencial plus,34,18929326.24
+09,2017,Hombre,60 o más,2.6 o menos,Tradicional,1,475282.25
+09,2017,Hombre,60 o más,2.6 o menos,Residencial plus,1,327074.94
+09,2017,Hombre,60 o más,2.61 a 4.00,Popular,1,201800.45
+09,2017,Hombre,60 o más,2.61 a 4.00,Tradicional,7,3941876.83
+09,2017,Hombre,60 o más,2.61 a 4.00,Media,5,2580586.01
+09,2017,Hombre,60 o más,2.61 a 4.00,Residencial,1,240742.27
+09,2017,Hombre,60 o más,4.01 a 6.00,No disponible,1,0.0
+09,2017,Hombre,60 o más,4.01 a 6.00,Tradicional,4,2306625.38
+09,2017,Hombre,60 o más,4.01 a 6.00,Media,7,5285729.63
+09,2017,Hombre,60 o más,4.01 a 6.00,Residencial,3,1341549.72
+09,2017,Hombre,60 o más,6.01 a 9.00,Media,29,27400013.98
+09,2017,Hombre,60 o más,6.01 a 9.00,Residencial,7,4944971.72
+09,2017,Hombre,60 o más,6.01 a 9.00,Residencial plus,8,5038860.98
+09,2017,Hombre,60 o más,9.01 a 12.00,Tradicional,2,1044155.56
+09,2017,Hombre,60 o más,9.01 a 12.00,Media,32,36793701.53
+09,2017,Hombre,60 o más,9.01 a 12.00,Residencial,34,36950714.12
+09,2017,Hombre,60 o más,9.01 a 12.00,Residencial plus,11,8993847.4
+09,2017,Mujer,29 o menos,2.6 o menos,No disponible,4,0.0
+09,2017,Mujer,29 o menos,2.6 o menos,Media,3,980042.53
+09,2017,Mujer,29 o menos,2.61 a 4.00,No disponible,20,0.0
+09,2017,Mujer,29 o menos,2.61 a 4.00,Popular,1,405539.5
+09,2017,Mujer,29 o menos,2.61 a 4.00,Tradicional,16,8196679.24
+09,2017,Mujer,29 o menos,2.61 a 4.00,Media,35,14332567.29
+09,2017,Mujer,29 o menos,2.61 a 4.00,Residencial,1,151717.45
+09,2017,Mujer,29 o menos,4.01 a 6.00,No disponible,3,0.0
+09,2017,Mujer,29 o menos,4.01 a 6.00,Tradicional,9,6003682.58
+09,2017,Mujer,29 o menos,4.01 a 6.00,Media,19,10785495.26
+09,2017,Mujer,29 o menos,6.01 a 9.00,No disponible,4,0.0
+09,2017,Mujer,29 o menos,6.01 a 9.00,Tradicional,2,1526000.0
+09,2017,Mujer,29 o menos,6.01 a 9.00,Media,39,34294800.05
+09,2017,Mujer,29 o menos,6.01 a 9.00,Residencial,6,3492816.69
+09,2017,Mujer,29 o menos,6.01 a 9.00,Residencial plus,1,248685.27
+09,2017,Mujer,29 o menos,9.01 a 12.00,Tradicional,1,654000.0
+09,2017,Mujer,29 o menos,9.01 a 12.00,Media,20,18365602.12
+09,2017,Mujer,29 o menos,9.01 a 12.00,Residencial,2,1418488.69
+09,2017,Mujer,30 a 59,2.6 o menos,No disponible,46,0.0
+09,2017,Mujer,30 a 59,2.6 o menos,Tradicional,12,4276256.92
+09,2017,Mujer,30 a 59,2.6 o menos,Media,16,6344393.57
+09,2017,Mujer,30 a 59,2.6 o menos,Residencial,2,549632.63
+09,2017,Mujer,30 a 59,2.61 a 4.00,No disponible,224,0.0
+09,2017,Mujer,30 a 59,2.61 a 4.00,Popular,2,831000.0
+09,2017,Mujer,30 a 59,2.61 a 4.00,Tradicional,144,74699380.1
+09,2017,Mujer,30 a 59,2.61 a 4.00,Media,225,105550096.96
+09,2017,Mujer,30 a 59,2.61 a 4.00,Residencial,28,10824560.57
+09,2017,Mujer,30 a 59,2.61 a 4.00,Residencial plus,1,646269.38
+09,2017,Mujer,30 a 59,4.01 a 6.00,No disponible,104,0.0
+09,2017,Mujer,30 a 59,4.01 a 6.00,Popular,3,753999.47
+09,2017,Mujer,30 a 59,4.01 a 6.00,Tradicional,89,58567155.11
+09,2017,Mujer,30 a 59,4.01 a 6.00,Media,221,131451244.11
+09,2017,Mujer,30 a 59,4.01 a 6.00,Residencial,45,18761262.8
+09,2017,Mujer,30 a 59,4.01 a 6.00,Residencial plus,3,776069.13
+09,2017,Mujer,30 a 59,6.01 a 9.00,No disponible,103,0.0
+09,2017,Mujer,30 a 59,6.01 a 9.00,Tradicional,17,11776923.22
+09,2017,Mujer,30 a 59,6.01 a 9.00,Media,485,448839077.13
+09,2017,Mujer,30 a 59,6.01 a 9.00,Residencial,123,88734247.68
+09,2017,Mujer,30 a 59,6.01 a 9.00,Residencial plus,12,7136120.94
+09,2017,Mujer,30 a 59,9.01 a 12.00,No disponible,35,0.0
+09,2017,Mujer,30 a 59,9.01 a 12.00,Tradicional,5,2798601.75
+09,2017,Mujer,30 a 59,9.01 a 12.00,Media,242,244069361.25
+09,2017,Mujer,30 a 59,9.01 a 12.00,Residencial,117,94172712.51
+09,2017,Mujer,30 a 59,9.01 a 12.00,Residencial plus,31,17047694.51
+09,2017,Mujer,60 o más,2.6 o menos,Tradicional,2,940896.28
+09,2017,Mujer,60 o más,2.6 o menos,Media,2,936624.72
+09,2017,Mujer,60 o más,2.61 a 4.00,Tradicional,9,5094056.32
+09,2017,Mujer,60 o más,2.61 a 4.00,Media,3,1755282.56
+09,2017,Mujer,60 o más,2.61 a 4.00,Residencial,2,1290000.0
+09,2017,Mujer,60 o más,4.01 a 6.00,Tradicional,5,3352349.19
+09,2017,Mujer,60 o más,4.01 a 6.00,Media,10,7224585.92
+09,2017,Mujer,60 o más,4.01 a 6.00,Residencial,2,1029218.66
+09,2017,Mujer,60 o más,6.01 a 9.00,No disponible,2,0.0
+09,2017,Mujer,60 o más,6.01 a 9.00,Tradicional,1,474432.44
+09,2017,Mujer,60 o más,6.01 a 9.00,Media,27,27621254.8
+09,2017,Mujer,60 o más,6.01 a 9.00,Residencial,11,8786661.29
+09,2017,Mujer,60 o más,6.01 a 9.00,Residencial plus,1,404432.5
+09,2017,Mujer,60 o más,9.01 a 12.00,Tradicional,1,369072.38
+09,2017,Mujer,60 o más,9.01 a 12.00,Media,24,26444828.49
+09,2017,Mujer,60 o más,9.01 a 12.00,Residencial,18,20644714.58
+09,2017,Mujer,60 o más,9.01 a 12.00,Residencial plus,2,2915379.26
+09,2018,Hombre,29 o menos,2.6 o menos,Tradicional,1,135512.42
+09,2018,Hombre,29 o menos,2.6 o menos,Media,2,1092649.36
+09,2018,Hombre,29 o menos,2.6 o menos,Residencial,1,109131.3
+09,2018,Hombre,29 o menos,2.61 a 4.00,Tradicional,11,4774087.63
+09,2018,Hombre,29 o menos,2.61 a 4.00,Media,22,9149767.0
+09,2018,Hombre,29 o menos,2.61 a 4.00,Residencial,2,311178.12
+09,2018,Hombre,29 o menos,4.01 a 6.00,Tradicional,9,4711864.66
+09,2018,Hombre,29 o menos,4.01 a 6.00,Media,7,2073993.53
+09,2018,Hombre,29 o menos,6.01 a 9.00,Tradicional,4,3232203.63
+09,2018,Hombre,29 o menos,6.01 a 9.00,Media,31,27382806.92
+09,2018,Hombre,29 o menos,9.01 a 12.00,Tradicional,1,792000.0
+09,2018,Hombre,29 o menos,9.01 a 12.00,Media,6,6448516.52
+09,2018,Hombre,29 o menos,9.01 a 12.00,Residencial,3,2475379.11
+09,2018,Hombre,30 a 59,2.6 o menos,Económica,1,223130.21
+09,2018,Hombre,30 a 59,2.6 o menos,Popular,2,849389.18
+09,2018,Hombre,30 a 59,2.6 o menos,Tradicional,7,2918750.77
+09,2018,Hombre,30 a 59,2.6 o menos,Media,18,7644533.95
+09,2018,Hombre,30 a 59,2.61 a 4.00,Tradicional,85,45455611.53
+09,2018,Hombre,30 a 59,2.61 a 4.00,Media,126,61968816.01
+09,2018,Hombre,30 a 59,2.61 a 4.00,Residencial,25,11968378.43
+09,2018,Hombre,30 a 59,2.61 a 4.00,Residencial plus,1,607386.99
+09,2018,Hombre,30 a 59,4.01 a 6.00,Popular,1,360000.0
+09,2018,Hombre,30 a 59,4.01 a 6.00,Tradicional,54,35863148.93
+09,2018,Hombre,30 a 59,4.01 a 6.00,Media,113,72144079.76
+09,2018,Hombre,30 a 59,4.01 a 6.00,Residencial,21,9785689.95
+09,2018,Hombre,30 a 59,4.01 a 6.00,Residencial plus,2,490425.3
+09,2018,Hombre,30 a 59,6.01 a 9.00,Popular,1,384480.0
+09,2018,Hombre,30 a 59,6.01 a 9.00,Tradicional,23,17483794.01
+09,2018,Hombre,30 a 59,6.01 a 9.00,Media,306,276583562.6
+09,2018,Hombre,30 a 59,6.01 a 9.00,Residencial,83,67313864.76
+09,2018,Hombre,30 a 59,6.01 a 9.00,Residencial plus,23,9858887.51
+09,2018,Hombre,30 a 59,9.01 a 12.00,Tradicional,3,2076000.0
+09,2018,Hombre,30 a 59,9.01 a 12.00,Media,164,170851486.68
+09,2018,Hombre,30 a 59,9.01 a 12.00,Residencial,84,64918937.08
+09,2018,Hombre,30 a 59,9.01 a 12.00,Residencial plus,27,18103363.5
+09,2018,Hombre,60 o más,2.6 o menos,Tradicional,2,913299.51
+09,2018,Hombre,60 o más,2.6 o menos,Media,1,143290.63
+09,2018,Hombre,60 o más,2.61 a 4.00,Tradicional,4,2427841.98
+09,2018,Hombre,60 o más,2.61 a 4.00,Media,6,3447291.34
+09,2018,Hombre,60 o más,2.61 a 4.00,Residencial,1,593466.67
+09,2018,Hombre,60 o más,2.61 a 4.00,Residencial plus,1,216157.88
+09,2018,Hombre,60 o más,4.01 a 6.00,Tradicional,3,1869728.06
+09,2018,Hombre,60 o más,4.01 a 6.00,Media,12,9119548.59
+09,2018,Hombre,60 o más,4.01 a 6.00,Residencial,1,327243.48
+09,2018,Hombre,60 o más,6.01 a 9.00,Media,38,37042537.57
+09,2018,Hombre,60 o más,6.01 a 9.00,Residencial,12,11413406.18
+09,2018,Hombre,60 o más,6.01 a 9.00,Residencial plus,3,2282311.41
+09,2018,Hombre,60 o más,9.01 a 12.00,Tradicional,2,1515212.16
+09,2018,Hombre,60 o más,9.01 a 12.00,Media,35,36126476.66
+09,2018,Hombre,60 o más,9.01 a 12.00,Residencial,21,19743695.0
+09,2018,Hombre,60 o más,9.01 a 12.00,Residencial plus,5,3563261.91
+09,2018,Mujer,29 o menos,2.6 o menos,Media,2,544777.85
+09,2018,Mujer,29 o menos,2.6 o menos,Residencial,1,127549.28
+09,2018,Mujer,29 o menos,2.61 a 4.00,Popular,1,454319.98
+09,2018,Mujer,29 o menos,2.61 a 4.00,Tradicional,19,8625266.52
+09,2018,Mujer,29 o menos,2.61 a 4.00,Media,30,13614268.23
+09,2018,Mujer,29 o menos,4.01 a 6.00,Tradicional,10,6305239.07
+09,2018,Mujer,29 o menos,4.01 a 6.00,Media,17,9360588.72
+09,2018,Mujer,29 o menos,4.01 a 6.00,Residencial,1,162070.94
+09,2018,Mujer,29 o menos,6.01 a 9.00,Tradicional,6,4193958.42
+09,2018,Mujer,29 o menos,6.01 a 9.00,Media,34,28593870.75
+09,2018,Mujer,29 o menos,6.01 a 9.00,Residencial,2,1143454.29
+09,2018,Mujer,29 o menos,6.01 a 9.00,Residencial plus,1,257330.47
+09,2018,Mujer,29 o menos,9.01 a 12.00,Media,11,11086759.15
+09,2018,Mujer,29 o menos,9.01 a 12.00,Residencial,3,2441172.97
+09,2018,Mujer,30 a 59,2.6 o menos,Tradicional,12,4519100.04
+09,2018,Mujer,30 a 59,2.6 o menos,Media,12,5469030.75
+09,2018,Mujer,30 a 59,2.6 o menos,Residencial,1,471814.56
+09,2018,Mujer,30 a 59,2.61 a 4.00,Económica,1,172009.54
+09,2018,Mujer,30 a 59,2.61 a 4.00,Tradicional,93,50935294.68
+09,2018,Mujer,30 a 59,2.61 a 4.00,Media,185,83494593.54
+09,2018,Mujer,30 a 59,2.61 a 4.00,Residencial,31,11553164.67
+09,2018,Mujer,30 a 59,2.61 a 4.00,Residencial plus,1,230126.87
+09,2018,Mujer,30 a 59,4.01 a 6.00,Tradicional,85,55282515.79
+09,2018,Mujer,30 a 59,4.01 a 6.00,Media,162,107428336.0
+09,2018,Mujer,30 a 59,4.01 a 6.00,Residencial,34,15025534.11
+09,2018,Mujer,30 a 59,4.01 a 6.00,Residencial plus,5,2633044.78
+09,2018,Mujer,30 a 59,6.01 a 9.00,Popular,2,590526.5
+09,2018,Mujer,30 a 59,6.01 a 9.00,Tradicional,35,26924005.51
+09,2018,Mujer,30 a 59,6.01 a 9.00,Media,364,347271102.85
+09,2018,Mujer,30 a 59,6.01 a 9.00,Residencial,89,62020434.84
+09,2018,Mujer,30 a 59,6.01 a 9.00,Residencial plus,13,6922094.61
+09,2018,Mujer,30 a 59,9.01 a 12.00,Popular,1,326480.0
+09,2018,Mujer,30 a 59,9.01 a 12.00,Tradicional,1,570000.0
+09,2018,Mujer,30 a 59,9.01 a 12.00,Media,189,196729500.26
+09,2018,Mujer,30 a 59,9.01 a 12.00,Residencial,79,63896934.75
+09,2018,Mujer,30 a 59,9.01 a 12.00,Residencial plus,25,15257176.72
+09,2018,Mujer,60 o más,2.6 o menos,Media,2,920629.05
+09,2018,Mujer,60 o más,2.61 a 4.00,Tradicional,6,3364221.64
+09,2018,Mujer,60 o más,2.61 a 4.00,Media,9,5036313.64
+09,2018,Mujer,60 o más,4.01 a 6.00,Tradicional,4,2760684.81
+09,2018,Mujer,60 o más,4.01 a 6.00,Media,12,10414748.56
+09,2018,Mujer,60 o más,6.01 a 9.00,Media,21,19908046.46
+09,2018,Mujer,60 o más,6.01 a 9.00,Residencial,6,5909942.82
+09,2018,Mujer,60 o más,6.01 a 9.00,Residencial plus,2,1715749.49
+09,2018,Mujer,60 o más,9.01 a 12.00,Tradicional,1,496200.0
+09,2018,Mujer,60 o más,9.01 a 12.00,Media,29,31084561.18
+09,2018,Mujer,60 o más,9.01 a 12.00,Residencial,22,24204164.01
+09,2018,Mujer,60 o más,9.01 a 12.00,Residencial plus,5,3732757.02
+09,2019,Hombre,29 o menos,2.6 o menos,Popular,1,413716.0
+09,2019,Hombre,29 o menos,2.6 o menos,Media,4,1069348.59
+09,2019,Hombre,29 o menos,2.61 a 4.00,Tradicional,12,6194041.31
+09,2019,Hombre,29 o menos,2.61 a 4.00,Media,21,9302534.52
+09,2019,Hombre,29 o menos,2.61 a 4.00,Residencial,2,1170164.13
+09,2019,Hombre,29 o menos,4.01 a 6.00,Tradicional,2,1494563.89
+09,2019,Hombre,29 o menos,4.01 a 6.00,Media,8,3857706.2
+09,2019,Hombre,29 o menos,6.01 a 9.00,Media,38,36476174.22
+09,2019,Hombre,29 o menos,6.01 a 9.00,Residencial,2,536578.25
+09,2019,Hombre,29 o menos,9.01 a 12.00,Media,13,12255406.93
+09,2019,Hombre,29 o menos,9.01 a 12.00,Residencial,4,1526094.51
+09,2019,Hombre,29 o menos,9.01 a 12.00,Residencial plus,1,373342.13
+09,2019,Hombre,30 a 59,2.6 o menos,Tradicional,7,2749262.39
+09,2019,Hombre,30 a 59,2.6 o menos,Media,7,3581072.16
+09,2019,Hombre,30 a 59,2.6 o menos,Residencial,1,549596.38
+09,2019,Hombre,30 a 59,2.61 a 4.00,Tradicional,74,43856465.34
+09,2019,Hombre,30 a 59,2.61 a 4.00,Media,116,61146473.32
+09,2019,Hombre,30 a 59,2.61 a 4.00,Residencial,23,9612221.19
+09,2019,Hombre,30 a 59,2.61 a 4.00,Residencial plus,3,539823.7
+09,2019,Hombre,30 a 59,4.01 a 6.00,Tradicional,36,26287524.71
+09,2019,Hombre,30 a 59,4.01 a 6.00,Media,135,91509871.94
+09,2019,Hombre,30 a 59,4.01 a 6.00,Residencial,22,9354951.26
+09,2019,Hombre,30 a 59,6.01 a 9.00,Tradicional,14,10474305.22
+09,2019,Hombre,30 a 59,6.01 a 9.00,Media,292,288858200.52
+09,2019,Hombre,30 a 59,6.01 a 9.00,Residencial,97,69592102.21
+09,2019,Hombre,30 a 59,6.01 a 9.00,Residencial plus,12,8580029.08
+09,2019,Hombre,30 a 59,9.01 a 12.00,Tradicional,3,2449000.0
+09,2019,Hombre,30 a 59,9.01 a 12.00,Media,124,134573257.97
+09,2019,Hombre,30 a 59,9.01 a 12.00,Residencial,72,49528581.24
+09,2019,Hombre,30 a 59,9.01 a 12.00,Residencial plus,19,12641295.18
+09,2019,Hombre,30 a 59,Más de 12,Tradicional,1,787000.0
+09,2019,Hombre,30 a 59,Más de 12,Media,6,6241774.15
+09,2019,Hombre,30 a 59,Más de 12,Residencial,4,3468293.84
+09,2019,Hombre,30 a 59,Más de 12,Residencial plus,1,807307.44
+09,2019,Hombre,60 o más,2.6 o menos,Residencial,1,158260.95
+09,2019,Hombre,60 o más,2.61 a 4.00,Tradicional,1,607337.77
+09,2019,Hombre,60 o más,2.61 a 4.00,Media,1,236296.78
+09,2019,Hombre,60 o más,4.01 a 6.00,Tradicional,1,588000.0
+09,2019,Hombre,60 o más,4.01 a 6.00,Media,9,7714360.28
+09,2019,Hombre,60 o más,6.01 a 9.00,Tradicional,1,471071.38
+09,2019,Hombre,60 o más,6.01 a 9.00,Media,26,27187775.29
+09,2019,Hombre,60 o más,6.01 a 9.00,Residencial,11,10713817.63
+09,2019,Hombre,60 o más,6.01 a 9.00,Residencial plus,2,2209661.25
+09,2019,Hombre,60 o más,9.01 a 12.00,Media,19,21680996.91
+09,2019,Hombre,60 o más,9.01 a 12.00,Residencial,18,19789162.51
+09,2019,Hombre,60 o más,9.01 a 12.00,Residencial plus,7,4608271.64
+09,2019,Hombre,60 o más,Más de 12,Media,3,4359674.45
+09,2019,Hombre,60 o más,Más de 12,Residencial,3,2520324.26
+09,2019,Mujer,29 o menos,2.6 o menos,Tradicional,1,434570.88
+09,2019,Mujer,29 o menos,2.6 o menos,Media,5,1635106.03
+09,2019,Mujer,29 o menos,2.61 a 4.00,Tradicional,8,4291564.36
+09,2019,Mujer,29 o menos,2.61 a 4.00,Media,18,6913613.49
+09,2019,Mujer,29 o menos,4.01 a 6.00,Tradicional,6,4359335.89
+09,2019,Mujer,29 o menos,4.01 a 6.00,Media,9,5677728.24
+09,2019,Mujer,29 o menos,4.01 a 6.00,Residencial,1,233291.24
+09,2019,Mujer,29 o menos,4.01 a 6.00,Residencial plus,1,283702.07
+09,2019,Mujer,29 o menos,6.01 a 9.00,Tradicional,4,3115000.0
+09,2019,Mujer,29 o menos,6.01 a 9.00,Media,35,29478613.97
+09,2019,Mujer,29 o menos,6.01 a 9.00,Residencial,3,2996562.83
+09,2019,Mujer,29 o menos,9.01 a 12.00,Media,14,14312071.98
+09,2019,Mujer,29 o menos,9.01 a 12.00,Residencial,3,2011430.82
+09,2019,Mujer,29 o menos,9.01 a 12.00,Residencial plus,1,426157.15
+09,2019,Mujer,30 a 59,2.6 o menos,Popular,1,499647.32
+09,2019,Mujer,30 a 59,2.6 o menos,Tradicional,14,6529499.97
+09,2019,Mujer,30 a 59,2.6 o menos,Media,10,4577094.1
+09,2019,Mujer,30 a 59,2.6 o menos,Residencial plus,1,145022.94
+09,2019,Mujer,30 a 59,2.61 a 4.00,Tradicional,101,59136810.5
+09,2019,Mujer,30 a 59,2.61 a 4.00,Media,178,87338378.46
+09,2019,Mujer,30 a 59,2.61 a 4.00,Residencial,29,11721970.7
+09,2019,Mujer,30 a 59,4.01 a 6.00,Tradicional,70,50268560.6
+09,2019,Mujer,30 a 59,4.01 a 6.00,Media,172,116904891.11
+09,2019,Mujer,30 a 59,4.01 a 6.00,Residencial,36,18963317.22
+09,2019,Mujer,30 a 59,4.01 a 6.00,Residencial plus,4,1339768.47
+09,2019,Mujer,30 a 59,6.01 a 9.00,Tradicional,27,20417337.81
+09,2019,Mujer,30 a 59,6.01 a 9.00,Media,369,369798203.96
+09,2019,Mujer,30 a 59,6.01 a 9.00,Residencial,82,54536802.79
+09,2019,Mujer,30 a 59,6.01 a 9.00,Residencial plus,11,6099398.73
+09,2019,Mujer,30 a 59,9.01 a 12.00,Tradicional,3,2494600.0
+09,2019,Mujer,30 a 59,9.01 a 12.00,Media,145,159063019.81
+09,2019,Mujer,30 a 59,9.01 a 12.00,Residencial,76,66846803.86
+09,2019,Mujer,30 a 59,9.01 a 12.00,Residencial plus,17,9881328.24
+09,2019,Mujer,30 a 59,Más de 12,Media,7,7513187.13
+09,2019,Mujer,30 a 59,Más de 12,Residencial,4,3286547.67
+09,2019,Mujer,60 o más,2.6 o menos,Económica,1,46200.0
+09,2019,Mujer,60 o más,2.61 a 4.00,Tradicional,3,2058983.31
+09,2019,Mujer,60 o más,2.61 a 4.00,Media,8,4852226.45
+09,2019,Mujer,60 o más,4.01 a 6.00,Media,8,4630011.02
+09,2019,Mujer,60 o más,4.01 a 6.00,Residencial,4,2375423.52
+09,2019,Mujer,60 o más,6.01 a 9.00,Media,10,9173607.8
+09,2019,Mujer,60 o más,6.01 a 9.00,Residencial,3,3362715.54
+09,2019,Mujer,60 o más,6.01 a 9.00,Residencial plus,2,771366.02
+09,2019,Mujer,60 o más,9.01 a 12.00,Popular,1,496200.0
+09,2019,Mujer,60 o más,9.01 a 12.00,Tradicional,1,521096.71
+09,2019,Mujer,60 o más,9.01 a 12.00,Media,18,21723316.6
+09,2019,Mujer,60 o más,9.01 a 12.00,Residencial,8,7249860.93
+09,2019,Mujer,60 o más,9.01 a 12.00,Residencial plus,5,3912325.79
+09,2019,Mujer,60 o más,Más de 12,Residencial,1,945501.06
+09,2020,Hombre,29 o menos,2.6 o menos,Tradicional,1,425328.31
+09,2020,Hombre,29 o menos,2.6 o menos,Media,3,1363078.44
+09,2020,Hombre,29 o menos,2.61 a 4.00,Tradicional,10,5661708.26
+09,2020,Hombre,29 o menos,2.61 a 4.00,Media,16,6832477.63
+09,2020,Hombre,29 o menos,2.61 a 4.00,Residencial,4,1082907.46
+09,2020,Hombre,29 o menos,4.01 a 6.00,Tradicional,10,6955603.67
+09,2020,Hombre,29 o menos,4.01 a 6.00,Media,17,10786641.15
+09,2020,Hombre,29 o menos,4.01 a 6.00,Residencial,3,1783803.1
+09,2020,Hombre,29 o menos,6.01 a 9.00,Tradicional,2,1747000.0
+09,2020,Hombre,29 o menos,6.01 a 9.00,Media,41,39417979.46
+09,2020,Hombre,29 o menos,6.01 a 9.00,Residencial,8,6238755.16
+09,2020,Hombre,29 o menos,9.01 a 12.00,Media,19,18540119.72
+09,2020,Hombre,29 o menos,9.01 a 12.00,Residencial,3,1280784.64
+09,2020,Hombre,30 a 59,2.6 o menos,Tradicional,7,3617503.04
+09,2020,Hombre,30 a 59,2.6 o menos,Media,9,3406021.8
+09,2020,Hombre,30 a 59,2.61 a 4.00,Popular,3,1474763.51
+09,2020,Hombre,30 a 59,2.61 a 4.00,Tradicional,72,40829582.68
+09,2020,Hombre,30 a 59,2.61 a 4.00,Media,129,68925881.22
+09,2020,Hombre,30 a 59,2.61 a 4.00,Residencial,32,11852008.01
+09,2020,Hombre,30 a 59,2.61 a 4.00,Residencial plus,3,781545.99
+09,2020,Hombre,30 a 59,4.01 a 6.00,Popular,1,508000.0
+09,2020,Hombre,30 a 59,4.01 a 6.00,Tradicional,38,27665746.65
+09,2020,Hombre,30 a 59,4.01 a 6.00,Media,123,83346360.48
+09,2020,Hombre,30 a 59,4.01 a 6.00,Residencial,38,17130779.76
+09,2020,Hombre,30 a 59,4.01 a 6.00,Residencial plus,2,525761.26
+09,2020,Hombre,30 a 59,6.01 a 9.00,Tradicional,12,8895663.23
+09,2020,Hombre,30 a 59,6.01 a 9.00,Media,326,322725083.6
+09,2020,Hombre,30 a 59,6.01 a 9.00,Residencial,77,61391498.06
+09,2020,Hombre,30 a 59,6.01 a 9.00,Residencial plus,18,10318923.36
+09,2020,Hombre,30 a 59,9.01 a 12.00,Tradicional,2,1574770.72
+09,2020,Hombre,30 a 59,9.01 a 12.00,Media,130,137784852.29
+09,2020,Hombre,30 a 59,9.01 a 12.00,Residencial,93,64843365.9
+09,2020,Hombre,30 a 59,9.01 a 12.00,Residencial plus,17,6332996.49
+09,2020,Hombre,30 a 59,Más de 12,Media,7,7365692.88
+09,2020,Hombre,30 a 59,Más de 12,Residencial,7,6969751.71
+09,2020,Hombre,30 a 59,Más de 12,Residencial plus,1,438888.33
+09,2020,Hombre,60 o más,2.6 o menos,Media,1,139617.63
+09,2020,Hombre,60 o más,2.61 a 4.00,Tradicional,4,2608374.89
+09,2020,Hombre,60 o más,2.61 a 4.00,Media,1,326265.68
+09,2020,Hombre,60 o más,4.01 a 6.00,Tradicional,1,733523.73
+09,2020,Hombre,60 o más,4.01 a 6.00,Media,6,5275716.79
+09,2020,Hombre,60 o más,4.01 a 6.00,Residencial,2,925407.76
+09,2020,Hombre,60 o más,6.01 a 9.00,Media,13,14099730.54
+09,2020,Hombre,60 o más,6.01 a 9.00,Residencial,8,8598078.27
+09,2020,Hombre,60 o más,6.01 a 9.00,Residencial plus,1,1586893.96
+09,2020,Hombre,60 o más,9.01 a 12.00,Tradicional,1,546247.26
+09,2020,Hombre,60 o más,9.01 a 12.00,Media,19,19512430.21
+09,2020,Hombre,60 o más,9.01 a 12.00,Residencial,21,18446218.29
+09,2020,Hombre,60 o más,9.01 a 12.00,Residencial plus,5,3286301.08
+09,2020,Hombre,60 o más,Más de 12,Residencial,1,1762502.55
+09,2020,Hombre,60 o más,Más de 12,Residencial plus,1,592555.12
+09,2020,Mujer,29 o menos,2.6 o menos,Tradicional,5,2082689.12
+09,2020,Mujer,29 o menos,2.6 o menos,Media,4,2002381.62
+09,2020,Mujer,29 o menos,2.61 a 4.00,Tradicional,24,13673918.98
+09,2020,Mujer,29 o menos,2.61 a 4.00,Media,29,12565185.47
+09,2020,Mujer,29 o menos,2.61 a 4.00,Residencial,4,1836855.11
+09,2020,Mujer,29 o menos,4.01 a 6.00,Tradicional,13,10155446.41
+09,2020,Mujer,29 o menos,4.01 a 6.00,Media,19,11002264.62
+09,2020,Mujer,29 o menos,4.01 a 6.00,Residencial,5,2274792.61
+09,2020,Mujer,29 o menos,6.01 a 9.00,Tradicional,6,5023000.0
+09,2020,Mujer,29 o menos,6.01 a 9.00,Media,55,52507346.95
+09,2020,Mujer,29 o menos,6.01 a 9.00,Residencial,7,6346813.49
+09,2020,Mujer,29 o menos,9.01 a 12.00,Media,29,29901495.73
+09,2020,Mujer,29 o menos,9.01 a 12.00,Residencial,8,3947865.73
+09,2020,Mujer,30 a 59,2.6 o menos,Popular,4,1742956.2
+09,2020,Mujer,30 a 59,2.6 o menos,Tradicional,9,4131469.35
+09,2020,Mujer,30 a 59,2.6 o menos,Media,16,5038930.42
+09,2020,Mujer,30 a 59,2.6 o menos,Residencial,4,1832693.55
+09,2020,Mujer,30 a 59,2.6 o menos,Residencial plus,1,183796.69
+09,2020,Mujer,30 a 59,2.61 a 4.00,Económica,1,177980.0
+09,2020,Mujer,30 a 59,2.61 a 4.00,Popular,4,1947362.09
+09,2020,Mujer,30 a 59,2.61 a 4.00,Tradicional,118,70008889.24
+09,2020,Mujer,30 a 59,2.61 a 4.00,Media,219,108266502.33
+09,2020,Mujer,30 a 59,2.61 a 4.00,Residencial,35,11605611.23
+09,2020,Mujer,30 a 59,2.61 a 4.00,Residencial plus,6,1327063.6
+09,2020,Mujer,30 a 59,4.01 a 6.00,Tradicional,72,52471202.17
+09,2020,Mujer,30 a 59,4.01 a 6.00,Media,179,127072040.54
+09,2020,Mujer,30 a 59,4.01 a 6.00,Residencial,42,21536646.46
+09,2020,Mujer,30 a 59,4.01 a 6.00,Residencial plus,8,1589074.46
+09,2020,Mujer,30 a 59,6.01 a 9.00,Tradicional,15,12090421.84
+09,2020,Mujer,30 a 59,6.01 a 9.00,Media,412,414932680.14
+09,2020,Mujer,30 a 59,6.01 a 9.00,Residencial,87,69968435.45
+09,2020,Mujer,30 a 59,6.01 a 9.00,Residencial plus,9,3880763.39
+09,2020,Mujer,30 a 59,9.01 a 12.00,Media,138,148314355.53
+09,2020,Mujer,30 a 59,9.01 a 12.00,Residencial,90,72251507.62
+09,2020,Mujer,30 a 59,9.01 a 12.00,Residencial plus,18,9919342.04
+09,2020,Mujer,30 a 59,Más de 12,Media,6,5362462.69
+09,2020,Mujer,30 a 59,Más de 12,Residencial,4,2532685.54
+09,2020,Mujer,30 a 59,Más de 12,Residencial plus,1,390686.22
+09,2020,Mujer,60 o más,2.61 a 4.00,Tradicional,3,1974312.41
+09,2020,Mujer,60 o más,2.61 a 4.00,Media,4,2200006.57
+09,2020,Mujer,60 o más,2.61 a 4.00,Residencial,1,705042.74
+09,2020,Mujer,60 o más,4.01 a 6.00,Tradicional,3,2363944.66
+09,2020,Mujer,60 o más,4.01 a 6.00,Media,12,10136127.38
+09,2020,Mujer,60 o más,4.01 a 6.00,Residencial,2,1000977.43
+09,2020,Mujer,60 o más,6.01 a 9.00,Tradicional,1,863000.0
+09,2020,Mujer,60 o más,6.01 a 9.00,Media,10,11451318.68
+09,2020,Mujer,60 o más,6.01 a 9.00,Residencial,5,5597098.28
+09,2020,Mujer,60 o más,9.01 a 12.00,Tradicional,1,507293.6
+09,2020,Mujer,60 o más,9.01 a 12.00,Media,13,14854212.72
+09,2020,Mujer,60 o más,9.01 a 12.00,Residencial,16,15160047.33
+09,2020,Mujer,60 o más,9.01 a 12.00,Residencial plus,7,4927048.14
+09,2020,Mujer,60 o más,Más de 12,Residencial,1,1120679.05
+09,2020,Mujer,60 o más,Más de 12,Residencial plus,2,1479316.58
+09,2021,Hombre,No disponible,2.61 a 4.00,Tradicional,1,563355.92
+09,2021,Hombre,29 o menos,2.6 o menos,Tradicional,2,943465.36
+09,2021,Hombre,29 o menos,2.6 o menos,Media,1,464495.25
+09,2021,Hombre,29 o menos,2.61 a 4.00,Tradicional,12,6691741.06
+09,2021,Hombre,29 o menos,2.61 a 4.00,Media,20,8932820.76
+09,2021,Hombre,29 o menos,2.61 a 4.00,Residencial,3,70988.76
+09,2021,Hombre,29 o menos,4.01 a 6.00,Tradicional,4,3000883.23
+09,2021,Hombre,29 o menos,4.01 a 6.00,Media,11,4660018.55
+09,2021,Hombre,29 o menos,4.01 a 6.00,Residencial,2,98843.4
+09,2021,Hombre,29 o menos,4.01 a 6.00,Residencial plus,5,200494.74
+09,2021,Hombre,29 o menos,6.01 a 9.00,Tradicional,2,1738000.0
+09,2021,Hombre,29 o menos,6.01 a 9.00,Media,26,27614793.56
+09,2021,Hombre,29 o menos,6.01 a 9.00,Residencial,4,1196209.85
+09,2021,Hombre,29 o menos,6.01 a 9.00,Residencial plus,1,24169.23
+09,2021,Hombre,29 o menos,9.01 a 12.00,Media,15,7536285.11
+09,2021,Hombre,29 o menos,9.01 a 12.00,Residencial,7,2684554.82
+09,2021,Hombre,30 a 59,2.6 o menos,Popular,1,464069.27
+09,2021,Hombre,30 a 59,2.6 o menos,Tradicional,7,3252255.73
+09,2021,Hombre,30 a 59,2.6 o menos,Media,10,4404047.61
+09,2021,Hombre,30 a 59,2.61 a 4.00,Tradicional,74,45377518.66
+09,2021,Hombre,30 a 59,2.61 a 4.00,Media,144,76608737.78
+09,2021,Hombre,30 a 59,2.61 a 4.00,Residencial,39,11569853.54
+09,2021,Hombre,30 a 59,2.61 a 4.00,Residencial plus,4,2196604.78
+09,2021,Hombre,30 a 59,4.01 a 6.00,Tradicional,36,26587989.97
+09,2021,Hombre,30 a 59,4.01 a 6.00,Media,107,74557085.99
+09,2021,Hombre,30 a 59,4.01 a 6.00,Residencial,40,14654709.43
+09,2021,Hombre,30 a 59,4.01 a 6.00,Residencial plus,7,531709.76
+09,2021,Hombre,30 a 59,6.01 a 9.00,Tradicional,17,13244060.41
+09,2021,Hombre,30 a 59,6.01 a 9.00,Media,230,248852455.9
+09,2021,Hombre,30 a 59,6.01 a 9.00,Residencial,103,71511423.86
+09,2021,Hombre,30 a 59,6.01 a 9.00,Residencial plus,16,9228820.91
+09,2021,Hombre,30 a 59,9.01 a 12.00,Tradicional,2,1512000.0
+09,2021,Hombre,30 a 59,9.01 a 12.00,Media,108,121880704.04
+09,2021,Hombre,30 a 59,9.01 a 12.00,Residencial,113,80964157.99
+09,2021,Hombre,30 a 59,9.01 a 12.00,Residencial plus,30,7397436.53
+09,2021,Hombre,30 a 59,Más de 12,Media,7,6086102.87
+09,2021,Hombre,30 a 59,Más de 12,Residencial,12,4505691.0
+09,2021,Hombre,30 a 59,Más de 12,Residencial plus,6,2977599.79
+09,2021,Hombre,60 o más,2.6 o menos,Media,1,462251.53
+09,2021,Hombre,60 o más,2.61 a 4.00,Tradicional,9,6139896.13
+09,2021,Hombre,60 o más,2.61 a 4.00,Media,4,2671190.87
+09,2021,Hombre,60 o más,2.61 a 4.00,Residencial plus,1,67393.6
+09,2021,Hombre,60 o más,4.01 a 6.00,Tradicional,2,1381280.42
+09,2021,Hombre,60 o más,4.01 a 6.00,Media,4,3743267.75
+09,2021,Hombre,60 o más,4.01 a 6.00,Residencial,5,3844844.22
+09,2021,Hombre,60 o más,6.01 a 9.00,Tradicional,1,487393.33
+09,2021,Hombre,60 o más,6.01 a 9.00,Media,18,20134558.53
+09,2021,Hombre,60 o más,6.01 a 9.00,Residencial,10,10061759.98
+09,2021,Hombre,60 o más,9.01 a 12.00,Media,16,18844132.49
+09,2021,Hombre,60 o más,9.01 a 12.00,Residencial,16,17624285.4
+09,2021,Hombre,60 o más,9.01 a 12.00,Residencial plus,9,4179016.16
+09,2021,Hombre,60 o más,Más de 12,Media,7,4214565.42
+09,2021,Hombre,60 o más,Más de 12,Residencial,4,1771549.41
+09,2021,Mujer,29 o menos,2.6 o menos,Tradicional,2,918102.14
+09,2021,Mujer,29 o menos,2.6 o menos,Media,2,481077.76
+09,2021,Mujer,29 o menos,2.61 a 4.00,Tradicional,11,5906390.54
+09,2021,Mujer,29 o menos,2.61 a 4.00,Media,26,11360811.92
+09,2021,Mujer,29 o menos,2.61 a 4.00,Residencial,1,68630.8
+09,2021,Mujer,29 o menos,4.01 a 6.00,Tradicional,11,8550197.75
+09,2021,Mujer,29 o menos,4.01 a 6.00,Media,16,9196777.13
+09,2021,Mujer,29 o menos,4.01 a 6.00,Residencial,2,76256.46
+09,2021,Mujer,29 o menos,6.01 a 9.00,Media,39,36189368.03
+09,2021,Mujer,29 o menos,6.01 a 9.00,Residencial,5,4621833.37
+09,2021,Mujer,29 o menos,9.01 a 12.00,Media,11,8839699.21
+09,2021,Mujer,29 o menos,9.01 a 12.00,Residencial,7,1690969.19
+09,2021,Mujer,29 o menos,9.01 a 12.00,Residencial plus,2,238954.88
+09,2021,Mujer,30 a 59,2.6 o menos,Popular,1,504851.41
+09,2021,Mujer,30 a 59,2.6 o menos,Tradicional,14,6828142.64
+09,2021,Mujer,30 a 59,2.6 o menos,Media,19,7949739.0
+09,2021,Mujer,30 a 59,2.6 o menos,Residencial,6,2128424.48
+09,2021,Mujer,30 a 59,2.6 o menos,Residencial plus,2,119381.34
+09,2021,Mujer,30 a 59,2.61 a 4.00,Tradicional,89,51760851.12
+09,2021,Mujer,30 a 59,2.61 a 4.00,Media,191,92579902.55
+09,2021,Mujer,30 a 59,2.61 a 4.00,Residencial,54,11463305.37
+09,2021,Mujer,30 a 59,2.61 a 4.00,Residencial plus,1,7825.96
+09,2021,Mujer,30 a 59,4.01 a 6.00,Tradicional,80,63831316.22
+09,2021,Mujer,30 a 59,4.01 a 6.00,Media,173,122388300.19
+09,2021,Mujer,30 a 59,4.01 a 6.00,Residencial,64,20908064.27
+09,2021,Mujer,30 a 59,4.01 a 6.00,Residencial plus,11,2872935.23
+09,2021,Mujer,30 a 59,6.01 a 9.00,Tradicional,10,8400000.0
+09,2021,Mujer,30 a 59,6.01 a 9.00,Media,351,350785270.17
+09,2021,Mujer,30 a 59,6.01 a 9.00,Residencial,120,80775134.66
+09,2021,Mujer,30 a 59,6.01 a 9.00,Residencial plus,15,4334031.74
+09,2021,Mujer,30 a 59,9.01 a 12.00,Media,110,114537237.0
+09,2021,Mujer,30 a 59,9.01 a 12.00,Residencial,92,53180695.96
+09,2021,Mujer,30 a 59,9.01 a 12.00,Residencial plus,28,11053805.13
+09,2021,Mujer,30 a 59,Más de 12,Media,25,6989580.83
+09,2021,Mujer,30 a 59,Más de 12,Residencial,25,4178079.9
+09,2021,Mujer,30 a 59,Más de 12,Residencial plus,7,1486902.71
+09,2021,Mujer,60 o más,2.6 o menos,Tradicional,1,592542.05
+09,2021,Mujer,60 o más,2.61 a 4.00,Tradicional,4,2685373.32
+09,2021,Mujer,60 o más,2.61 a 4.00,Media,1,594416.48
+09,2021,Mujer,60 o más,2.61 a 4.00,Residencial,1,151450.32
+09,2021,Mujer,60 o más,4.01 a 6.00,Tradicional,1,297818.62
+09,2021,Mujer,60 o más,4.01 a 6.00,Media,9,8221842.45
+09,2021,Mujer,60 o más,4.01 a 6.00,Residencial,1,920511.19
+09,2021,Mujer,60 o más,6.01 a 9.00,Tradicional,1,860000.0
+09,2021,Mujer,60 o más,6.01 a 9.00,Media,13,14875518.92
+09,2021,Mujer,60 o más,6.01 a 9.00,Residencial,7,4542089.31
+09,2021,Mujer,60 o más,9.01 a 12.00,Tradicional,1,579844.87
+09,2021,Mujer,60 o más,9.01 a 12.00,Media,15,16417103.05
+09,2021,Mujer,60 o más,9.01 a 12.00,Residencial,14,9777626.95
+09,2021,Mujer,60 o más,9.01 a 12.00,Residencial plus,3,1211746.84
+09,2021,Mujer,60 o más,Más de 12,Media,5,1233716.05
+09,2021,Mujer,60 o más,Más de 12,Residencial,7,1104885.99
+09,2021,Mujer,60 o más,Más de 12,Residencial plus,1,511217.91
+09,2022,Hombre,29 o menos,2.6 o menos,Tradicional,2,729730.79
+09,2022,Hombre,29 o menos,2.6 o menos,Media,1,23511.02
+09,2022,Hombre,29 o menos,2.61 a 4.00,Popular,1,570000.0
+09,2022,Hombre,29 o menos,2.61 a 4.00,Tradicional,5,3394175.05
+09,2022,Hombre,29 o menos,2.61 a 4.00,Media,6,3694022.6
+09,2022,Hombre,29 o menos,2.61 a 4.00,Residencial,1,43317.1
+09,2022,Hombre,29 o menos,4.01 a 6.00,Tradicional,6,5242443.43
+09,2022,Hombre,29 o menos,4.01 a 6.00,Media,9,7214040.87
+09,2022,Hombre,29 o menos,4.01 a 6.00,Residencial,1,23052.33
+09,2022,Hombre,29 o menos,6.01 a 9.00,Tradicional,2,1957000.0
+09,2022,Hombre,29 o menos,6.01 a 9.00,Media,19,19716166.67
+09,2022,Hombre,29 o menos,6.01 a 9.00,Residencial,3,2310884.31
+09,2022,Hombre,29 o menos,9.01 a 12.00,Media,7,4257047.64
+09,2022,Hombre,29 o menos,9.01 a 12.00,Residencial,2,116128.98
+09,2022,Hombre,30 a 59,2.6 o menos,Tradicional,8,3611032.22
+09,2022,Hombre,30 a 59,2.6 o menos,Media,16,5576919.24
+09,2022,Hombre,30 a 59,2.6 o menos,Residencial,7,2024425.91
+09,2022,Hombre,30 a 59,2.6 o menos,Residencial plus,2,157414.62
+09,2022,Hombre,30 a 59,2.61 a 4.00,Popular,3,1636576.11
+09,2022,Hombre,30 a 59,2.61 a 4.00,Tradicional,63,38654111.22
+09,2022,Hombre,30 a 59,2.61 a 4.00,Media,136,67022918.92
+09,2022,Hombre,30 a 59,2.61 a 4.00,Residencial,38,8658567.97
+09,2022,Hombre,30 a 59,2.61 a 4.00,Residencial plus,6,1296629.75
+09,2022,Hombre,30 a 59,4.01 a 6.00,Tradicional,28,22431550.99
+09,2022,Hombre,30 a 59,4.01 a 6.00,Media,100,66251388.51
+09,2022,Hombre,30 a 59,4.01 a 6.00,Residencial,44,17267359.05
+09,2022,Hombre,30 a 59,4.01 a 6.00,Residencial plus,14,1137872.87
+09,2022,Hombre,30 a 59,6.01 a 9.00,Tradicional,10,8749370.77
+09,2022,Hombre,30 a 59,6.01 a 9.00,Media,205,218334075.07
+09,2022,Hombre,30 a 59,6.01 a 9.00,Residencial,106,59193730.6
+09,2022,Hombre,30 a 59,6.01 a 9.00,Residencial plus,17,2910762.34
+09,2022,Hombre,30 a 59,9.01 a 12.00,Tradicional,2,1859000.0
+09,2022,Hombre,30 a 59,9.01 a 12.00,Media,80,94442351.42
+09,2022,Hombre,30 a 59,9.01 a 12.00,Residencial,71,42084500.79
+09,2022,Hombre,30 a 59,9.01 a 12.00,Residencial plus,22,10403537.73
+09,2022,Hombre,30 a 59,Más de 12,Media,22,7354932.46
+09,2022,Hombre,30 a 59,Más de 12,Residencial,35,8775233.86
+09,2022,Hombre,30 a 59,Más de 12,Residencial plus,13,2418652.38
+09,2022,Hombre,60 o más,2.6 o menos,Tradicional,1,575978.79
+09,2022,Hombre,60 o más,2.6 o menos,Media,4,2038574.36
+09,2022,Hombre,60 o más,2.6 o menos,Residencial plus,1,39991.29
+09,2022,Hombre,60 o más,2.61 a 4.00,Tradicional,7,4643639.54
+09,2022,Hombre,60 o más,2.61 a 4.00,Media,4,2472715.53
+09,2022,Hombre,60 o más,2.61 a 4.00,Residencial,1,868593.06
+09,2022,Hombre,60 o más,4.01 a 6.00,Tradicional,3,2052609.91
+09,2022,Hombre,60 o más,4.01 a 6.00,Media,7,7048823.37
+09,2022,Hombre,60 o más,4.01 a 6.00,Residencial,3,1836914.35
+09,2022,Hombre,60 o más,6.01 a 9.00,Media,13,17154250.53
+09,2022,Hombre,60 o más,6.01 a 9.00,Residencial,7,4152454.71
+09,2022,Hombre,60 o más,6.01 a 9.00,Residencial plus,1,531508.03
+09,2022,Hombre,60 o más,9.01 a 12.00,Media,11,15252931.03
+09,2022,Hombre,60 o más,9.01 a 12.00,Residencial,12,16769346.29
+09,2022,Hombre,60 o más,9.01 a 12.00,Residencial plus,3,1677279.27
+09,2022,Hombre,60 o más,Más de 12,Tradicional,1,338994.9
+09,2022,Hombre,60 o más,Más de 12,Media,8,1617616.2
+09,2022,Hombre,60 o más,Más de 12,Residencial,7,2459634.02
+09,2022,Hombre,60 o más,Más de 12,Residencial plus,3,1018319.48
+09,2022,Mujer,29 o menos,2.6 o menos,Tradicional,1,518620.65
+09,2022,Mujer,29 o menos,2.6 o menos,Media,3,469376.26
+09,2022,Mujer,29 o menos,2.61 a 4.00,Tradicional,12,5678835.78
+09,2022,Mujer,29 o menos,2.61 a 4.00,Media,23,7384185.07
+09,2022,Mujer,29 o menos,2.61 a 4.00,Residencial,3,79742.29
+09,2022,Mujer,29 o menos,4.01 a 6.00,Tradicional,8,6509995.72
+09,2022,Mujer,29 o menos,4.01 a 6.00,Media,12,4916081.14
+09,2022,Mujer,29 o menos,4.01 a 6.00,Residencial,4,1964214.24
+09,2022,Mujer,29 o menos,6.01 a 9.00,Tradicional,2,1210000.0
+09,2022,Mujer,29 o menos,6.01 a 9.00,Media,23,21788688.94
+09,2022,Mujer,29 o menos,6.01 a 9.00,Residencial,9,6681524.28
+09,2022,Mujer,29 o menos,6.01 a 9.00,Residencial plus,3,183667.8
+09,2022,Mujer,29 o menos,9.01 a 12.00,Media,9,5362617.94
+09,2022,Mujer,29 o menos,9.01 a 12.00,Residencial,5,3478990.89
+09,2022,Mujer,29 o menos,9.01 a 12.00,Residencial plus,1,64680.95
+09,2022,Mujer,30 a 59,2.6 o menos,Popular,1,461609.94
+09,2022,Mujer,30 a 59,2.6 o menos,Tradicional,16,7548214.94
+09,2022,Mujer,30 a 59,2.6 o menos,Media,18,5644527.97
+09,2022,Mujer,30 a 59,2.6 o menos,Residencial,1,487280.14
+09,2022,Mujer,30 a 59,2.6 o menos,Residencial plus,1,34732.03
+09,2022,Mujer,30 a 59,2.61 a 4.00,Popular,2,1076726.1
+09,2022,Mujer,30 a 59,2.61 a 4.00,Tradicional,104,64750235.64
+09,2022,Mujer,30 a 59,2.61 a 4.00,Media,164,71715989.44
+09,2022,Mujer,30 a 59,2.61 a 4.00,Residencial,56,15304881.09
+09,2022,Mujer,30 a 59,2.61 a 4.00,Residencial plus,3,297529.72
+09,2022,Mujer,30 a 59,4.01 a 6.00,Tradicional,54,42486707.37
+09,2022,Mujer,30 a 59,4.01 a 6.00,Media,150,106541820.82
+09,2022,Mujer,30 a 59,4.01 a 6.00,Residencial,80,38121900.53
+09,2022,Mujer,30 a 59,4.01 a 6.00,Residencial plus,10,2102667.14
+09,2022,Mujer,30 a 59,6.01 a 9.00,Tradicional,13,10229102.45
+09,2022,Mujer,30 a 59,6.01 a 9.00,Media,251,259195681.16
+09,2022,Mujer,30 a 59,6.01 a 9.00,Residencial,136,78720139.07
+09,2022,Mujer,30 a 59,6.01 a 9.00,Residencial plus,21,8945445.48
+09,2022,Mujer,30 a 59,9.01 a 12.00,Media,84,84771975.43
+09,2022,Mujer,30 a 59,9.01 a 12.00,Residencial,86,46761797.9
+09,2022,Mujer,30 a 59,9.01 a 12.00,Residencial plus,32,10310687.5
+09,2022,Mujer,30 a 59,Más de 12,Tradicional,1,153201.55
+09,2022,Mujer,30 a 59,Más de 12,Media,29,5037622.84
+09,2022,Mujer,30 a 59,Más de 12,Residencial,36,4052094.43
+09,2022,Mujer,30 a 59,Más de 12,Residencial plus,9,2215166.79
+09,2022,Mujer,60 o más,2.6 o menos,Media,4,1498229.69
+09,2022,Mujer,60 o más,2.61 a 4.00,Tradicional,2,1504906.2
+09,2022,Mujer,60 o más,2.61 a 4.00,Media,3,1821723.27
+09,2022,Mujer,60 o más,2.61 a 4.00,Residencial,2,718279.47
+09,2022,Mujer,60 o más,4.01 a 6.00,Tradicional,1,828096.91
+09,2022,Mujer,60 o más,4.01 a 6.00,Media,7,7652802.99
+09,2022,Mujer,60 o más,4.01 a 6.00,Residencial,3,2505124.58
+09,2022,Mujer,60 o más,6.01 a 9.00,Media,13,14522324.11
+09,2022,Mujer,60 o más,6.01 a 9.00,Residencial,7,5364669.01
+09,2022,Mujer,60 o más,6.01 a 9.00,Residencial plus,2,1645119.34
+09,2022,Mujer,60 o más,9.01 a 12.00,Tradicional,1,622083.86
+09,2022,Mujer,60 o más,9.01 a 12.00,Media,8,9958049.24
+09,2022,Mujer,60 o más,9.01 a 12.00,Residencial,12,12675422.23
+09,2022,Mujer,60 o más,9.01 a 12.00,Residencial plus,2,1217661.3
+09,2022,Mujer,60 o más,Más de 12,Media,6,874227.67
+09,2022,Mujer,60 o más,Más de 12,Residencial,5,1255654.2
+09,2022,Mujer,60 o más,Más de 12,Residencial plus,1,157758.75
+09,2023,Hombre,29 o menos,2.6 o menos,Media,3,1483475.49
+09,2023,Hombre,29 o menos,2.61 a 4.00,Tradicional,4,2508017.17
+09,2023,Hombre,29 o menos,2.61 a 4.00,Media,2,1357353.21
+09,2023,Hombre,29 o menos,2.61 a 4.00,Residencial,2,31758.02
+09,2023,Hombre,29 o menos,4.01 a 6.00,Tradicional,3,2882045.23
+09,2023,Hombre,29 o menos,4.01 a 6.00,Media,10,6604875.13
+09,2023,Hombre,29 o menos,6.01 a 9.00,Tradicional,1,1057000.0
+09,2023,Hombre,29 o menos,6.01 a 9.00,Media,14,13271439.09
+09,2023,Hombre,29 o menos,6.01 a 9.00,Residencial,4,2339655.12
+09,2023,Hombre,29 o menos,9.01 a 12.00,Media,6,7135283.94
+09,2023,Hombre,29 o menos,9.01 a 12.00,Residencial,4,4363529.5
+09,2023,Hombre,30 a 59,2.6 o menos,Tradicional,4,2195441.76
+09,2023,Hombre,30 a 59,2.6 o menos,Media,17,5381619.57
+09,2023,Hombre,30 a 59,2.6 o menos,Residencial,5,2131588.92
+09,2023,Hombre,30 a 59,2.6 o menos,Residencial plus,1,57519.59
+09,2023,Hombre,30 a 59,2.61 a 4.00,Tradicional,47,29217479.85
+09,2023,Hombre,30 a 59,2.61 a 4.00,Media,123,71703574.51
+09,2023,Hombre,30 a 59,2.61 a 4.00,Residencial,42,9687097.96
+09,2023,Hombre,30 a 59,2.61 a 4.00,Residencial plus,2,346594.68
+09,2023,Hombre,30 a 59,4.01 a 6.00,Tradicional,37,31578467.39
+09,2023,Hombre,30 a 59,4.01 a 6.00,Media,87,61594998.76
+09,2023,Hombre,30 a 59,4.01 a 6.00,Residencial,41,12574392.65
+09,2023,Hombre,30 a 59,4.01 a 6.00,Residencial plus,1,81247.82
+09,2023,Hombre,30 a 59,6.01 a 9.00,Tradicional,5,5040000.0
+09,2023,Hombre,30 a 59,6.01 a 9.00,Media,162,181065513.97
+09,2023,Hombre,30 a 59,6.01 a 9.00,Residencial,56,41640882.64
+09,2023,Hombre,30 a 59,6.01 a 9.00,Residencial plus,13,3417300.47
+09,2023,Hombre,30 a 59,9.01 a 12.00,Tradicional,1,1000000.0
+09,2023,Hombre,30 a 59,9.01 a 12.00,Media,73,76365570.14
+09,2023,Hombre,30 a 59,9.01 a 12.00,Residencial,72,43028701.76
+09,2023,Hombre,30 a 59,9.01 a 12.00,Residencial plus,29,8041753.22
+09,2023,Hombre,30 a 59,Más de 12,Media,7,4863842.07
+09,2023,Hombre,30 a 59,Más de 12,Residencial,11,2867402.42
+09,2023,Hombre,30 a 59,Más de 12,Residencial plus,2,546424.91
+09,2023,Hombre,60 o más,2.61 a 4.00,Popular,2,771457.63
+09,2023,Hombre,60 o más,2.61 a 4.00,Tradicional,3,2228179.39
+09,2023,Hombre,60 o más,2.61 a 4.00,Media,10,6138847.34
+09,2023,Hombre,60 o más,2.61 a 4.00,Residencial,5,510095.05
+09,2023,Hombre,60 o más,4.01 a 6.00,Tradicional,4,2979675.12
+09,2023,Hombre,60 o más,4.01 a 6.00,Media,8,7275674.57
+09,2023,Hombre,60 o más,4.01 a 6.00,Residencial,5,5364712.63
+09,2023,Hombre,60 o más,6.01 a 9.00,Media,8,8734730.07
+09,2023,Hombre,60 o más,6.01 a 9.00,Residencial,10,8430376.47
+09,2023,Hombre,60 o más,6.01 a 9.00,Residencial plus,2,851702.09
+09,2023,Hombre,60 o más,9.01 a 12.00,Media,10,10794158.38
+09,2023,Hombre,60 o más,9.01 a 12.00,Residencial,16,13593686.66
+09,2023,Hombre,60 o más,9.01 a 12.00,Residencial plus,4,1806038.4
+09,2023,Hombre,60 o más,Más de 12,Media,4,3353270.15
+09,2023,Hombre,60 o más,Más de 12,Residencial,2,886900.97
+09,2023,Mujer,29 o menos,2.6 o menos,Media,2,459735.48
+09,2023,Mujer,29 o menos,2.61 a 4.00,Tradicional,9,5814452.76
+09,2023,Mujer,29 o menos,2.61 a 4.00,Media,17,7285229.62
+09,2023,Mujer,29 o menos,2.61 a 4.00,Residencial,3,1434726.24
+09,2023,Mujer,29 o menos,4.01 a 6.00,Tradicional,5,3442516.93
+09,2023,Mujer,29 o menos,4.01 a 6.00,Media,17,11686831.25
+09,2023,Mujer,29 o menos,4.01 a 6.00,Residencial,3,978825.01
+09,2023,Mujer,29 o menos,6.01 a 9.00,Tradicional,1,880000.0
+09,2023,Mujer,29 o menos,6.01 a 9.00,Media,39,47185575.18
+09,2023,Mujer,29 o menos,6.01 a 9.00,Residencial,1,1233315.95
+09,2023,Mujer,29 o menos,6.01 a 9.00,Residencial plus,1,38572.55
+09,2023,Mujer,29 o menos,9.01 a 12.00,Media,5,7108046.87
+09,2023,Mujer,29 o menos,9.01 a 12.00,Residencial,3,362074.42
+09,2023,Mujer,30 a 59,2.6 o menos,Tradicional,5,2591261.55
+09,2023,Mujer,30 a 59,2.6 o menos,Media,22,6456683.1
+09,2023,Mujer,30 a 59,2.6 o menos,Residencial,4,414848.47
+09,2023,Mujer,30 a 59,2.61 a 4.00,Tradicional,73,48926016.82
+09,2023,Mujer,30 a 59,2.61 a 4.00,Media,197,93194057.69
+09,2023,Mujer,30 a 59,2.61 a 4.00,Residencial,48,13007229.34
+09,2023,Mujer,30 a 59,2.61 a 4.00,Residencial plus,6,1645815.6
+09,2023,Mujer,30 a 59,4.01 a 6.00,Tradicional,41,36120255.57
+09,2023,Mujer,30 a 59,4.01 a 6.00,Media,133,95803573.0
+09,2023,Mujer,30 a 59,4.01 a 6.00,Residencial,60,20711492.8
+09,2023,Mujer,30 a 59,4.01 a 6.00,Residencial plus,10,1178028.77
+09,2023,Mujer,30 a 59,6.01 a 9.00,Popular,1,140696.67
+09,2023,Mujer,30 a 59,6.01 a 9.00,Tradicional,8,7659000.0
+09,2023,Mujer,30 a 59,6.01 a 9.00,Media,269,284768903.29
+09,2023,Mujer,30 a 59,6.01 a 9.00,Residencial,94,59334554.83
+09,2023,Mujer,30 a 59,6.01 a 9.00,Residencial plus,8,5102396.14
+09,2023,Mujer,30 a 59,9.01 a 12.00,Media,96,106728443.3
+09,2023,Mujer,30 a 59,9.01 a 12.00,Residencial,76,42170561.41
+09,2023,Mujer,30 a 59,9.01 a 12.00,Residencial plus,22,11712291.28
+09,2023,Mujer,30 a 59,Más de 12,Media,3,1693485.71
+09,2023,Mujer,30 a 59,Más de 12,Residencial,16,2170265.26
+09,2023,Mujer,30 a 59,Más de 12,Residencial plus,1,328484.8
+09,2023,Mujer,60 o más,2.6 o menos,Media,1,606965.95
+09,2023,Mujer,60 o más,2.6 o menos,Residencial,1,42170.1
+09,2023,Mujer,60 o más,2.61 a 4.00,Tradicional,5,3436683.13
+09,2023,Mujer,60 o más,2.61 a 4.00,Media,7,4825575.5
+09,2023,Mujer,60 o más,2.61 a 4.00,Residencial,1,214007.47
+09,2023,Mujer,60 o más,4.01 a 6.00,Tradicional,2,1696157.03
+09,2023,Mujer,60 o más,4.01 a 6.00,Media,8,7973580.06
+09,2023,Mujer,60 o más,4.01 a 6.00,Residencial,5,3455957.12
+09,2023,Mujer,60 o más,6.01 a 9.00,Tradicional,1,544943.23
+09,2023,Mujer,60 o más,6.01 a 9.00,Media,4,3204693.62
+09,2023,Mujer,60 o más,6.01 a 9.00,Residencial,9,7101884.48
+09,2023,Mujer,60 o más,9.01 a 12.00,Media,14,14913064.91
+09,2023,Mujer,60 o más,9.01 a 12.00,Residencial,9,4261203.16
+09,2023,Mujer,60 o más,Más de 12,Media,2,3681093.64
+09,2023,Mujer,60 o más,Más de 12,Residencial,1,291266.35
+09,2024,Hombre,29 o menos,2.6 o menos,Media,3,1649405.28
+09,2024,Hombre,29 o menos,2.6 o menos,Residencial,1,535193.22
+09,2024,Hombre,29 o menos,2.61 a 4.00,Tradicional,5,3231773.0
+09,2024,Hombre,29 o menos,2.61 a 4.00,Media,11,6902960.2
+09,2024,Hombre,29 o menos,4.01 a 6.00,Tradicional,2,1946829.77
+09,2024,Hombre,29 o menos,4.01 a 6.00,Media,9,7197798.85
+09,2024,Hombre,29 o menos,4.01 a 6.00,Residencial,3,97724.74
+09,2024,Hombre,29 o menos,6.01 a 9.00,Tradicional,1,1015000.0
+09,2024,Hombre,29 o menos,6.01 a 9.00,Media,11,13507802.24
+09,2024,Hombre,29 o menos,6.01 a 9.00,Residencial,3,1524090.43
+09,2024,Hombre,29 o menos,9.01 a 12.00,Media,4,4267482.73
+09,2024,Hombre,30 a 59,2.6 o menos,Tradicional,10,5371357.91
+09,2024,Hombre,30 a 59,2.6 o menos,Media,14,6549068.16
+09,2024,Hombre,30 a 59,2.6 o menos,Residencial,5,1306814.31
+09,2024,Hombre,30 a 59,2.6 o menos,Residencial plus,1,468827.52
+09,2024,Hombre,30 a 59,2.61 a 4.00,Económica,1,342235.29
+09,2024,Hombre,30 a 59,2.61 a 4.00,Popular,1,592525.99
+09,2024,Hombre,30 a 59,2.61 a 4.00,Tradicional,45,30826384.48
+09,2024,Hombre,30 a 59,2.61 a 4.00,Media,120,77648124.53
+09,2024,Hombre,30 a 59,2.61 a 4.00,Residencial,32,12894887.1
+09,2024,Hombre,30 a 59,2.61 a 4.00,Residencial plus,1,43532.95
+09,2024,Hombre,30 a 59,4.01 a 6.00,Tradicional,25,21720067.4
+09,2024,Hombre,30 a 59,4.01 a 6.00,Media,109,91777202.82
+09,2024,Hombre,30 a 59,4.01 a 6.00,Residencial,53,30203987.35
+09,2024,Hombre,30 a 59,4.01 a 6.00,Residencial plus,6,1577450.2
+09,2024,Hombre,30 a 59,6.01 a 9.00,Tradicional,7,6850300.0
+09,2024,Hombre,30 a 59,6.01 a 9.00,Media,144,176808953.6
+09,2024,Hombre,30 a 59,6.01 a 9.00,Residencial,65,49726954.11
+09,2024,Hombre,30 a 59,6.01 a 9.00,Residencial plus,11,6668015.7
+09,2024,Hombre,30 a 59,9.01 a 12.00,Tradicional,2,1171595.4
+09,2024,Hombre,30 a 59,9.01 a 12.00,Media,66,86711600.38
+09,2024,Hombre,30 a 59,9.01 a 12.00,Residencial,69,55773527.27
+09,2024,Hombre,30 a 59,9.01 a 12.00,Residencial plus,13,5971736.8
+09,2024,Hombre,30 a 59,Más de 12,Tradicional,1,750000.0
+09,2024,Hombre,30 a 59,Más de 12,Media,8,7019382.59
+09,2024,Hombre,30 a 59,Más de 12,Residencial,17,4978830.83
+09,2024,Hombre,30 a 59,Más de 12,Residencial plus,10,1487727.62
+09,2024,Hombre,60 o más,2.6 o menos,Media,1,408922.57
+09,2024,Hombre,60 o más,2.61 a 4.00,Tradicional,4,3291329.92
+09,2024,Hombre,60 o más,2.61 a 4.00,Media,2,1436276.82
+09,2024,Hombre,60 o más,2.61 a 4.00,Residencial,3,1722033.32
+09,2024,Hombre,60 o más,4.01 a 6.00,Tradicional,2,2057665.54
+09,2024,Hombre,60 o más,4.01 a 6.00,Media,4,3850585.66
+09,2024,Hombre,60 o más,4.01 a 6.00,Residencial,3,1790602.74
+09,2024,Hombre,60 o más,6.01 a 9.00,Tradicional,1,1036000.0
+09,2024,Hombre,60 o más,6.01 a 9.00,Media,21,29797794.24
+09,2024,Hombre,60 o más,6.01 a 9.00,Residencial,3,1370192.31
+09,2024,Hombre,60 o más,9.01 a 12.00,Media,12,18974182.73
+09,2024,Hombre,60 o más,9.01 a 12.00,Residencial,9,10805078.69
+09,2024,Hombre,60 o más,9.01 a 12.00,Residencial plus,1,691709.78
+09,2024,Hombre,60 o más,Más de 12,Media,2,1387092.65
+09,2024,Hombre,60 o más,Más de 12,Residencial,2,1723104.37
+09,2024,Hombre,60 o más,Más de 12,Residencial plus,2,4408722.82
+09,2024,Mujer,29 o menos,2.6 o menos,Tradicional,3,1595378.95
+09,2024,Mujer,29 o menos,2.6 o menos,Media,2,637670.86
+09,2024,Mujer,29 o menos,2.61 a 4.00,Tradicional,5,3725187.06
+09,2024,Mujer,29 o menos,2.61 a 4.00,Media,19,11051696.16
+09,2024,Mujer,29 o menos,2.61 a 4.00,Residencial,2,2280000.0
+09,2024,Mujer,29 o menos,4.01 a 6.00,Tradicional,2,1668206.62
+09,2024,Mujer,29 o menos,4.01 a 6.00,Media,7,3153234.01
+09,2024,Mujer,29 o menos,4.01 a 6.00,Residencial,1,795385.5
+09,2024,Mujer,29 o menos,6.01 a 9.00,Tradicional,1,1100000.0
+09,2024,Mujer,29 o menos,6.01 a 9.00,Media,16,18638374.72
+09,2024,Mujer,29 o menos,6.01 a 9.00,Residencial,5,4838678.33
+09,2024,Mujer,29 o menos,9.01 a 12.00,Media,7,5929769.25
+09,2024,Mujer,29 o menos,9.01 a 12.00,Residencial,5,1865528.84
+09,2024,Mujer,30 a 59,2.6 o menos,Tradicional,5,2740158.09
+09,2024,Mujer,30 a 59,2.6 o menos,Media,18,7802144.73
+09,2024,Mujer,30 a 59,2.6 o menos,Residencial,1,43326.46
+09,2024,Mujer,30 a 59,2.6 o menos,Residencial plus,1,14703.4
+09,2024,Mujer,30 a 59,2.61 a 4.00,Económica,1,359996.12
+09,2024,Mujer,30 a 59,2.61 a 4.00,Tradicional,62,44342127.66
+09,2024,Mujer,30 a 59,2.61 a 4.00,Media,163,101745284.0
+09,2024,Mujer,30 a 59,2.61 a 4.00,Residencial,48,23276253.28
+09,2024,Mujer,30 a 59,2.61 a 4.00,Residencial plus,4,1527527.21
+09,2024,Mujer,30 a 59,4.01 a 6.00,Tradicional,34,31307358.68
+09,2024,Mujer,30 a 59,4.01 a 6.00,Media,173,153761506.16
+09,2024,Mujer,30 a 59,4.01 a 6.00,Residencial,53,25574390.12
+09,2024,Mujer,30 a 59,4.01 a 6.00,Residencial plus,3,2213913.98
+09,2024,Mujer,30 a 59,6.01 a 9.00,Tradicional,11,10276000.0
+09,2024,Mujer,30 a 59,6.01 a 9.00,Media,269,311052083.26
+09,2024,Mujer,30 a 59,6.01 a 9.00,Residencial,92,78290414.92
+09,2024,Mujer,30 a 59,6.01 a 9.00,Residencial plus,11,5628353.98
+09,2024,Mujer,30 a 59,9.01 a 12.00,Tradicional,2,2248500.0
+09,2024,Mujer,30 a 59,9.01 a 12.00,Media,97,123998513.19
+09,2024,Mujer,30 a 59,9.01 a 12.00,Residencial,60,40686039.5
+09,2024,Mujer,30 a 59,9.01 a 12.00,Residencial plus,14,7246669.3
+09,2024,Mujer,30 a 59,Más de 12,Tradicional,3,1691971.95
+09,2024,Mujer,30 a 59,Más de 12,Media,25,8840684.88
+09,2024,Mujer,30 a 59,Más de 12,Residencial,17,3955452.57
+09,2024,Mujer,30 a 59,Más de 12,Residencial plus,8,825094.14
+09,2024,Mujer,60 o más,2.6 o menos,Media,1,301092.49
+09,2024,Mujer,60 o más,2.61 a 4.00,Tradicional,8,6264182.44
+09,2024,Mujer,60 o más,2.61 a 4.00,Media,8,6778748.08
+09,2024,Mujer,60 o más,2.61 a 4.00,Residencial,5,3582498.34
+09,2024,Mujer,60 o más,4.01 a 6.00,Tradicional,2,2034655.33
+09,2024,Mujer,60 o más,4.01 a 6.00,Media,8,7643925.14
+09,2024,Mujer,60 o más,4.01 a 6.00,Residencial,1,797024.27
+09,2024,Mujer,60 o más,4.01 a 6.00,Residencial plus,1,238371.59
+09,2024,Mujer,60 o más,6.01 a 9.00,Tradicional,1,902000.0
+09,2024,Mujer,60 o más,6.01 a 9.00,Media,15,20387156.32
+09,2024,Mujer,60 o más,6.01 a 9.00,Residencial,7,9704156.86
+09,2024,Mujer,60 o más,6.01 a 9.00,Residencial plus,1,549457.5
+09,2024,Mujer,60 o más,9.01 a 12.00,Media,20,32563217.88
+09,2024,Mujer,60 o más,9.01 a 12.00,Residencial,11,9865296.05
+09,2024,Mujer,60 o más,9.01 a 12.00,Residencial plus,2,2118807.86
+09,2024,Mujer,60 o más,Más de 12,Media,3,2252869.69
+09,2024,Mujer,60 o más,Más de 12,Residencial,6,969581.36
+09,2024,Mujer,60 o más,Más de 12,Residencial plus,1,191322.06
+09,2025,Hombre,29 o menos,2.6 o menos,Media,2,1080678.01
+09,2025,Hombre,29 o menos,2.61 a 4.00,Tradicional,2,1462373.28
+09,2025,Hombre,29 o menos,2.61 a 4.00,Media,5,3682078.57
+09,2025,Hombre,29 o menos,4.01 a 6.00,Tradicional,4,3927000.0
+09,2025,Hombre,29 o menos,4.01 a 6.00,Media,9,8166213.44
+09,2025,Hombre,29 o menos,6.01 a 9.00,Media,8,9816543.75
+09,2025,Hombre,29 o menos,9.01 a 12.00,Media,7,10223755.09
+09,2025,Hombre,30 a 59,2.6 o menos,Popular,1,560763.12
+09,2025,Hombre,30 a 59,2.6 o menos,Tradicional,1,598707.42
+09,2025,Hombre,30 a 59,2.6 o menos,Media,7,3977126.36
+09,2025,Hombre,30 a 59,2.61 a 4.00,Popular,1,567000.0
+09,2025,Hombre,30 a 59,2.61 a 4.00,Tradicional,37,27266779.25
+09,2025,Hombre,30 a 59,2.61 a 4.00,Media,92,65580559.39
+09,2025,Hombre,30 a 59,2.61 a 4.00,Residencial,25,16409492.51
+09,2025,Hombre,30 a 59,4.01 a 6.00,Tradicional,12,10910314.9
+09,2025,Hombre,30 a 59,4.01 a 6.00,Media,82,77875798.34
+09,2025,Hombre,30 a 59,4.01 a 6.00,Residencial,30,25013159.09
+09,2025,Hombre,30 a 59,4.01 a 6.00,Residencial plus,1,220825.69
+09,2025,Hombre,30 a 59,6.01 a 9.00,Tradicional,5,5513000.0
+09,2025,Hombre,30 a 59,6.01 a 9.00,Media,121,154961480.75
+09,2025,Hombre,30 a 59,6.01 a 9.00,Residencial,50,49884402.87
+09,2025,Hombre,30 a 59,6.01 a 9.00,Residencial plus,6,3474150.29
+09,2025,Hombre,30 a 59,9.01 a 12.00,Tradicional,1,610000.0
+09,2025,Hombre,30 a 59,9.01 a 12.00,Media,63,97830020.43
+09,2025,Hombre,30 a 59,9.01 a 12.00,Residencial,57,64967148.86
+09,2025,Hombre,30 a 59,9.01 a 12.00,Residencial plus,8,8335110.21
+09,2025,Hombre,30 a 59,Más de 12,Media,12,10118356.88
+09,2025,Hombre,30 a 59,Más de 12,Residencial,12,9039719.08
+09,2025,Hombre,30 a 59,Más de 12,Residencial plus,4,1544527.8
+09,2025,Hombre,60 o más,No disponible,Tradicional,1,268451.32
+09,2025,Hombre,60 o más,No disponible,Media,1,683222.03
+09,2025,Hombre,60 o más,2.61 a 4.00,Tradicional,2,1082000.0
+09,2025,Hombre,60 o más,2.61 a 4.00,Media,4,2603322.46
+09,2025,Hombre,60 o más,2.61 a 4.00,Residencial,1,777309.47
+09,2025,Hombre,60 o más,4.01 a 6.00,Media,4,4083550.72
+09,2025,Hombre,60 o más,6.01 a 9.00,Media,6,7730773.6
+09,2025,Hombre,60 o más,6.01 a 9.00,Residencial,7,10069712.59
+09,2025,Hombre,60 o más,9.01 a 12.00,Media,8,9971861.21
+09,2025,Hombre,60 o más,9.01 a 12.00,Residencial,11,15893895.59
+09,2025,Hombre,60 o más,9.01 a 12.00,Residencial plus,2,1495194.72
+09,2025,Hombre,60 o más,Más de 12,Media,1,1903094.77
+09,2025,Hombre,60 o más,Más de 12,Residencial,3,2539250.62
+09,2025,Mujer,29 o menos,2.6 o menos,Media,6,2921292.94
+09,2025,Mujer,29 o menos,2.61 a 4.00,Tradicional,7,5440851.94
+09,2025,Mujer,29 o menos,2.61 a 4.00,Media,7,5628747.37
+09,2025,Mujer,29 o menos,4.01 a 6.00,Tradicional,4,3712056.71
+09,2025,Mujer,29 o menos,4.01 a 6.00,Media,8,8540635.14
+09,2025,Mujer,29 o menos,4.01 a 6.00,Residencial,2,57461.19
+09,2025,Mujer,29 o menos,6.01 a 9.00,Media,8,13167467.95
+09,2025,Mujer,29 o menos,6.01 a 9.00,Residencial,4,4869182.1
+09,2025,Mujer,29 o menos,9.01 a 12.00,Media,6,10843808.07
+09,2025,Mujer,29 o menos,9.01 a 12.00,Residencial,3,4556029.26
+09,2025,Mujer,30 a 59,2.6 o menos,Tradicional,5,2741932.14
+09,2025,Mujer,30 a 59,2.6 o menos,Media,13,8217624.24
+09,2025,Mujer,30 a 59,2.6 o menos,Residencial,5,397288.27
+09,2025,Mujer,30 a 59,2.61 a 4.00,Tradicional,47,38411183.85
+09,2025,Mujer,30 a 59,2.61 a 4.00,Media,144,101130521.65
+09,2025,Mujer,30 a 59,2.61 a 4.00,Residencial,36,21912965.71
+09,2025,Mujer,30 a 59,2.61 a 4.00,Residencial plus,2,315454.37
+09,2025,Mujer,30 a 59,4.01 a 6.00,Tradicional,26,25981460.53
+09,2025,Mujer,30 a 59,4.01 a 6.00,Media,174,185437025.41
+09,2025,Mujer,30 a 59,4.01 a 6.00,Residencial,39,34261499.47
+09,2025,Mujer,30 a 59,4.01 a 6.00,Residencial plus,6,2186379.35
+09,2025,Mujer,30 a 59,6.01 a 9.00,Tradicional,9,7707490.3
+09,2025,Mujer,30 a 59,6.01 a 9.00,Media,248,367000689.94
+09,2025,Mujer,30 a 59,6.01 a 9.00,Residencial,84,93301957.47
+09,2025,Mujer,30 a 59,6.01 a 9.00,Residencial plus,8,1116315.46
+09,2025,Mujer,30 a 59,9.01 a 12.00,Media,90,144823454.49
+09,2025,Mujer,30 a 59,9.01 a 12.00,Residencial,64,70346611.04
+09,2025,Mujer,30 a 59,9.01 a 12.00,Residencial plus,7,3434837.3
+09,2025,Mujer,30 a 59,Más de 12,Media,10,9889901.88
+09,2025,Mujer,30 a 59,Más de 12,Residencial,12,6011209.8
+09,2025,Mujer,30 a 59,Más de 12,Residencial plus,4,641687.59
+09,2025,Mujer,60 o más,No disponible,Tradicional,1,454364.18
+09,2025,Mujer,60 o más,No disponible,Media,2,1126989.55
+09,2025,Mujer,60 o más,2.6 o menos,Residencial,1,248382.47
+09,2025,Mujer,60 o más,2.61 a 4.00,Tradicional,3,1954285.42
+09,2025,Mujer,60 o más,2.61 a 4.00,Media,8,4227121.74
+09,2025,Mujer,60 o más,2.61 a 4.00,Residencial,1,37323.67
+09,2025,Mujer,60 o más,2.61 a 4.00,Residencial plus,1,948436.11
+09,2025,Mujer,60 o más,4.01 a 6.00,Media,3,3341494.98
+09,2025,Mujer,60 o más,4.01 a 6.00,Residencial,5,961365.47
+09,2025,Mujer,60 o más,6.01 a 9.00,Media,6,7396755.87
+09,2025,Mujer,60 o más,6.01 a 9.00,Residencial,3,1712485.49
+09,2025,Mujer,60 o más,6.01 a 9.00,Residencial plus,1,91240.13
+09,2025,Mujer,60 o más,9.01 a 12.00,Media,9,14220089.43
+09,2025,Mujer,60 o más,9.01 a 12.00,Residencial,14,18482279.89
+09,2025,Mujer,60 o más,9.01 a 12.00,Residencial plus,1,362418.88
+09,2025,Mujer,60 o más,Más de 12,Media,2,151836.6
+09,2025,Mujer,60 o más,Más de 12,Residencial,2,1591302.19
+09,2026,Hombre,29 o menos,2.6 o menos,Media,2,1847246.64
+09,2026,Hombre,29 o menos,2.61 a 4.00,Tradicional,2,1458648.41
+09,2026,Hombre,29 o menos,2.61 a 4.00,Media,3,2151432.53
+09,2026,Hombre,29 o menos,4.01 a 6.00,Tradicional,2,2158000.0
+09,2026,Hombre,29 o menos,4.01 a 6.00,Media,2,2259083.62
+09,2026,Hombre,29 o menos,6.01 a 9.00,Media,6,9746571.17
+09,2026,Hombre,29 o menos,9.01 a 12.00,Media,3,5309000.0
+09,2026,Hombre,29 o menos,9.01 a 12.00,Residencial,1,2935591.53
+09,2026,Hombre,30 a 59,2.6 o menos,Media,3,2067008.9
+09,2026,Hombre,30 a 59,2.6 o menos,Residencial,2,1281449.76
+09,2026,Hombre,30 a 59,2.61 a 4.00,Tradicional,15,13222366.77
+09,2026,Hombre,30 a 59,2.61 a 4.00,Media,46,41555637.04
+09,2026,Hombre,30 a 59,2.61 a 4.00,Residencial,8,9823549.35999999
+09,2026,Hombre,30 a 59,4.01 a 6.00,Popular,1,699000.0
+09,2026,Hombre,30 a 59,4.01 a 6.00,Tradicional,12,12817985.87
+09,2026,Hombre,30 a 59,4.01 a 6.00,Media,46,49628922.87
+09,2026,Hombre,30 a 59,4.01 a 6.00,Residencial,17,30775348.71
+09,2026,Hombre,30 a 59,4.01 a 6.00,Residencial plus,1,7207294.34
+09,2026,Hombre,30 a 59,6.01 a 9.00,Tradicional,1,1101000.0
+09,2026,Hombre,30 a 59,6.01 a 9.00,Media,58,87288691.67
+09,2026,Hombre,30 a 59,6.01 a 9.00,Residencial,28,46881677.94
+09,2026,Hombre,30 a 59,6.01 a 9.00,Residencial plus,7,15071414.81
+09,2026,Hombre,30 a 59,9.01 a 12.00,Media,31,49499970.45
+09,2026,Hombre,30 a 59,9.01 a 12.00,Residencial,33,67086310.98
+09,2026,Hombre,30 a 59,9.01 a 12.00,Residencial plus,2,6170974.15
+09,2026,Hombre,30 a 59,Más de 12,Media,5,9949868.73
+09,2026,Hombre,30 a 59,Más de 12,Residencial,3,8014692.08
+09,2026,Hombre,60 o más,2.61 a 4.00,Media,2,805706.27
+09,2026,Hombre,60 o más,6.01 a 9.00,Media,1,455986.44
+09,2026,Hombre,60 o más,6.01 a 9.00,Residencial,1,527244.75
+09,2026,Hombre,60 o más,6.01 a 9.00,Residencial plus,1,1088674.69
+09,2026,Hombre,60 o más,9.01 a 12.00,Media,7,12302147.12
+09,2026,Hombre,60 o más,9.01 a 12.00,Residencial,11,17945991.09
+09,2026,Hombre,60 o más,9.01 a 12.00,Residencial plus,3,10425739.16
+09,2026,Hombre,60 o más,Más de 12,Media,1,1427000.0
+09,2026,Mujer,29 o menos,2.6 o menos,Tradicional,1,679637.19
+09,2026,Mujer,29 o menos,2.61 a 4.00,Tradicional,2,1408139.02
+09,2026,Mujer,29 o menos,2.61 a 4.00,Media,10,9355272.03
+09,2026,Mujer,29 o menos,2.61 a 4.00,Residencial,1,2541851.32
+09,2026,Mujer,29 o menos,4.01 a 6.00,Media,8,10107861.84
+09,2026,Mujer,29 o menos,4.01 a 6.00,Residencial,4,4957000.0
+09,2026,Mujer,29 o menos,6.01 a 9.00,Media,8,13207674.06
+09,2026,Mujer,29 o menos,6.01 a 9.00,Residencial,2,2387597.79
+09,2026,Mujer,29 o menos,9.01 a 12.00,Media,2,3614983.51
+09,2026,Mujer,29 o menos,9.01 a 12.00,Residencial,1,3136154.64
+09,2026,Mujer,30 a 59,2.6 o menos,Media,2,3249253.16
+09,2026,Mujer,30 a 59,2.61 a 4.00,Tradicional,34,30224931.29
+09,2026,Mujer,30 a 59,2.61 a 4.00,Media,74,68228024.23
+09,2026,Mujer,30 a 59,2.61 a 4.00,Residencial,15,17553137.37
+09,2026,Mujer,30 a 59,4.01 a 6.00,Tradicional,13,13735922.7
+09,2026,Mujer,30 a 59,4.01 a 6.00,Media,89,115837468.44999999
+09,2026,Mujer,30 a 59,4.01 a 6.00,Residencial,26,41215102.53
+09,2026,Mujer,30 a 59,4.01 a 6.00,Residencial plus,1,1237040.52
+09,2026,Mujer,30 a 59,6.01 a 9.00,Tradicional,3,3419000.0
+09,2026,Mujer,30 a 59,6.01 a 9.00,Media,111,186953863.05
+09,2026,Mujer,30 a 59,6.01 a 9.00,Residencial,36,58326673.2
+09,2026,Mujer,30 a 59,6.01 a 9.00,Residencial plus,7,11984280.21
+09,2026,Mujer,30 a 59,9.01 a 12.00,Media,41,73718389.74999999
+09,2026,Mujer,30 a 59,9.01 a 12.00,Residencial,35,68390755.48999998
+09,2026,Mujer,30 a 59,9.01 a 12.00,Residencial plus,2,6187417.73
+09,2026,Mujer,30 a 59,Más de 12,Residencial,2,7297767.33
+09,2026,Mujer,60 o más,2.61 a 4.00,Tradicional,1,755105.55
+09,2026,Mujer,60 o más,2.61 a 4.00,Media,1,590197.54
+09,2026,Mujer,60 o más,4.01 a 6.00,Media,4,2883104.19
+09,2026,Mujer,60 o más,4.01 a 6.00,Residencial,1,2540108.81
+09,2026,Mujer,60 o más,6.01 a 9.00,Media,2,2543242.9
+09,2026,Mujer,60 o más,6.01 a 9.00,Residencial,1,1712926.87
+09,2026,Mujer,60 o más,9.01 a 12.00,Tradicional,2,2043544.37
+09,2026,Mujer,60 o más,9.01 a 12.00,Media,5,8006262.98
+09,2026,Mujer,60 o más,9.01 a 12.00,Residencial,9,10984296.78

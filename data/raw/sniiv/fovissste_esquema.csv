@@ -1,0 +1,1201 @@
+cve_ent,anio,esquema,sexo,grupo_edad,rango_salarial,acciones,monto
+09,2015,Tradicional,Hombre,29 o menos,2.6 o menos,1,374893.28
+09,2015,Tradicional,Hombre,29 o menos,2.61 a 4.00,49,22374757.51
+09,2015,Tradicional,Hombre,29 o menos,4.01 a 6.00,40,23312967.37
+09,2015,Tradicional,Hombre,29 o menos,6.01 a 9.00,111,98200440.04
+09,2015,Tradicional,Hombre,29 o menos,9.01 a 12.00,22,21093828.65
+09,2015,Tradicional,Hombre,30 a 59,2.6 o menos,16,6035226.34
+09,2015,Tradicional,Hombre,30 a 59,2.61 a 4.00,273,136324360.21
+09,2015,Tradicional,Hombre,30 a 59,4.01 a 6.00,231,148834855.75
+09,2015,Tradicional,Hombre,30 a 59,6.01 a 9.00,725,662999862.56
+09,2015,Tradicional,Hombre,30 a 59,9.01 a 12.00,325,334065674.07
+09,2015,Tradicional,Hombre,30 a 59,Más de 12,14,15896450.02
+09,2015,Tradicional,Hombre,60 o más,2.6 o menos,1,442922.63
+09,2015,Tradicional,Hombre,60 o más,2.61 a 4.00,10,5325106.34
+09,2015,Tradicional,Hombre,60 o más,4.01 a 6.00,16,11596797.6
+09,2015,Tradicional,Hombre,60 o más,6.01 a 9.00,50,49422871.45
+09,2015,Tradicional,Hombre,60 o más,9.01 a 12.00,57,62400044.69
+09,2015,Tradicional,Hombre,60 o más,Más de 12,7,7875071.25
+09,2015,Tradicional,Mujer,29 o menos,2.6 o menos,3,1147045.44
+09,2015,Tradicional,Mujer,29 o menos,2.61 a 4.00,74,35484593.79
+09,2015,Tradicional,Mujer,29 o menos,4.01 a 6.00,47,29344219.71
+09,2015,Tradicional,Mujer,29 o menos,6.01 a 9.00,101,87537591.55
+09,2015,Tradicional,Mujer,29 o menos,9.01 a 12.00,42,39813539.99
+09,2015,Tradicional,Mujer,30 a 59,2.6 o menos,36,14253677.94
+09,2015,Tradicional,Mujer,30 a 59,2.61 a 4.00,363,186489731.35
+09,2015,Tradicional,Mujer,30 a 59,4.01 a 6.00,375,246313853.76
+09,2015,Tradicional,Mujer,30 a 59,6.01 a 9.00,842,766108717.3
+09,2015,Tradicional,Mujer,30 a 59,9.01 a 12.00,403,424042984.51
+09,2015,Tradicional,Mujer,30 a 59,Más de 12,13,14914167.59
+09,2015,Tradicional,Mujer,60 o más,2.6 o menos,1,438314.78
+09,2015,Tradicional,Mujer,60 o más,2.61 a 4.00,9,4856212.98
+09,2015,Tradicional,Mujer,60 o más,4.01 a 6.00,13,8482952.82
+09,2015,Tradicional,Mujer,60 o más,6.01 a 9.00,34,31990667.61
+09,2015,Tradicional,Mujer,60 o más,9.01 a 12.00,33,36107474.16
+09,2015,Fovissste infonavit conyugal,Hombre,29 o menos,2.61 a 4.00,2,910197.38
+09,2015,Fovissste infonavit conyugal,Hombre,29 o menos,4.01 a 6.00,1,561142.31
+09,2015,Fovissste infonavit conyugal,Hombre,29 o menos,6.01 a 9.00,1,780591.06
+09,2015,Fovissste infonavit conyugal,Hombre,30 a 59,2.6 o menos,1,439462.47
+09,2015,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,21,10304528.64
+09,2015,Fovissste infonavit conyugal,Hombre,30 a 59,4.01 a 6.00,12,7705401.55
+09,2015,Fovissste infonavit conyugal,Hombre,30 a 59,6.01 a 9.00,14,13552068.69
+09,2015,Fovissste infonavit conyugal,Hombre,30 a 59,9.01 a 12.00,7,7235982.13
+09,2015,Fovissste infonavit conyugal,Mujer,29 o menos,2.6 o menos,1,391635.38
+09,2015,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,9,4388510.7
+09,2015,Fovissste infonavit conyugal,Mujer,29 o menos,4.01 a 6.00,6,3844991.57
+09,2015,Fovissste infonavit conyugal,Mujer,29 o menos,9.01 a 12.00,1,942433.63
+09,2015,Fovissste infonavit conyugal,Mujer,30 a 59,2.6 o menos,6,2224033.44
+09,2015,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,35,17204633.45
+09,2015,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,24,14984641.22
+09,2015,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,14,12928378.89
+09,2015,Fovissste infonavit conyugal,Mujer,30 a 59,9.01 a 12.00,2,2152122.82
+09,2015,Fovissste pesos,Hombre,29 o menos,4.01 a 6.00,1,13994.71
+09,2015,Fovissste pesos,Hombre,30 a 59,2.61 a 4.00,4,201567.38
+09,2015,Fovissste pesos,Hombre,30 a 59,4.01 a 6.00,5,238377.48
+09,2015,Fovissste pesos,Hombre,30 a 59,6.01 a 9.00,6,487367.21
+09,2015,Fovissste pesos,Hombre,30 a 59,9.01 a 12.00,3,131843.35
+09,2015,Fovissste pesos,Hombre,60 o más,9.01 a 12.00,1,339123.38
+09,2015,Fovissste pesos,Mujer,29 o menos,2.61 a 4.00,2,34891.57
+09,2015,Fovissste pesos,Mujer,30 a 59,2.61 a 4.00,3,242486.03
+09,2015,Fovissste pesos,Mujer,30 a 59,4.01 a 6.00,4,259653.61
+09,2015,Fovissste pesos,Mujer,30 a 59,6.01 a 9.00,5,335077.39
+09,2015,Fovissste pesos,Mujer,30 a 59,9.01 a 12.00,1,138472.81
+09,2015,Fovissste pesos,Mujer,30 a 59,Más de 12,1,32940.48
+09,2015,Fovissste pesos,Mujer,60 o más,9.01 a 12.00,1,204318.13
+09,2015,Pensionados,Hombre,30 a 59,4.01 a 6.00,1,266589.94
+09,2015,Pensionados,Hombre,30 a 59,6.01 a 9.00,2,893876.04
+09,2015,Pensionados,Hombre,60 o más,4.01 a 6.00,2,579699.83
+09,2015,Pensionados,Hombre,60 o más,6.01 a 9.00,4,1697088.17
+09,2015,Pensionados,Hombre,60 o más,9.01 a 12.00,1,401084.56
+09,2015,Pensionados,Mujer,30 a 59,2.61 a 4.00,1,226068.27
+09,2015,Pensionados,Mujer,30 a 59,4.01 a 6.00,1,237265.05
+09,2015,Pensionados,Mujer,30 a 59,6.01 a 9.00,9,4047282.84
+09,2015,Pensionados,Mujer,30 a 59,9.01 a 12.00,9,4109726.66
+09,2015,Pensionados,Mujer,60 o más,2.61 a 4.00,2,382556.54
+09,2015,Pensionados,Mujer,60 o más,4.01 a 6.00,3,803768.66
+09,2015,Pensionados,Mujer,60 o más,6.01 a 9.00,4,1649658.54
+09,2015,Pensionados,Mujer,60 o más,9.01 a 12.00,9,3865395.3
+09,2015,Subsidios,Hombre,30 a 59,2.6 o menos,2,518629.71
+09,2015,Subsidios,Hombre,30 a 59,2.61 a 4.00,2,1022804.5
+09,2015,Subsidios,Hombre,30 a 59,4.01 a 6.00,2,1091333.25
+09,2015,Subsidios,Mujer,29 o menos,2.61 a 4.00,3,1507780.66
+09,2015,Subsidios,Mujer,29 o menos,4.01 a 6.00,1,528469.13
+09,2015,Subsidios,Mujer,30 a 59,2.61 a 4.00,7,3451148.88
+09,2015,Subsidios,Mujer,30 a 59,4.01 a 6.00,2,1235413.94
+09,2015,Subsidios,Mujer,60 o más,2.61 a 4.00,2,1016851.38
+09,2015,Alia2+ Plus,Hombre,29 o menos,2.61 a 4.00,7,973074.27
+09,2015,Alia2+ Plus,Hombre,29 o menos,4.01 a 6.00,6,1132568.52
+09,2015,Alia2+ Plus,Hombre,29 o menos,6.01 a 9.00,2,576137.28
+09,2015,Alia2+ Plus,Hombre,29 o menos,9.01 a 12.00,3,931432.75
+09,2015,Alia2+ Plus,Hombre,30 a 59,2.6 o menos,2,247701.71
+09,2015,Alia2+ Plus,Hombre,30 a 59,2.61 a 4.00,68,12133421.01
+09,2015,Alia2+ Plus,Hombre,30 a 59,4.01 a 6.00,44,10058709.35
+09,2015,Alia2+ Plus,Hombre,30 a 59,6.01 a 9.00,104,36004238.33
+09,2015,Alia2+ Plus,Hombre,30 a 59,9.01 a 12.00,121,53367886.48
+09,2015,Alia2+ Plus,Hombre,30 a 59,Más de 12,6,2810501.32
+09,2015,Alia2+ Plus,Hombre,60 o más,2.6 o menos,2,536276.85
+09,2015,Alia2+ Plus,Hombre,60 o más,2.61 a 4.00,2,338558.63
+09,2015,Alia2+ Plus,Hombre,60 o más,4.01 a 6.00,3,861182.35
+09,2015,Alia2+ Plus,Hombre,60 o más,6.01 a 9.00,7,2737346.59
+09,2015,Alia2+ Plus,Hombre,60 o más,9.01 a 12.00,22,11434970.52
+09,2015,Alia2+ Plus,Hombre,60 o más,Más de 12,8,5348061.76
+09,2015,Alia2+ Plus,Mujer,29 o menos,2.61 a 4.00,6,912482.29
+09,2015,Alia2+ Plus,Mujer,29 o menos,4.01 a 6.00,7,1200864.51
+09,2015,Alia2+ Plus,Mujer,29 o menos,6.01 a 9.00,7,1811467.92
+09,2015,Alia2+ Plus,Mujer,29 o menos,9.01 a 12.00,4,1218680.16
+09,2015,Alia2+ Plus,Mujer,30 a 59,2.6 o menos,4,527863.25
+09,2015,Alia2+ Plus,Mujer,30 a 59,2.61 a 4.00,58,10333554.4
+09,2015,Alia2+ Plus,Mujer,30 a 59,4.01 a 6.00,49,11115940.28
+09,2015,Alia2+ Plus,Mujer,30 a 59,6.01 a 9.00,82,28789737.17
+09,2015,Alia2+ Plus,Mujer,30 a 59,9.01 a 12.00,131,57912462.1
+09,2015,Alia2+ Plus,Mujer,30 a 59,Más de 12,8,3766973.36
+09,2015,Alia2+ Plus,Mujer,60 o más,2.6 o menos,1,98203.63
+09,2015,Alia2+ Plus,Mujer,60 o más,2.61 a 4.00,1,157752.55
+09,2015,Alia2+ Plus,Mujer,60 o más,6.01 a 9.00,4,1556824.82
+09,2015,Alia2+ Plus,Mujer,60 o más,9.01 a 12.00,13,7364494.58
+09,2015,Alia2+ Plus,Mujer,60 o más,Más de 12,1,530386.94
+09,2015,Respalda2,Hombre,30 a 59,4.01 a 6.00,3,228174.76
+09,2015,Respalda2,Hombre,30 a 59,6.01 a 9.00,3,493598.44
+09,2015,Respalda2,Hombre,30 a 59,9.01 a 12.00,10,1811683.52
+09,2015,Respalda2,Hombre,30 a 59,Más de 12,3,1221881.66
+09,2015,Respalda2,Hombre,60 o más,2.6 o menos,1,198857.91
+09,2015,Respalda2,Hombre,60 o más,9.01 a 12.00,3,912206.99
+09,2015,Respalda2,Mujer,30 a 59,2.61 a 4.00,3,321390.65
+09,2015,Respalda2,Mujer,30 a 59,4.01 a 6.00,2,93638.89
+09,2015,Respalda2,Mujer,30 a 59,6.01 a 9.00,4,686978.6
+09,2015,Respalda2,Mujer,30 a 59,9.01 a 12.00,10,2100166.55
+09,2015,Respalda2,Mujer,30 a 59,Más de 12,1,291059.44
+09,2015,Respalda2,Mujer,60 o más,9.01 a 12.00,1,320927.13
+09,2015,Respalda2M,Hombre,No disponible,2.6 o menos,225,0.0
+09,2015,Respalda2M,Hombre,No disponible,2.61 a 4.00,855,0.0
+09,2015,Respalda2M,Hombre,No disponible,4.01 a 6.00,339,0.0
+09,2015,Respalda2M,Hombre,No disponible,6.01 a 9.00,355,0.0
+09,2015,Respalda2M,Hombre,No disponible,9.01 a 12.00,103,0.0
+09,2015,Respalda2M,Hombre,No disponible,Más de 12,6,0.0
+09,2015,Respalda2M,Mujer,No disponible,2.6 o menos,271,0.0
+09,2015,Respalda2M,Mujer,No disponible,2.61 a 4.00,931,0.0
+09,2015,Respalda2M,Mujer,No disponible,4.01 a 6.00,449,0.0
+09,2015,Respalda2M,Mujer,No disponible,6.01 a 9.00,302,0.0
+09,2015,Respalda2M,Mujer,No disponible,9.01 a 12.00,110,0.0
+09,2015,Respalda2M,Mujer,No disponible,Más de 12,7,0.0
+09,2016,Respalda2M,Hombre,No disponible,9.01 a 12.00,117,0.0
+09,2016,Tradicional,Mujer,29 o menos,2.6 o menos,4,1567294.71
+09,2016,Subsidios,Hombre,30 a 59,2.6 o menos,1,401309.59
+09,2016,Tradicional,Hombre,29 o menos,2.61 a 4.00,41,20125946.08
+09,2016,Respalda2,Mujer,60 o más,9.01 a 12.00,2,749232.94
+09,2016,Subsidios,Hombre,29 o menos,2.61 a 4.00,2,960920.09
+09,2016,Subsidios,Hombre,30 a 59,4.01 a 6.00,4,2316996.31
+09,2016,Fovissste pesos,Mujer,30 a 59,6.01 a 9.00,4,441024.91
+09,2016,Fovissste infonavit conyugal,Mujer,29 o menos,4.01 a 6.00,2,1243019.38
+09,2016,Fovissste infonavit conyugal,Mujer,30 a 59,9.01 a 12.00,2,2218569.44
+09,2016,Respalda2,Hombre,60 o más,9.01 a 12.00,1,332244.38
+09,2016,Pensionados,Mujer,60 o más,4.01 a 6.00,3,843922.87
+09,2016,Tradicional,Hombre,30 a 59,4.01 a 6.00,219,148719758.36
+09,2016,Pensionados,Hombre,60 o más,4.01 a 6.00,6,1552565.68
+09,2016,Pensionados,Mujer,60 o más,9.01 a 12.00,3,1458296.43
+09,2016,Alia2+ Plus,Hombre,30 a 59,4.01 a 6.00,41,10339995.57
+09,2016,Respalda2,Hombre,30 a 59,9.01 a 12.00,8,2327027.56
+09,2016,Fovissste infonavit conyugal,Mujer,29 o menos,2.6 o menos,1,397837.44
+09,2016,Tradicional,Mujer,60 o más,2.6 o menos,3,1102437.67
+09,2016,Subsidios,Mujer,30 a 59,2.6 o menos,1,356352.13
+09,2016,Alia2+ Plus,Hombre,29 o menos,9.01 a 12.00,3,981570.22
+09,2016,Respalda2,Mujer,30 a 59,6.01 a 9.00,6,784749.01
+09,2016,Alia2+ Plus,Hombre,30 a 59,Más de 12,10,5855466.92
+09,2016,Fovissste pesos,Hombre,29 o menos,2.61 a 4.00,2,73744.51
+09,2016,Fovissste pesos,Mujer,29 o menos,2.61 a 4.00,2,29485.39
+09,2016,Tradicional,Hombre,30 a 59,Más de 12,15,16780808.28
+09,2016,Alia2+ Plus,Mujer,30 a 59,4.01 a 6.00,45,10243017.45
+09,2016,Alia2+ Plus,Hombre,30 a 59,6.01 a 9.00,65,21800306.76
+09,2016,Respalda2M,Mujer,No disponible,4.01 a 6.00,499,0.0
+09,2016,Pensionados,Hombre,60 o más,6.01 a 9.00,3,1281912.03
+09,2016,Tradicional,Mujer,60 o más,2.61 a 4.00,17,9499013.16
+09,2016,Alia2+ Plus,Mujer,30 a 59,6.01 a 9.00,108,36740702.72
+09,2016,Tradicional,Hombre,60 o más,2.61 a 4.00,17,8740731.5
+09,2016,Alia2+ Plus,Mujer,30 a 59,2.6 o menos,3,420092.18
+09,2016,Tradicional,Hombre,60 o más,2.6 o menos,1,453636.09
+09,2016,Subsidios,Mujer,29 o menos,2.61 a 4.00,1,408834.25
+09,2016,Respalda2,Hombre,30 a 59,Más de 12,1,444994.97
+09,2016,Tradicional,Mujer,30 a 59,Más de 12,12,13516068.28
+09,2016,Respalda2,Hombre,30 a 59,2.61 a 4.00,2,106211.49
+09,2016,Alia2+ Plus,Mujer,60 o más,9.01 a 12.00,8,4441978.16
+09,2016,Fovissste infonavit conyugal,Mujer,29 o menos,9.01 a 12.00,1,1073144.0
+09,2016,Fovissste pesos,Hombre,29 o menos,9.01 a 12.00,1,43531.26
+09,2016,Alia2+ Plus,Hombre,60 o más,9.01 a 12.00,19,10089966.94
+09,2016,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,29,15077904.89
+09,2016,Respalda2,Mujer,30 a 59,4.01 a 6.00,2,167415.67
+09,2016,Respalda2,Mujer,30 a 59,9.01 a 12.00,8,2142022.93
+09,2016,Fovissste infonavit conyugal,Hombre,60 o más,4.01 a 6.00,1,743099.19
+09,2016,Tradicional,Hombre,30 a 59,2.6 o menos,18,7521186.03
+09,2016,Tradicional,Hombre,30 a 59,9.01 a 12.00,306,327186054.0
+09,2016,Respalda2,Mujer,30 a 59,2.61 a 4.00,3,253571.29
+09,2016,Respalda2M,Mujer,No disponible,6.01 a 9.00,353,0.0
+09,2016,Alia2+ Plus,Hombre,30 a 59,9.01 a 12.00,106,48993412.33
+09,2016,Respalda2M,Hombre,No disponible,2.6 o menos,240,0.0
+09,2016,Alia2+ Plus,Mujer,30 a 59,2.61 a 4.00,65,11130305.23
+09,2016,Tradicional,Hombre,29 o menos,9.01 a 12.00,23,22643874.59
+09,2016,Fovissste infonavit conyugal,Hombre,30 a 59,4.01 a 6.00,8,4934632.64
+09,2016,Pensionados,Hombre,60 o más,9.01 a 12.00,3,1263718.03
+09,2016,Tradicional,Mujer,30 a 59,9.01 a 12.00,397,432312800.63
+09,2016,Fovissste infonavit conyugal,Hombre,30 a 59,6.01 a 9.00,14,13742415.58
+09,2016,Fovissste pesos,Hombre,60 o más,Más de 12,1,690596.31
+09,2016,Fovissste infonavit conyugal,Hombre,30 a 59,2.6 o menos,1,391914.41
+09,2016,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,9,4480987.6
+09,2016,Fovissste infonavit conyugal,Hombre,29 o menos,2.6 o menos,1,413855.38
+09,2016,Tradicional,Mujer,29 o menos,6.01 a 9.00,97,86079958.69
+09,2016,Tradicional,Hombre,30 a 59,2.61 a 4.00,276,147181191.02
+09,2016,Tradicional,Hombre,60 o más,4.01 a 6.00,11,8484076.26
+09,2016,Tradicional,Hombre,60 o más,6.01 a 9.00,50,50583137.35
+09,2016,Tradicional,Hombre,29 o menos,4.01 a 6.00,32,20067732.34
+09,2016,Alia2+ Plus,Hombre,60 o más,6.01 a 9.00,4,1450298.32
+09,2016,Alia2+ Plus,Mujer,30 a 59,Más de 12,8,3771117.86
+09,2016,Respalda2,Hombre,60 o más,Más de 12,1,602868.94
+09,2016,Fovissste infonavit conyugal,Hombre,30 a 59,9.01 a 12.00,3,3269112.32
+09,2016,Alia2+ Plus,Hombre,60 o más,2.6 o menos,1,220271.42
+09,2016,Respalda2,Hombre,30 a 59,6.01 a 9.00,4,681808.13
+09,2016,Tradicional,Hombre,60 o más,9.01 a 12.00,76,88301032.82
+09,2016,Alia2+ Plus,Hombre,60 o más,2.61 a 4.00,2,555758.16
+09,2016,Tradicional,Mujer,60 o más,6.01 a 9.00,27,28278692.21
+09,2016,Fovissste infonavit conyugal,Mujer,30 a 59,2.6 o menos,3,1212569.57
+09,2016,Tradicional,Mujer,60 o más,4.01 a 6.00,14,9839729.27
+09,2016,Pensionados,Mujer,30 a 59,9.01 a 12.00,9,4345322.86
+09,2016,Alia2+ Plus,Hombre,29 o menos,6.01 a 9.00,1,238993.25
+09,2016,Tradicional,Mujer,30 a 59,2.6 o menos,23,9601621.67
+09,2016,Alia2+ Plus,Mujer,60 o más,6.01 a 9.00,2,789731.34
+09,2016,Tradicional,Hombre,29 o menos,6.01 a 9.00,83,74915804.34
+09,2016,Alia2+ Plus,Mujer,29 o menos,9.01 a 12.00,1,365181.81
+09,2016,Alia2+ Plus,Mujer,30 a 59,9.01 a 12.00,85,39696238.39
+09,2016,Respalda2M,Hombre,No disponible,2.61 a 4.00,971,0.0
+09,2016,Tradicional,Mujer,60 o más,9.01 a 12.00,43,51334937.24
+09,2016,Alia2+ Plus,Mujer,29 o menos,4.01 a 6.00,5,883411.67
+09,2016,Subsidios,Mujer,30 a 59,2.61 a 4.00,4,2282312.56
+09,2016,Fovissste pesos,Hombre,30 a 59,4.01 a 6.00,2,55650.73
+09,2016,Fovissste infonavit conyugal,Hombre,29 o menos,4.01 a 6.00,2,1320143.81
+09,2016,Fovissste pesos,Mujer,30 a 59,2.61 a 4.00,1,54918.39
+09,2016,Tradicional,Mujer,30 a 59,4.01 a 6.00,372,252843616.73
+09,2016,Fovissste pesos,Hombre,30 a 59,2.61 a 4.00,5,284303.96
+09,2016,Pensionados,Mujer,30 a 59,4.01 a 6.00,1,317641.75
+09,2016,Respalda2M,Hombre,No disponible,4.01 a 6.00,352,0.0
+09,2016,Fovissste infonavit conyugal,Hombre,60 o más,6.01 a 9.00,1,1039863.56
+09,2016,Tradicional,Hombre,29 o menos,2.6 o menos,3,1210443.97
+09,2016,Fovissste infonavit conyugal,Mujer,29 o menos,6.01 a 9.00,3,2653628.57
+09,2016,Alia2+ Plus,Mujer,60 o más,2.61 a 4.00,2,473570.65
+09,2016,Alia2+ Plus,Hombre,29 o menos,4.01 a 6.00,4,745420.86
+09,2016,Respalda2M,Mujer,No disponible,Más de 12,2,0.0
+09,2016,Subsidios,Mujer,29 o menos,4.01 a 6.00,1,539484.0
+09,2016,Fovissste pesos,Mujer,30 a 59,4.01 a 6.00,2,244710.15
+09,2016,Respalda2,Mujer,29 o menos,4.01 a 6.00,1,44306.12
+09,2016,Tradicional,Mujer,29 o menos,2.61 a 4.00,77,38305281.26
+09,2016,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,17,16258599.58
+09,2016,Fovissste pesos,Hombre,30 a 59,9.01 a 12.00,3,384875.86
+09,2016,Tradicional,Mujer,29 o menos,4.01 a 6.00,62,40060580.47
+09,2016,Respalda2M,Mujer,No disponible,2.6 o menos,307,0.0
+09,2016,Fovissste pesos,Hombre,30 a 59,6.01 a 9.00,4,355879.92
+09,2016,Respalda2M,Mujer,No disponible,9.01 a 12.00,140,0.0
+09,2016,Alia2+ Plus,Mujer,29 o menos,6.01 a 9.00,6,1529662.66
+09,2016,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,9,6516685.82
+09,2016,Fovissste pesos,Mujer,30 a 59,9.01 a 12.00,6,929641.79
+09,2016,Tradicional,Mujer,30 a 59,6.01 a 9.00,806,754848660.09
+09,2016,Tradicional,Mujer,29 o menos,9.01 a 12.00,26,25039244.01
+09,2016,Pensionados,Hombre,60 o más,2.61 a 4.00,2,448183.09
+09,2016,Respalda2M,Hombre,No disponible,6.01 a 9.00,400,0.0
+09,2016,Pensionados,Mujer,30 a 59,6.01 a 9.00,3,1394131.39
+09,2016,Alia2+ Plus,Hombre,60 o más,4.01 a 6.00,5,1639265.3
+09,2016,Pensionados,Mujer,60 o más,6.01 a 9.00,11,4320585.06
+09,2016,Tradicional,Hombre,60 o más,Más de 12,2,2844179.88
+09,2016,Alia2+ Plus,Hombre,30 a 59,2.61 a 4.00,57,10434244.76
+09,2016,Respalda2M,Hombre,No disponible,Más de 12,5,0.0
+09,2016,Fovissste infonavit conyugal,Hombre,29 o menos,2.61 a 4.00,3,1399271.85
+09,2016,Respalda2M,Mujer,No disponible,2.61 a 4.00,987,0.0
+09,2016,Pensionados,Hombre,30 a 59,6.01 a 9.00,1,456932.88
+09,2016,Tradicional,Mujer,30 a 59,2.61 a 4.00,399,212631451.88
+09,2016,Alia2+ Plus,Mujer,60 o más,4.01 a 6.00,1,245937.38
+09,2016,Subsidios,Mujer,30 a 59,4.01 a 6.00,4,2537252.31
+09,2016,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,17,8649423.57
+09,2016,Subsidios,Hombre,30 a 59,2.61 a 4.00,11,5572379.44
+09,2016,Fovissste pesos,Mujer,60 o más,9.01 a 12.00,1,295740.09
+09,2016,Alia2+ Plus,Hombre,30 a 59,2.6 o menos,2,200114.94
+09,2016,Alia2+ Plus,Hombre,29 o menos,2.61 a 4.00,17,2530287.76
+09,2016,Alia2+ Plus,Mujer,29 o menos,2.61 a 4.00,17,2366174.31
+09,2016,Tradicional,Hombre,30 a 59,6.01 a 9.00,628,583353415.5
+09,2017,Tradicional,Hombre,29 o menos,2.6 o menos,2,792971.75
+09,2017,Tradicional,Hombre,29 o menos,2.61 a 4.00,28,13635920.72
+09,2017,Tradicional,Hombre,29 o menos,4.01 a 6.00,15,10065807.95
+09,2017,Tradicional,Hombre,29 o menos,6.01 a 9.00,62,56093276.54
+09,2017,Tradicional,Hombre,29 o menos,9.01 a 12.00,15,15806152.59
+09,2017,Tradicional,Hombre,30 a 59,2.6 o menos,10,4120047.66
+09,2017,Tradicional,Hombre,30 a 59,2.61 a 4.00,190,101694705.94
+09,2017,Tradicional,Hombre,30 a 59,4.01 a 6.00,178,122107662.03
+09,2017,Tradicional,Hombre,30 a 59,6.01 a 9.00,422,408658563.11
+09,2017,Tradicional,Hombre,30 a 59,9.01 a 12.00,230,256464346.03
+09,2017,Tradicional,Hombre,60 o más,2.6 o menos,1,475282.25
+09,2017,Tradicional,Hombre,60 o más,2.61 a 4.00,11,6350939.4
+09,2017,Tradicional,Hombre,60 o más,4.01 a 6.00,12,8266049.01
+09,2017,Tradicional,Hombre,60 o más,6.01 a 9.00,29,30591749.35
+09,2017,Tradicional,Hombre,60 o más,9.01 a 12.00,57,71027895.01
+09,2017,Tradicional,Mujer,29 o menos,2.61 a 4.00,39,20257411.51
+09,2017,Tradicional,Mujer,29 o menos,4.01 a 6.00,22,14592962.9
+09,2017,Tradicional,Mujer,29 o menos,6.01 a 9.00,41,37107814.89
+09,2017,Tradicional,Mujer,29 o menos,9.01 a 12.00,19,19067574.65
+09,2017,Tradicional,Mujer,30 a 59,2.6 o menos,24,9851758.97
+09,2017,Tradicional,Mujer,30 a 59,2.61 a 4.00,319,171065418.52
+09,2017,Tradicional,Mujer,30 a 59,4.01 a 6.00,261,179071615.88
+09,2017,Tradicional,Mujer,30 a 59,6.01 a 9.00,524,509684643.22
+09,2017,Tradicional,Mujer,30 a 59,9.01 a 12.00,273,301946007.04
+09,2017,Tradicional,Mujer,60 o más,2.6 o menos,4,1877521.0
+09,2017,Tradicional,Mujer,60 o más,2.61 a 4.00,13,7906918.5
+09,2017,Tradicional,Mujer,60 o más,4.01 a 6.00,14,10623333.33
+09,2017,Tradicional,Mujer,60 o más,6.01 a 9.00,32,33068869.43
+09,2017,Tradicional,Mujer,60 o más,9.01 a 12.00,36,45273882.19
+09,2017,Fovissste infonavit conyugal,Hombre,29 o menos,2.61 a 4.00,4,1911264.79
+09,2017,Fovissste infonavit conyugal,Hombre,29 o menos,6.01 a 9.00,2,2018287.19
+09,2017,Fovissste infonavit conyugal,Hombre,30 a 59,2.6 o menos,2,892761.15
+09,2017,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,13,6673426.72
+09,2017,Fovissste infonavit conyugal,Hombre,30 a 59,4.01 a 6.00,5,3374526.31
+09,2017,Fovissste infonavit conyugal,Hombre,30 a 59,6.01 a 9.00,13,13535179.0
+09,2017,Fovissste infonavit conyugal,Mujer,29 o menos,2.6 o menos,2,868234.94
+09,2017,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,3,1398251.35
+09,2017,Fovissste infonavit conyugal,Mujer,29 o menos,4.01 a 6.00,2,1395948.31
+09,2017,Fovissste infonavit conyugal,Mujer,29 o menos,6.01 a 9.00,1,834262.5
+09,2017,Fovissste infonavit conyugal,Mujer,30 a 59,2.6 o menos,2,775328.34
+09,2017,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,19,10208327.59
+09,2017,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,18,12373545.54
+09,2017,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,13,13001697.08
+09,2017,Fovissste infonavit conyugal,Mujer,30 a 59,9.01 a 12.00,2,2291219.63
+09,2017,Fovissste infonavit conyugal,Mujer,60 o más,6.01 a 9.00,1,1127163.88
+09,2017,Fovissste pesos,Hombre,30 a 59,4.01 a 6.00,1,55701.42
+09,2017,Fovissste pesos,Hombre,30 a 59,6.01 a 9.00,1,45108.17
+09,2017,Fovissste pesos,Hombre,30 a 59,9.01 a 12.00,3,422290.27
+09,2017,Fovissste pesos,Mujer,29 o menos,2.61 a 4.00,1,28736.11
+09,2017,Fovissste pesos,Mujer,30 a 59,4.01 a 6.00,1,60757.21
+09,2017,Fovissste pesos,Mujer,30 a 59,9.01 a 12.00,2,243602.88
+09,2017,Fovissste pesos,Mujer,60 o más,9.01 a 12.00,1,369072.38
+09,2017,Pensionados,Hombre,60 o más,2.61 a 4.00,2,373323.89
+09,2017,Pensionados,Hombre,60 o más,6.01 a 9.00,1,486098.81
+09,2017,Pensionados,Hombre,60 o más,9.01 a 12.00,3,1530254.37
+09,2017,Pensionados,Mujer,30 a 59,2.61 a 4.00,1,245339.0
+09,2017,Pensionados,Mujer,30 a 59,6.01 a 9.00,5,2506700.66
+09,2017,Pensionados,Mujer,30 a 59,9.01 a 12.00,6,2995790.19
+09,2017,Pensionados,Mujer,60 o más,4.01 a 6.00,1,388774.59
+09,2017,Pensionados,Mujer,60 o más,6.01 a 9.00,1,474432.44
+09,2017,Alia2+ Plus,Hombre,29 o menos,2.61 a 4.00,9,1324714.46
+09,2017,Alia2+ Plus,Hombre,29 o menos,4.01 a 6.00,9,1782371.15
+09,2017,Alia2+ Plus,Hombre,29 o menos,6.01 a 9.00,8,1941669.86
+09,2017,Alia2+ Plus,Hombre,29 o menos,9.01 a 12.00,4,1372874.54
+09,2017,Alia2+ Plus,Hombre,30 a 59,2.6 o menos,5,728037.12
+09,2017,Alia2+ Plus,Hombre,30 a 59,2.61 a 4.00,43,7724688.22
+09,2017,Alia2+ Plus,Hombre,30 a 59,4.01 a 6.00,35,8663783.29
+09,2017,Alia2+ Plus,Hombre,30 a 59,6.01 a 9.00,95,33063562.66
+09,2017,Alia2+ Plus,Hombre,30 a 59,9.01 a 12.00,100,47974692.64
+09,2017,Alia2+ Plus,Hombre,60 o más,2.61 a 4.00,1,240742.27
+09,2017,Alia2+ Plus,Hombre,60 o más,4.01 a 6.00,2,667855.72
+09,2017,Alia2+ Plus,Hombre,60 o más,6.01 a 9.00,14,6305998.52
+09,2017,Alia2+ Plus,Hombre,60 o más,9.01 a 12.00,19,11224269.23
+09,2017,Alia2+ Plus,Mujer,29 o menos,2.6 o menos,1,111807.59
+09,2017,Alia2+ Plus,Mujer,29 o menos,2.61 a 4.00,10,1402104.51
+09,2017,Alia2+ Plus,Mujer,29 o menos,4.01 a 6.00,4,800266.63
+09,2017,Alia2+ Plus,Mujer,29 o menos,6.01 a 9.00,6,1620224.62
+09,2017,Alia2+ Plus,Mujer,29 o menos,9.01 a 12.00,4,1370516.16
+09,2017,Alia2+ Plus,Mujer,30 a 59,2.6 o menos,4,543195.81
+09,2017,Alia2+ Plus,Mujer,30 a 59,2.61 a 4.00,61,11032221.9
+09,2017,Alia2+ Plus,Mujer,30 a 59,4.01 a 6.00,80,18712628.69
+09,2017,Alia2+ Plus,Mujer,30 a 59,6.01 a 9.00,92,30771475.21
+09,2017,Alia2+ Plus,Mujer,30 a 59,9.01 a 12.00,104,48394471.17
+09,2017,Alia2+ Plus,Mujer,60 o más,2.61 a 4.00,1,232420.38
+09,2017,Alia2+ Plus,Mujer,60 o más,4.01 a 6.00,2,594045.85
+09,2017,Alia2+ Plus,Mujer,60 o más,6.01 a 9.00,5,2211882.78
+09,2017,Alia2+ Plus,Mujer,60 o más,9.01 a 12.00,7,4357105.45
+09,2017,Respalda2,Hombre,30 a 59,4.01 a 6.00,3,279178.08
+09,2017,Respalda2,Hombre,30 a 59,6.01 a 9.00,1,95936.26
+09,2017,Respalda2,Hombre,30 a 59,9.01 a 12.00,8,2565858.24
+09,2017,Respalda2,Hombre,60 o más,2.6 o menos,1,327074.94
+09,2017,Respalda2,Mujer,30 a 59,4.01 a 6.00,1,91183.3
+09,2017,Respalda2,Mujer,30 a 59,6.01 a 9.00,3,521852.8
+09,2017,Respalda2,Mujer,30 a 59,9.01 a 12.00,8,2217279.11
+09,2017,Respalda2,Mujer,60 o más,6.01 a 9.00,1,404432.5
+09,2017,Respalda2,Mujer,60 o más,9.01 a 12.00,1,373934.69
+09,2017,Respalda2M,Hombre,29 o menos,2.6 o menos,1,0.0
+09,2017,Respalda2M,Hombre,29 o menos,2.61 a 4.00,13,0.0
+09,2017,Respalda2M,Hombre,29 o menos,4.01 a 6.00,2,0.0
+09,2017,Respalda2M,Hombre,29 o menos,6.01 a 9.00,5,0.0
+09,2017,Respalda2M,Hombre,30 a 59,2.6 o menos,25,0.0
+09,2017,Respalda2M,Hombre,30 a 59,2.61 a 4.00,192,0.0
+09,2017,Respalda2M,Hombre,30 a 59,4.01 a 6.00,75,0.0
+09,2017,Respalda2M,Hombre,30 a 59,6.01 a 9.00,82,0.0
+09,2017,Respalda2M,Hombre,30 a 59,9.01 a 12.00,30,0.0
+09,2017,Respalda2M,Hombre,60 o más,4.01 a 6.00,1,0.0
+09,2017,Respalda2M,Mujer,29 o menos,2.6 o menos,4,0.0
+09,2017,Respalda2M,Mujer,29 o menos,2.61 a 4.00,20,0.0
+09,2017,Respalda2M,Mujer,29 o menos,4.01 a 6.00,3,0.0
+09,2017,Respalda2M,Mujer,29 o menos,6.01 a 9.00,4,0.0
+09,2017,Respalda2M,Mujer,30 a 59,2.6 o menos,46,0.0
+09,2017,Respalda2M,Mujer,30 a 59,2.61 a 4.00,224,0.0
+09,2017,Respalda2M,Mujer,30 a 59,4.01 a 6.00,104,0.0
+09,2017,Respalda2M,Mujer,30 a 59,6.01 a 9.00,103,0.0
+09,2017,Respalda2M,Mujer,30 a 59,9.01 a 12.00,35,0.0
+09,2017,Respalda2M,Mujer,60 o más,6.01 a 9.00,2,0.0
+09,2018,Tradicional,Hombre,29 o menos,2.6 o menos,2,1092649.36
+09,2018,Tradicional,Hombre,29 o menos,2.61 a 4.00,19,10859267.44
+09,2018,Tradicional,Hombre,29 o menos,4.01 a 6.00,9,5714876.94
+09,2018,Tradicional,Hombre,29 o menos,6.01 a 9.00,34,30364750.23
+09,2018,Tradicional,Hombre,29 o menos,9.01 a 12.00,9,9357585.95
+09,2018,Tradicional,Hombre,30 a 59,2.6 o menos,23,9924943.26
+09,2018,Tradicional,Hombre,30 a 59,2.61 a 4.00,194,107309675.98
+09,2018,Tradicional,Hombre,30 a 59,4.01 a 6.00,151,104945800.37
+09,2018,Tradicional,Hombre,30 a 59,6.01 a 9.00,347,335994413.69
+09,2018,Tradicional,Hombre,30 a 59,9.01 a 12.00,183,209423303.57
+09,2018,Tradicional,Hombre,60 o más,2.6 o menos,2,913299.51
+09,2018,Tradicional,Hombre,60 o más,2.61 a 4.00,11,6468599.99
+09,2018,Tradicional,Hombre,60 o más,4.01 a 6.00,14,10321463.98
+09,2018,Tradicional,Hombre,60 o más,6.01 a 9.00,41,44196828.3
+09,2018,Tradicional,Hombre,60 o más,9.01 a 12.00,41,48112454.69
+09,2018,Tradicional,Mujer,29 o menos,2.61 a 4.00,29,15391897.88
+09,2018,Tradicional,Mujer,29 o menos,4.01 a 6.00,21,14128309.31
+09,2018,Tradicional,Mujer,29 o menos,6.01 a 9.00,36,31907335.09
+09,2018,Tradicional,Mujer,29 o menos,9.01 a 12.00,12,12803580.93
+09,2018,Tradicional,Mujer,30 a 59,2.6 o menos,20,8891042.45
+09,2018,Tradicional,Mujer,30 a 59,2.61 a 4.00,213,117831955.76
+09,2018,Tradicional,Mujer,30 a 59,4.01 a 6.00,223,159410529.44
+09,2018,Tradicional,Mujer,30 a 59,6.01 a 9.00,405,400375491.49
+09,2018,Tradicional,Mujer,30 a 59,9.01 a 12.00,199,228190474.23
+09,2018,Tradicional,Mujer,60 o más,2.6 o menos,2,920629.05
+09,2018,Tradicional,Mujer,60 o más,2.61 a 4.00,14,8113214.02
+09,2018,Tradicional,Mujer,60 o más,4.01 a 6.00,16,13175433.37
+09,2018,Tradicional,Mujer,60 o más,6.01 a 9.00,22,24234267.6
+09,2018,Tradicional,Mujer,60 o más,9.01 a 12.00,42,50962118.74
+09,2018,Fovissste infonavit conyugal,Hombre,29 o menos,2.61 a 4.00,3,1421323.15
+09,2018,Fovissste infonavit conyugal,Hombre,30 a 59,2.6 o menos,4,1476746.4
+09,2018,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,14,7400038.76
+09,2018,Fovissste infonavit conyugal,Hombre,30 a 59,4.01 a 6.00,9,6541869.84
+09,2018,Fovissste infonavit conyugal,Hombre,30 a 59,6.01 a 9.00,7,6752729.71
+09,2018,Fovissste infonavit conyugal,Hombre,30 a 59,9.01 a 12.00,3,3754102.85
+09,2018,Fovissste infonavit conyugal,Hombre,60 o más,4.01 a 6.00,1,667812.67
+09,2018,Fovissste infonavit conyugal,Hombre,60 o más,6.01 a 9.00,1,1308873.24
+09,2018,Fovissste infonavit conyugal,Mujer,29 o menos,2.6 o menos,1,426931.34
+09,2018,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,12,5891930.55
+09,2018,Fovissste infonavit conyugal,Mujer,29 o menos,4.01 a 6.00,1,579973.31
+09,2018,Fovissste infonavit conyugal,Mujer,29 o menos,6.01 a 9.00,1,866564.54
+09,2018,Fovissste infonavit conyugal,Mujer,30 a 59,2.6 o menos,3,1250475.89
+09,2018,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,31,16710623.75
+09,2018,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,11,7771365.58
+09,2018,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,14,13890173.37
+09,2018,Fovissste infonavit conyugal,Mujer,30 a 59,9.01 a 12.00,6,7106695.16
+09,2018,Fovissste pesos,Hombre,29 o menos,4.01 a 6.00,1,27059.24
+09,2018,Fovissste pesos,Hombre,30 a 59,9.01 a 12.00,1,177250.46
+09,2018,Fovissste pesos,Mujer,30 a 59,9.01 a 12.00,1,79848.26
+09,2018,Pensionados,Hombre,30 a 59,9.01 a 12.00,3,1517757.63
+09,2018,Pensionados,Hombre,60 o más,6.01 a 9.00,2,782873.84
+09,2018,Pensionados,Hombre,60 o más,9.01 a 12.00,4,1698230.64
+09,2018,Pensionados,Mujer,30 a 59,9.01 a 12.00,4,2227016.48
+09,2018,Pensionados,Mujer,60 o más,6.01 a 9.00,1,493777.15
+09,2018,Pensionados,Mujer,60 o más,9.01 a 12.00,2,1027458.45
+09,2018,Alia2+ Plus,Hombre,29 o menos,2.6 o menos,2,244643.72
+09,2018,Alia2+ Plus,Hombre,29 o menos,2.61 a 4.00,13,1954442.16
+09,2018,Alia2+ Plus,Hombre,29 o menos,4.01 a 6.00,6,1043922.01
+09,2018,Alia2+ Plus,Hombre,29 o menos,6.01 a 9.00,1,250260.32
+09,2018,Alia2+ Plus,Hombre,29 o menos,9.01 a 12.00,1,358309.68
+09,2018,Alia2+ Plus,Hombre,30 a 59,2.6 o menos,1,234114.45
+09,2018,Alia2+ Plus,Hombre,30 a 59,2.61 a 4.00,29,5290478.22
+09,2018,Alia2+ Plus,Hombre,30 a 59,4.01 a 6.00,30,6965347.51
+09,2018,Alia2+ Plus,Hombre,30 a 59,6.01 a 9.00,78,28236300.7
+09,2018,Alia2+ Plus,Hombre,30 a 59,9.01 a 12.00,79,38391713.49
+09,2018,Alia2+ Plus,Hombre,60 o más,2.6 o menos,1,143290.63
+09,2018,Alia2+ Plus,Hombre,60 o más,4.01 a 6.00,1,327243.48
+09,2018,Alia2+ Plus,Hombre,60 o más,6.01 a 9.00,9,4449679.78
+09,2018,Alia2+ Plus,Hombre,60 o más,9.01 a 12.00,17,10777767.34
+09,2018,Alia2+ Plus,Mujer,29 o menos,2.6 o menos,2,245395.79
+09,2018,Alia2+ Plus,Mujer,29 o menos,2.61 a 4.00,9,1410026.3
+09,2018,Alia2+ Plus,Mujer,29 o menos,4.01 a 6.00,6,1119616.11
+09,2018,Alia2+ Plus,Mujer,29 o menos,6.01 a 9.00,5,1392358.16
+09,2018,Alia2+ Plus,Mujer,29 o menos,9.01 a 12.00,2,724351.19
+09,2018,Alia2+ Plus,Mujer,30 a 59,2.6 o menos,2,318427.01
+09,2018,Alia2+ Plus,Mujer,30 a 59,2.61 a 4.00,65,11670980.87
+09,2018,Alia2+ Plus,Mujer,30 a 59,4.01 a 6.00,51,13011601.87
+09,2018,Alia2+ Plus,Mujer,30 a 59,6.01 a 9.00,80,28908058.88
+09,2018,Alia2+ Plus,Mujer,30 a 59,9.01 a 12.00,77,37458895.95
+09,2018,Alia2+ Plus,Mujer,60 o más,2.61 a 4.00,1,287321.26
+09,2018,Alia2+ Plus,Mujer,60 o más,6.01 a 9.00,6,2805694.02
+09,2018,Alia2+ Plus,Mujer,60 o más,9.01 a 12.00,12,7148275.1
+09,2018,Respalda2,Hombre,30 a 59,4.01 a 6.00,1,190326.22
+09,2018,Respalda2,Hombre,30 a 59,6.01 a 9.00,4,641144.78
+09,2018,Respalda2,Hombre,30 a 59,9.01 a 12.00,9,2685659.26
+09,2018,Respalda2,Hombre,60 o más,2.61 a 4.00,1,216157.88
+09,2018,Respalda2,Hombre,60 o más,9.01 a 12.00,1,360193.06
+09,2018,Respalda2,Mujer,29 o menos,6.01 a 9.00,1,22356.14
+09,2018,Respalda2,Mujer,30 a 59,2.61 a 4.00,2,171628.92
+09,2018,Respalda2,Mujer,30 a 59,4.01 a 6.00,1,175933.79
+09,2018,Respalda2,Mujer,30 a 59,6.01 a 9.00,4,554440.57
+09,2018,Respalda2,Mujer,30 a 59,9.01 a 12.00,8,1717161.65
+09,2018,Respalda2,Mujer,60 o más,9.01 a 12.00,1,379829.92
+09,2019,Tradicional,Hombre,29 o menos,2.6 o menos,3,1272121.68
+09,2019,Tradicional,Hombre,29 o menos,2.61 a 4.00,29,15690731.95
+09,2019,Tradicional,Hombre,29 o menos,4.01 a 6.00,6,4595252.94
+09,2019,Tradicional,Hombre,29 o menos,6.01 a 9.00,36,35228565.28
+09,2019,Tradicional,Hombre,29 o menos,9.01 a 12.00,11,11551185.46
+09,2019,Tradicional,Hombre,30 a 59,2.6 o menos,12,5729905.4
+09,2019,Tradicional,Hombre,30 a 59,2.61 a 4.00,166,101534822.4
+09,2019,Tradicional,Hombre,30 a 59,4.01 a 6.00,149,113198512.47
+09,2019,Tradicional,Hombre,30 a 59,6.01 a 9.00,327,341013729.61
+09,2019,Tradicional,Hombre,30 a 59,9.01 a 12.00,136,162564875.63
+09,2019,Tradicional,Hombre,30 a 59,Más de 12,6,7632963.7
+09,2019,Tradicional,Hombre,60 o más,2.61 a 4.00,1,607337.77
+09,2019,Tradicional,Hombre,60 o más,4.01 a 6.00,10,8302360.28
+09,2019,Tradicional,Hombre,60 o más,6.01 a 9.00,29,34919535.52
+09,2019,Tradicional,Hombre,60 o más,9.01 a 12.00,26,33978387.36
+09,2019,Tradicional,Hombre,60 o más,Más de 12,3,4359674.45
+09,2019,Tradicional,Mujer,29 o menos,2.6 o menos,3,1453646.18
+09,2019,Tradicional,Mujer,29 o menos,2.61 a 4.00,18,9466490.01
+09,2019,Tradicional,Mujer,29 o menos,4.01 a 6.00,13,9081735.87
+09,2019,Tradicional,Mujer,29 o menos,6.01 a 9.00,33,32161188.43
+09,2019,Tradicional,Mujer,29 o menos,9.01 a 12.00,15,15611306.65
+09,2019,Tradicional,Mujer,30 a 59,2.6 o menos,19,9704808.78
+09,2019,Tradicional,Mujer,30 a 59,2.61 a 4.00,223,134243192.73
+09,2019,Tradicional,Mujer,30 a 59,4.01 a 6.00,206,159571235.13
+09,2019,Tradicional,Mujer,30 a 59,6.01 a 9.00,382,402692290.77
+09,2019,Tradicional,Mujer,30 a 59,9.01 a 12.00,167,201370316.69
+09,2019,Tradicional,Mujer,30 a 59,Más de 12,6,8227448.51
+09,2019,Tradicional,Mujer,60 o más,2.6 o menos,1,46200.0
+09,2019,Tradicional,Mujer,60 o más,2.61 a 4.00,10,6594868.03
+09,2019,Tradicional,Mujer,60 o más,4.01 a 6.00,6,4903734.77
+09,2019,Tradicional,Mujer,60 o más,6.01 a 9.00,8,9722693.61
+09,2019,Tradicional,Mujer,60 o más,9.01 a 12.00,18,25142660.99
+09,2019,Fovissste infonavit conyugal,Hombre,29 o menos,6.01 a 9.00,1,925554.78
+09,2019,Fovissste infonavit conyugal,Hombre,30 a 59,2.6 o menos,2,1015957.52
+09,2019,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,10,5687414.95
+09,2019,Fovissste infonavit conyugal,Hombre,30 a 59,4.01 a 6.00,6,4442786.41
+09,2019,Fovissste infonavit conyugal,Hombre,30 a 59,6.01 a 9.00,6,6293465.3
+09,2019,Fovissste infonavit conyugal,Hombre,60 o más,6.01 a 9.00,1,1230645.43
+09,2019,Fovissste infonavit conyugal,Mujer,29 o menos,2.6 o menos,1,330061.32
+09,2019,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,1,553575.45
+09,2019,Fovissste infonavit conyugal,Mujer,29 o menos,4.01 a 6.00,1,752726.56
+09,2019,Fovissste infonavit conyugal,Mujer,29 o menos,6.01 a 9.00,1,885177.64
+09,2019,Fovissste infonavit conyugal,Mujer,30 a 59,2.6 o menos,3,1312638.95
+09,2019,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,20,11270655.37
+09,2019,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,14,10185158.81
+09,2019,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,12,12098193.93
+09,2019,Fovissste infonavit conyugal,Mujer,30 a 59,9.01 a 12.00,2,2357057.26
+09,2019,Pensionados,Hombre,30 a 59,9.01 a 12.00,1,521096.71
+09,2019,Pensionados,Hombre,60 o más,6.01 a 9.00,2,714756.99
+09,2019,Pensionados,Hombre,60 o más,9.01 a 12.00,1,289878.58
+09,2019,Pensionados,Mujer,30 a 59,6.01 a 9.00,4,1868928.25
+09,2019,Pensionados,Mujer,60 o más,4.01 a 6.00,2,786908.52
+09,2019,Pensionados,Mujer,60 o más,6.01 a 9.00,2,1047938.26
+09,2019,Pensionados,Mujer,60 o más,9.01 a 12.00,3,1223846.02
+09,2019,Alia2+ Plus,Hombre,29 o menos,2.6 o menos,2,210942.91
+09,2019,Alia2+ Plus,Hombre,29 o menos,2.61 a 4.00,6,976008.01
+09,2019,Alia2+ Plus,Hombre,29 o menos,4.01 a 6.00,4,757017.15
+09,2019,Alia2+ Plus,Hombre,29 o menos,6.01 a 9.00,3,858632.41
+09,2019,Alia2+ Plus,Hombre,29 o menos,9.01 a 12.00,7,2603658.11
+09,2019,Alia2+ Plus,Hombre,30 a 59,2.6 o menos,1,134068.01
+09,2019,Alia2+ Plus,Hombre,30 a 59,2.61 a 4.00,39,7850372.37
+09,2019,Alia2+ Plus,Hombre,30 a 59,4.01 a 6.00,37,9460571.41
+09,2019,Alia2+ Plus,Hombre,30 a 59,6.01 a 9.00,75,29120392.59
+09,2019,Alia2+ Plus,Hombre,30 a 59,9.01 a 12.00,66,33141500.46
+09,2019,Alia2+ Plus,Hombre,30 a 59,Más de 12,5,3289716.92
+09,2019,Alia2+ Plus,Hombre,60 o más,2.6 o menos,1,158260.95
+09,2019,Alia2+ Plus,Hombre,60 o más,2.61 a 4.00,1,236296.78
+09,2019,Alia2+ Plus,Hombre,60 o más,6.01 a 9.00,8,3717387.61
+09,2019,Alia2+ Plus,Hombre,60 o más,9.01 a 12.00,17,11810165.12
+09,2019,Alia2+ Plus,Hombre,60 o más,Más de 12,3,2520324.26
+09,2019,Alia2+ Plus,Mujer,29 o menos,2.6 o menos,2,285969.41
+09,2019,Alia2+ Plus,Mujer,29 o menos,2.61 a 4.00,7,1185112.39
+09,2019,Alia2+ Plus,Mujer,29 o menos,4.01 a 6.00,3,719595.01
+09,2019,Alia2+ Plus,Mujer,29 o menos,6.01 a 9.00,8,2543810.73
+09,2019,Alia2+ Plus,Mujer,29 o menos,9.01 a 12.00,3,1138353.3
+09,2019,Alia2+ Plus,Mujer,30 a 59,2.6 o menos,4,733816.6
+09,2019,Alia2+ Plus,Mujer,30 a 59,2.61 a 4.00,63,12595546.58
+09,2019,Alia2+ Plus,Mujer,30 a 59,4.01 a 6.00,62,17720143.46
+09,2019,Alia2+ Plus,Mujer,30 a 59,6.01 a 9.00,85,33356956.88
+09,2019,Alia2+ Plus,Mujer,30 a 59,9.01 a 12.00,60,31458860.8
+09,2019,Alia2+ Plus,Mujer,30 a 59,Más de 12,5,2572286.29
+09,2019,Alia2+ Plus,Mujer,60 o más,2.61 a 4.00,1,316341.73
+09,2019,Alia2+ Plus,Mujer,60 o más,4.01 a 6.00,4,1314791.25
+09,2019,Alia2+ Plus,Mujer,60 o más,6.01 a 9.00,4,2338118.23
+09,2019,Alia2+ Plus,Mujer,60 o más,9.01 a 12.00,12,7536293.02
+09,2019,Alia2+ Plus,Mujer,60 o más,Más de 12,1,945501.06
+09,2019,Respalda2,Hombre,30 a 59,2.61 a 4.00,1,82373.83
+09,2019,Respalda2,Hombre,30 a 59,4.01 a 6.00,1,50477.62
+09,2019,Respalda2,Hombre,30 a 59,6.01 a 9.00,7,1077049.53
+09,2019,Respalda2,Hombre,30 a 59,9.01 a 12.00,15,2964661.59
+09,2019,Respalda2,Hombre,30 a 59,Más de 12,1,381694.81
+09,2019,Respalda2,Mujer,30 a 59,2.61 a 4.00,2,87764.98
+09,2019,Respalda2,Mujer,30 a 59,6.01 a 9.00,6,835373.46
+09,2019,Respalda2,Mujer,30 a 59,9.01 a 12.00,12,3099517.16
+09,2019,Respalda2,Mujer,60 o más,6.01 a 9.00,1,198939.26
+09,2020,Tradicional,Hombre,29 o menos,2.6 o menos,4,1788406.75
+09,2020,Tradicional,Hombre,29 o menos,2.61 a 4.00,19,11169991.25
+09,2020,Tradicional,Hombre,29 o menos,4.01 a 6.00,26,19002883.02
+09,2020,Tradicional,Hombre,29 o menos,6.01 a 9.00,46,45958870.08
+09,2020,Tradicional,Hombre,29 o menos,9.01 a 12.00,16,18591940.62
+09,2020,Tradicional,Hombre,30 a 59,2.6 o menos,12,5882931.41
+09,2020,Tradicional,Hombre,30 a 59,2.61 a 4.00,177,106986314.96
+09,2020,Tradicional,Hombre,30 a 59,4.01 a 6.00,145,112697270.21
+09,2020,Tradicional,Hombre,30 a 59,6.01 a 9.00,350,368139782.93
+09,2020,Tradicional,Hombre,30 a 59,9.01 a 12.00,132,161217659.38
+09,2020,Tradicional,Hombre,30 a 59,Más de 12,8,9837470.73
+09,2020,Tradicional,Hombre,60 o más,2.61 a 4.00,4,2608374.89
+09,2020,Tradicional,Hombre,60 o más,4.01 a 6.00,7,6009240.52
+09,2020,Tradicional,Hombre,60 o más,6.01 a 9.00,18,22116284.45
+09,2020,Tradicional,Hombre,60 o más,9.01 a 12.00,17,23989882.11
+09,2020,Tradicional,Hombre,60 o más,Más de 12,1,1762502.55
+09,2020,Tradicional,Mujer,29 o menos,2.6 o menos,9,4085070.74
+09,2020,Tradicional,Mujer,29 o menos,2.61 a 4.00,40,23349679.88
+09,2020,Tradicional,Mujer,29 o menos,4.01 a 6.00,26,19734194.41
+09,2020,Tradicional,Mujer,29 o menos,6.01 a 9.00,62,60755104.04
+09,2020,Tradicional,Mujer,29 o menos,9.01 a 12.00,28,30644897.17
+09,2020,Tradicional,Mujer,30 a 59,2.6 o menos,20,9699208.25
+09,2020,Tradicional,Mujer,30 a 59,2.61 a 4.00,266,159864367.49
+09,2020,Tradicional,Mujer,30 a 59,4.01 a 6.00,229,181093529.9
+09,2020,Tradicional,Mujer,30 a 59,6.01 a 9.00,420,455308143.51
+09,2020,Tradicional,Mujer,30 a 59,9.01 a 12.00,147,183799704.14
+09,2020,Tradicional,Mujer,30 a 59,Más de 12,3,4039404.26
+09,2020,Tradicional,Mujer,60 o más,2.61 a 4.00,7,4632308.45
+09,2020,Tradicional,Mujer,60 o más,4.01 a 6.00,15,13000031.34
+09,2020,Tradicional,Mujer,60 o más,6.01 a 9.00,15,17249755.95
+09,2020,Tradicional,Mujer,60 o más,9.01 a 12.00,18,24593251.35
+09,2020,Tradicional,Mujer,60 o más,Más de 12,1,1120679.05
+09,2020,Fovissste infonavit conyugal,Hombre,29 o menos,2.61 a 4.00,2,1236808.93
+09,2020,Fovissste infonavit conyugal,Hombre,30 a 59,2.6 o menos,1,448570.74
+09,2020,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,11,6803167.84
+09,2020,Fovissste infonavit conyugal,Hombre,30 a 59,4.01 a 6.00,5,3540434.61
+09,2020,Fovissste infonavit conyugal,Hombre,30 a 59,6.01 a 9.00,7,8061270.51
+09,2020,Fovissste infonavit conyugal,Hombre,30 a 59,9.01 a 12.00,3,3999645.27
+09,2020,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,5,2841898.24
+09,2020,Fovissste infonavit conyugal,Mujer,29 o menos,4.01 a 6.00,3,2307526.03
+09,2020,Fovissste infonavit conyugal,Mujer,29 o menos,6.01 a 9.00,2,2035868.7
+09,2020,Fovissste infonavit conyugal,Mujer,29 o menos,9.01 a 12.00,1,1196816.23
+09,2020,Fovissste infonavit conyugal,Mujer,30 a 59,2.6 o menos,3,1422958.53
+09,2020,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,29,16947822.57
+09,2020,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,8,6476472.34
+09,2020,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,15,14811151.96
+09,2020,Fovissste infonavit conyugal,Mujer,30 a 59,9.01 a 12.00,2,2614182.36
+09,2020,Pensionados,Hombre,60 o más,6.01 a 9.00,2,860100.18
+09,2020,Pensionados,Hombre,60 o más,9.01 a 12.00,3,1531925.54
+09,2020,Pensionados,Mujer,30 a 59,6.01 a 9.00,1,561697.86
+09,2020,Pensionados,Mujer,30 a 59,9.01 a 12.00,1,561697.86
+09,2020,Pensionados,Mujer,60 o más,9.01 a 12.00,4,2020836.98
+09,2020,Alia2+ Plus,Hombre,29 o menos,2.61 a 4.00,7,1133874.41
+09,2020,Alia2+ Plus,Hombre,29 o menos,4.01 a 6.00,2,436721.81
+09,2020,Alia2+ Plus,Hombre,29 o menos,6.01 a 9.00,5,1444864.54
+09,2020,Alia2+ Plus,Hombre,29 o menos,9.01 a 12.00,3,1094559.13
+09,2020,Alia2+ Plus,Hombre,30 a 59,2.6 o menos,2,285245.17
+09,2020,Alia2+ Plus,Hombre,30 a 59,2.61 a 4.00,45,9768751.36
+09,2020,Alia2+ Plus,Hombre,30 a 59,4.01 a 6.00,43,11941308.26
+09,2020,Alia2+ Plus,Hombre,30 a 59,6.01 a 9.00,65,25089557.54
+09,2020,Alia2+ Plus,Hombre,30 a 59,9.01 a 12.00,85,40235030.44
+09,2020,Alia2+ Plus,Hombre,30 a 59,Más de 12,7,4936862.19
+09,2020,Alia2+ Plus,Hombre,60 o más,2.6 o menos,1,139617.63
+09,2020,Alia2+ Plus,Hombre,60 o más,2.61 a 4.00,1,326265.68
+09,2020,Alia2+ Plus,Hombre,60 o más,4.01 a 6.00,2,925407.76
+09,2020,Alia2+ Plus,Hombre,60 o más,6.01 a 9.00,2,1308318.14
+09,2020,Alia2+ Plus,Hombre,60 o más,9.01 a 12.00,20,13487992.13
+09,2020,Alia2+ Plus,Hombre,60 o más,Más de 12,1,592555.12
+09,2020,Alia2+ Plus,Mujer,29 o menos,2.61 a 4.00,11,1867690.24
+09,2020,Alia2+ Plus,Mujer,29 o menos,4.01 a 6.00,6,1333483.9
+09,2020,Alia2+ Plus,Mujer,29 o menos,6.01 a 9.00,3,1027171.31
+09,2020,Alia2+ Plus,Mujer,29 o menos,9.01 a 12.00,5,1861634.87
+09,2020,Alia2+ Plus,Mujer,30 a 59,2.6 o menos,11,1807679.43
+09,2020,Alia2+ Plus,Mujer,30 a 59,2.61 a 4.00,72,15257041.36
+09,2020,Alia2+ Plus,Mujer,30 a 59,4.01 a 6.00,46,13796032.65
+09,2020,Alia2+ Plus,Mujer,30 a 59,6.01 a 9.00,74,28144524.72
+09,2020,Alia2+ Plus,Mujer,30 a 59,9.01 a 12.00,77,39051214.91
+09,2020,Alia2+ Plus,Mujer,30 a 59,Más de 12,8,4246430.19
+09,2020,Alia2+ Plus,Mujer,60 o más,2.61 a 4.00,1,247053.27
+09,2020,Alia2+ Plus,Mujer,60 o más,4.01 a 6.00,2,501018.13
+09,2020,Alia2+ Plus,Mujer,60 o más,6.01 a 9.00,1,661661.01
+09,2020,Alia2+ Plus,Mujer,60 o más,9.01 a 12.00,11,7391508.12
+09,2020,Alia2+ Plus,Mujer,60 o más,Más de 12,2,1479316.58
+09,2020,Respalda2,Hombre,30 a 59,4.01 a 6.00,1,279697.81
+09,2020,Respalda2,Hombre,30 a 59,9.01 a 12.00,7,1716430.96
+09,2020,Respalda2,Hombre,60 o más,9.01 a 12.00,4,1963672.5
+09,2020,Respalda2,Mujer,30 a 59,4.01 a 6.00,4,426393.5
+09,2020,Respalda2,Mujer,30 a 59,6.01 a 9.00,3,852339.28
+09,2020,Respalda2,Mujer,30 a 59,9.01 a 12.00,7,2679868.66
+09,2020,Respalda2,Mujer,60 o más,9.01 a 12.00,3,1374381.08
+09,2020,Fovissste para todos,Hombre,29 o menos,2.61 a 4.00,2,36418.76
+09,2020,Fovissste para todos,Hombre,29 o menos,4.01 a 6.00,2,86443.09
+09,2020,Fovissste para todos,Hombre,29 o menos,9.01 a 12.00,3,134404.61
+09,2020,Fovissste para todos,Hombre,30 a 59,2.61 a 4.00,6,305547.25
+09,2020,Fovissste para todos,Hombre,30 a 59,4.01 a 6.00,8,717937.26
+09,2020,Fovissste para todos,Hombre,30 a 59,6.01 a 9.00,10,831719.14
+09,2020,Fovissste para todos,Hombre,30 a 59,9.01 a 12.00,15,3367219.35
+09,2020,Fovissste para todos,Hombre,60 o más,9.01 a 12.00,2,817724.56
+09,2020,Fovissste para todos,Mujer,29 o menos,2.61 a 4.00,1,16691.2
+09,2020,Fovissste para todos,Mujer,29 o menos,4.01 a 6.00,2,57299.3
+09,2020,Fovissste para todos,Mujer,29 o menos,6.01 a 9.00,1,59016.39
+09,2020,Fovissste para todos,Mujer,29 o menos,9.01 a 12.00,3,146013.19
+09,2020,Fovissste para todos,Mujer,30 a 59,2.61 a 4.00,15,625515.04
+09,2020,Fovissste para todos,Mujer,30 a 59,4.01 a 6.00,14,876535.24
+09,2020,Fovissste para todos,Mujer,30 a 59,6.01 a 9.00,10,1194443.49
+09,2020,Fovissste para todos,Mujer,30 a 59,9.01 a 12.00,12,1778537.26
+09,2020,Fovissste para todos,Mujer,60 o más,9.01 a 12.00,1,68624.26
+09,2020,Individual fov-inf,Hombre,30 a 59,2.6 o menos,1,406777.52
+09,2020,Individual fov-inf,Hombre,30 a 59,6.01 a 9.00,1,1208838.13
+09,2020,Individual fov-inf,Mujer,30 a 59,2.61 a 4.00,1,638662.03
+09,2021,Tradicional,Hombre,No disponible,2.61 a 4.00,1,563355.92
+09,2021,Tradicional,Hombre,29 o menos,2.6 o menos,2,931721.4
+09,2021,Tradicional,Hombre,29 o menos,2.61 a 4.00,24,14820134.45
+09,2021,Tradicional,Hombre,29 o menos,4.01 a 6.00,10,7477274.06
+09,2021,Tradicional,Hombre,29 o menos,6.01 a 9.00,28,30372238.27
+09,2021,Tradicional,Hombre,29 o menos,9.01 a 12.00,8,9340346.3
+09,2021,Tradicional,Hombre,30 a 59,2.6 o menos,17,8110988.29
+09,2021,Tradicional,Hombre,30 a 59,2.61 a 4.00,195,124665181.7
+09,2021,Tradicional,Hombre,30 a 59,4.01 a 6.00,132,106007376.39
+09,2021,Tradicional,Hombre,30 a 59,6.01 a 9.00,289,325860853.57
+09,2021,Tradicional,Hombre,30 a 59,9.01 a 12.00,143,183586104.81
+09,2021,Tradicional,Hombre,30 a 59,Más de 12,9,12049185.35
+09,2021,Tradicional,Hombre,60 o más,2.6 o menos,1,462251.53
+09,2021,Tradicional,Hombre,60 o más,2.61 a 4.00,13,8811087.0
+09,2021,Tradicional,Hombre,60 o más,4.01 a 6.00,9,7659783.5
+09,2021,Tradicional,Hombre,60 o más,6.01 a 9.00,25,29165901.49
+09,2021,Tradicional,Hombre,60 o más,9.01 a 12.00,23,32571628.88
+09,2021,Tradicional,Hombre,60 o más,Más de 12,1,1906000.0
+09,2021,Tradicional,Mujer,29 o menos,2.6 o menos,2,917232.62
+09,2021,Tradicional,Mujer,29 o menos,2.61 a 4.00,25,15290940.94
+09,2021,Tradicional,Mujer,29 o menos,4.01 a 6.00,21,16055691.09
+09,2021,Tradicional,Mujer,29 o menos,6.01 a 9.00,38,39550602.27
+09,2021,Tradicional,Mujer,29 o menos,9.01 a 12.00,8,9803102.74
+09,2021,Tradicional,Mujer,30 a 59,2.6 o menos,32,16702515.76
+09,2021,Tradicional,Mujer,30 a 59,2.61 a 4.00,218,139629665.58
+09,2021,Tradicional,Mujer,30 a 59,4.01 a 6.00,239,193973902.2
+09,2021,Tradicional,Mujer,30 a 59,6.01 a 9.00,377,420590677.57
+09,2021,Tradicional,Mujer,30 a 59,9.01 a 12.00,111,148216680.91
+09,2021,Tradicional,Mujer,30 a 59,Más de 12,3,4680131.49
+09,2021,Tradicional,Mujer,60 o más,2.6 o menos,1,592542.05
+09,2021,Tradicional,Mujer,60 o más,2.61 a 4.00,5,3279789.8
+09,2021,Tradicional,Mujer,60 o más,4.01 a 6.00,10,9142353.64
+09,2021,Tradicional,Mujer,60 o más,6.01 a 9.00,16,19262439.04
+09,2021,Tradicional,Mujer,60 o más,9.01 a 12.00,12,18661170.89
+09,2021,Fovissste infonavit conyugal,Hombre,29 o menos,2.61 a 4.00,1,593781.26
+09,2021,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,11,6615085.19
+09,2021,Fovissste infonavit conyugal,Hombre,30 a 59,4.01 a 6.00,5,4041827.28
+09,2021,Fovissste infonavit conyugal,Hombre,30 a 59,6.01 a 9.00,5,5818022.51
+09,2021,Fovissste infonavit conyugal,Hombre,30 a 59,9.01 a 12.00,3,3780539.06
+09,2021,Fovissste infonavit conyugal,Hombre,60 o más,4.01 a 6.00,1,1006568.12
+09,2021,Fovissste infonavit conyugal,Mujer,29 o menos,2.6 o menos,1,474225.38
+09,2021,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,3,1793643.93
+09,2021,Fovissste infonavit conyugal,Mujer,29 o menos,4.01 a 6.00,2,1575372.61
+09,2021,Fovissste infonavit conyugal,Mujer,29 o menos,6.01 a 9.00,1,1057301.92
+09,2021,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,14,8725075.63
+09,2021,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,11,9337546.25
+09,2021,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,9,9859838.28
+09,2021,Fovissste infonavit conyugal,Mujer,30 a 59,9.01 a 12.00,3,3868183.59
+09,2021,Pensionados,Hombre,30 a 59,6.01 a 9.00,2,955701.37
+09,2021,Pensionados,Hombre,30 a 59,9.01 a 12.00,1,579413.41
+09,2021,Pensionados,Hombre,60 o más,6.01 a 9.00,1,487393.33
+09,2021,Pensionados,Mujer,30 a 59,6.01 a 9.00,1,561697.86
+09,2021,Pensionados,Mujer,30 a 59,9.01 a 12.00,2,1143142.24
+09,2021,Pensionados,Mujer,60 o más,4.01 a 6.00,1,297818.62
+09,2021,Pensionados,Mujer,60 o más,9.01 a 12.00,5,2470295.15
+09,2021,Fovissste para todos,Hombre,29 o menos,2.61 a 4.00,10,281634.87
+09,2021,Fovissste para todos,Hombre,29 o menos,4.01 a 6.00,12,482965.86
+09,2021,Fovissste para todos,Hombre,29 o menos,6.01 a 9.00,5,200934.37
+09,2021,Fovissste para todos,Hombre,29 o menos,9.01 a 12.00,14,880493.63
+09,2021,Fovissste para todos,Hombre,30 a 59,2.6 o menos,1,9384.32
+09,2021,Fovissste para todos,Hombre,30 a 59,2.61 a 4.00,53,3280472.23
+09,2021,Fovissste para todos,Hombre,30 a 59,4.01 a 6.00,50,4007917.45
+09,2021,Fovissste para todos,Hombre,30 a 59,6.01 a 9.00,68,7835110.2
+09,2021,Fovissste para todos,Hombre,30 a 59,9.01 a 12.00,105,22172582.9
+09,2021,Fovissste para todos,Hombre,30 a 59,Más de 12,16,1520208.31
+09,2021,Fovissste para todos,Hombre,60 o más,2.61 a 4.00,1,67393.6
+09,2021,Fovissste para todos,Hombre,60 o más,4.01 a 6.00,1,303040.77
+09,2021,Fovissste para todos,Hombre,60 o más,6.01 a 9.00,3,1030417.02
+09,2021,Fovissste para todos,Hombre,60 o más,9.01 a 12.00,18,8075805.17
+09,2021,Fovissste para todos,Hombre,60 o más,Más de 12,10,4080114.83
+09,2021,Fovissste para todos,Mujer,29 o menos,2.6 o menos,1,7721.9
+09,2021,Fovissste para todos,Mujer,29 o menos,2.61 a 4.00,10,251248.39
+09,2021,Fovissste para todos,Mujer,29 o menos,4.01 a 6.00,6,192167.64
+09,2021,Fovissste para todos,Mujer,29 o menos,6.01 a 9.00,5,203297.21
+09,2021,Fovissste para todos,Mujer,29 o menos,9.01 a 12.00,12,966520.54
+09,2021,Fovissste para todos,Mujer,30 a 59,2.6 o menos,9,344412.7
+09,2021,Fovissste para todos,Mujer,30 a 59,2.61 a 4.00,99,5118202.42
+09,2021,Fovissste para todos,Mujer,30 a 59,4.01 a 6.00,77,5890624.94
+09,2021,Fovissste para todos,Mujer,30 a 59,6.01 a 9.00,107,11113617.3
+09,2021,Fovissste para todos,Mujer,30 a 59,9.01 a 12.00,114,25543731.35
+09,2021,Fovissste para todos,Mujer,30 a 59,Más de 12,54,7974431.95
+09,2021,Fovissste para todos,Mujer,60 o más,2.61 a 4.00,1,151450.32
+09,2021,Fovissste para todos,Mujer,60 o más,6.01 a 9.00,5,1015169.19
+09,2021,Fovissste para todos,Mujer,60 o más,9.01 a 12.00,16,6854855.67
+09,2021,Fovissste para todos,Mujer,60 o más,Más de 12,13,2849819.95
+09,2021,Individual fov-inf,Hombre,29 o menos,2.6 o menos,1,476239.21
+09,2021,Individual fov-inf,Hombre,30 a 59,2.61 a 4.00,2,1191975.64
+09,2021,Individual fov-inf,Hombre,30 a 59,4.01 a 6.00,3,2274374.03
+09,2021,Individual fov-inf,Hombre,30 a 59,6.01 a 9.00,2,2367073.43
+09,2021,Individual fov-inf,Hombre,30 a 59,9.01 a 12.00,1,1635658.38
+09,2021,Individual fov-inf,Mujer,30 a 59,2.6 o menos,1,483610.41
+09,2021,Individual fov-inf,Mujer,30 a 59,2.61 a 4.00,4,2338941.37
+09,2021,Individual fov-inf,Mujer,30 a 59,4.01 a 6.00,1,798542.52
+09,2021,Individual fov-inf,Mujer,30 a 59,6.01 a 9.00,2,2168605.56
+09,2022,Tradicional,Hombre,29 o menos,2.6 o menos,1,469660.54
+09,2022,Tradicional,Hombre,29 o menos,2.61 a 4.00,12,7658197.65
+09,2022,Tradicional,Hombre,29 o menos,4.01 a 6.00,15,12456484.3
+09,2022,Tradicional,Hombre,29 o menos,6.01 a 9.00,21,22903887.03
+09,2022,Tradicional,Hombre,29 o menos,9.01 a 12.00,3,4053709.26
+09,2022,Tradicional,Hombre,30 a 59,2.6 o menos,16,8314317.22
+09,2022,Tradicional,Hombre,30 a 59,2.61 a 4.00,158,103034693.11
+09,2022,Tradicional,Hombre,30 a 59,4.01 a 6.00,116,99499518.16
+09,2022,Tradicional,Hombre,30 a 59,6.01 a 9.00,230,270284773.43
+09,2022,Tradicional,Hombre,30 a 59,9.01 a 12.00,95,129105418.99
+09,2022,Tradicional,Hombre,30 a 59,Más de 12,7,9427986.87
+09,2022,Tradicional,Hombre,60 o más,2.6 o menos,5,2614553.15
+09,2022,Tradicional,Hombre,60 o más,2.61 a 4.00,10,6994798.59
+09,2022,Tradicional,Hombre,60 o más,4.01 a 6.00,11,10272039.53
+09,2022,Tradicional,Hombre,60 o más,6.01 a 9.00,15,19760977.73
+09,2022,Tradicional,Hombre,60 o más,9.01 a 12.00,19,30528998.1
+09,2022,Tradicional,Mujer,29 o menos,2.6 o menos,1,518620.65
+09,2022,Tradicional,Mujer,29 o menos,2.61 a 4.00,19,12133824.59
+09,2022,Tradicional,Mujer,29 o menos,4.01 a 6.00,15,12404991.53
+09,2022,Tradicional,Mujer,29 o menos,6.01 a 9.00,25,27930937.99
+09,2022,Tradicional,Mujer,29 o menos,9.01 a 12.00,7,8431876.77
+09,2022,Tradicional,Mujer,30 a 59,2.6 o menos,24,12750122.33
+09,2022,Tradicional,Mujer,30 a 59,2.61 a 4.00,201,133502541.77
+09,2022,Tradicional,Mujer,30 a 59,4.01 a 6.00,189,166438484.48
+09,2022,Tradicional,Mujer,30 a 59,6.01 a 9.00,279,328156352.28
+09,2022,Tradicional,Mujer,30 a 59,9.01 a 12.00,77,106881250.35
+09,2022,Tradicional,Mujer,30 a 59,Más de 12,2,3099845.68
+09,2022,Tradicional,Mujer,60 o más,2.6 o menos,2,1325000.0
+09,2022,Tradicional,Mujer,60 o más,2.61 a 4.00,6,3964723.09
+09,2022,Tradicional,Mujer,60 o más,4.01 a 6.00,10,10676082.31
+09,2022,Tradicional,Mujer,60 o más,6.01 a 9.00,14,19378571.47
+09,2022,Tradicional,Mujer,60 o más,9.01 a 12.00,11,18272941.75
+09,2022,Fovissste infonavit conyugal,Hombre,29 o menos,6.01 a 9.00,1,1023063.66
+09,2022,Fovissste infonavit conyugal,Hombre,30 a 59,2.6 o menos,3,1577590.3
+09,2022,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,10,6125470.13
+09,2022,Fovissste infonavit conyugal,Hombre,30 a 59,4.01 a 6.00,2,1661706.68
+09,2022,Fovissste infonavit conyugal,Hombre,30 a 59,6.01 a 9.00,4,4886566.0
+09,2022,Fovissste infonavit conyugal,Hombre,60 o más,2.61 a 4.00,1,579954.53
+09,2022,Fovissste infonavit conyugal,Mujer,29 o menos,2.6 o menos,1,436445.23
+09,2022,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,1,599172.61
+09,2022,Fovissste infonavit conyugal,Mujer,29 o menos,4.01 a 6.00,1,721623.54
+09,2022,Fovissste infonavit conyugal,Mujer,29 o menos,6.01 a 9.00,2,1457301.92
+09,2022,Fovissste infonavit conyugal,Mujer,30 a 59,2.6 o menos,2,1014677.16
+09,2022,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,16,10272926.83
+09,2022,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,12,11020018.03
+09,2022,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,7,7809002.08
+09,2022,Fovissste infonavit conyugal,Mujer,30 a 59,9.01 a 12.00,2,2851740.33
+09,2022,Pensionados,Hombre,30 a 59,9.01 a 12.00,2,1201497.27
+09,2022,Pensionados,Hombre,60 o más,4.01 a 6.00,1,344609.91
+09,2022,Pensionados,Mujer,60 o más,2.6 o menos,1,145271.38
+09,2022,Pensionados,Mujer,60 o más,6.01 a 9.00,1,546797.12
+09,2022,Pensionados,Mujer,60 o más,9.01 a 12.00,2,1023940.24
+09,2022,Fovissste para todos,Hombre,29 o menos,2.6 o menos,1,23511.02
+09,2022,Fovissste para todos,Hombre,29 o menos,2.61 a 4.00,1,43317.1
+09,2022,Fovissste para todos,Hombre,29 o menos,4.01 a 6.00,1,23052.33
+09,2022,Fovissste para todos,Hombre,29 o menos,6.01 a 9.00,2,57100.29
+09,2022,Fovissste para todos,Hombre,29 o menos,9.01 a 12.00,6,319467.36
+09,2022,Fovissste para todos,Hombre,30 a 59,2.6 o menos,13,1010553.02
+09,2022,Fovissste para todos,Hombre,30 a 59,2.61 a 4.00,74,5507357.08
+09,2022,Fovissste para todos,Hombre,30 a 59,4.01 a 6.00,67,4905641.17
+09,2022,Fovissste para todos,Hombre,30 a 59,6.01 a 9.00,104,14016599.35
+09,2022,Fovissste para todos,Hombre,30 a 59,9.01 a 12.00,78,18482473.68
+09,2022,Fovissste para todos,Hombre,30 a 59,Más de 12,63,9120831.83
+09,2022,Fovissste para todos,Hombre,60 o más,2.6 o menos,1,39991.29
+09,2022,Fovissste para todos,Hombre,60 o más,2.61 a 4.00,1,410195.01
+09,2022,Fovissste para todos,Hombre,60 o más,4.01 a 6.00,1,321698.19
+09,2022,Fovissste para todos,Hombre,60 o más,6.01 a 9.00,6,2077235.54
+09,2022,Fovissste para todos,Hombre,60 o más,9.01 a 12.00,7,3170558.49
+09,2022,Fovissste para todos,Hombre,60 o más,Más de 12,19,5434564.6
+09,2022,Fovissste para todos,Mujer,29 o menos,2.6 o menos,2,32931.03
+09,2022,Fovissste para todos,Mujer,29 o menos,2.61 a 4.00,18,409765.94
+09,2022,Fovissste para todos,Mujer,29 o menos,4.01 a 6.00,8,263676.03
+09,2022,Fovissste para todos,Mujer,29 o menos,6.01 a 9.00,10,475641.11
+09,2022,Fovissste para todos,Mujer,29 o menos,9.01 a 12.00,8,474413.01
+09,2022,Fovissste para todos,Mujer,30 a 59,2.6 o menos,11,411565.53
+09,2022,Fovissste para todos,Mujer,30 a 59,2.61 a 4.00,109,7318475.52
+09,2022,Fovissste para todos,Mujer,30 a 59,4.01 a 6.00,91,9807967.36
+09,2022,Fovissste para todos,Mujer,30 a 59,6.01 a 9.00,134,19525821.2
+09,2022,Fovissste para todos,Mujer,30 a 59,9.01 a 12.00,123,32111470.15
+09,2022,Fovissste para todos,Mujer,30 a 59,Más de 12,73,8358239.93
+09,2022,Fovissste para todos,Mujer,60 o más,2.6 o menos,1,27958.31
+09,2022,Fovissste para todos,Mujer,60 o más,2.61 a 4.00,1,80185.85
+09,2022,Fovissste para todos,Mujer,60 o más,4.01 a 6.00,1,309942.17
+09,2022,Fovissste para todos,Mujer,60 o más,6.01 a 9.00,7,1606743.87
+09,2022,Fovissste para todos,Mujer,60 o más,9.01 a 12.00,10,5176334.64
+09,2022,Fovissste para todos,Mujer,60 o más,Más de 12,12,2287640.62
+09,2022,Individual fov-inf,Hombre,29 o menos,2.6 o menos,1,260070.25
+09,2022,Individual fov-inf,Hombre,30 a 59,2.6 o menos,1,467331.45
+09,2022,Individual fov-inf,Hombre,30 a 59,2.61 a 4.00,4,2601283.65
+09,2022,Individual fov-inf,Hombre,30 a 59,4.01 a 6.00,1,1021305.41
+09,2022,Individual fov-inf,Mujer,30 a 59,2.61 a 4.00,3,2051417.87
+09,2022,Individual fov-inf,Mujer,30 a 59,4.01 a 6.00,2,1986625.99
+09,2022,Individual fov-inf,Mujer,30 a 59,6.01 a 9.00,1,1599192.6
+09,2023,Tradicional,Hombre,29 o menos,2.6 o menos,3,1483475.49
+09,2023,Tradicional,Hombre,29 o menos,2.61 a 4.00,6,3865370.38
+09,2023,Tradicional,Hombre,29 o menos,4.01 a 6.00,9,8594623.29
+09,2023,Tradicional,Hombre,29 o menos,6.01 a 9.00,13,16378830.9
+09,2023,Tradicional,Hombre,29 o menos,9.01 a 12.00,7,9859641.46
+09,2023,Tradicional,Hombre,30 a 59,2.6 o menos,9,5836394.36
+09,2023,Tradicional,Hombre,30 a 59,2.61 a 4.00,140,97738246.93
+09,2023,Tradicional,Hombre,30 a 59,4.01 a 6.00,100,92297186.77
+09,2023,Tradicional,Hombre,30 a 59,6.01 a 9.00,169,212367882.58
+09,2023,Tradicional,Hombre,30 a 59,9.01 a 12.00,70,101223837.44
+09,2023,Tradicional,Hombre,30 a 59,Más de 12,5,5982252.24
+09,2023,Tradicional,Hombre,60 o más,2.61 a 4.00,14,8903894.64
+09,2023,Tradicional,Hombre,60 o más,4.01 a 6.00,15,15103545.85
+09,2023,Tradicional,Hombre,60 o más,6.01 a 9.00,10,15428158.84
+09,2023,Tradicional,Hombre,60 o más,9.01 a 12.00,12,17986066.84
+09,2023,Tradicional,Hombre,60 o más,Más de 12,1,2200000.0
+09,2023,Tradicional,Mujer,29 o menos,2.6 o menos,1,434395.95
+09,2023,Tradicional,Mujer,29 o menos,2.61 a 4.00,15,10418104.78
+09,2023,Tradicional,Mujer,29 o menos,4.01 a 6.00,17,14963436.72
+09,2023,Tradicional,Mujer,29 o menos,6.01 a 9.00,37,45925054.85
+09,2023,Tradicional,Mujer,29 o menos,9.01 a 12.00,5,7108046.87
+09,2023,Tradicional,Mujer,30 a 59,2.6 o menos,13,6955793.2
+09,2023,Tradicional,Mujer,30 a 59,2.61 a 4.00,186,131213876.32
+09,2023,Tradicional,Mujer,30 a 59,4.01 a 6.00,141,136540271.46
+09,2023,Tradicional,Mujer,30 a 59,6.01 a 9.00,256,328592938.13
+09,2023,Tradicional,Mujer,30 a 59,9.01 a 12.00,92,134340836.57
+09,2023,Tradicional,Mujer,30 a 59,Más de 12,1,1608380.18
+09,2023,Tradicional,Mujer,60 o más,2.6 o menos,1,606965.95
+09,2023,Tradicional,Mujer,60 o más,2.61 a 4.00,10,7833650.2
+09,2023,Tradicional,Mujer,60 o más,4.01 a 6.00,12,12430512.64
+09,2023,Tradicional,Mujer,60 o más,6.01 a 9.00,6,8442583.24
+09,2023,Tradicional,Mujer,60 o más,9.01 a 12.00,9,14145459.76
+09,2023,Tradicional,Mujer,60 o más,Más de 12,2,3681093.64
+09,2023,Fovissste infonavit conyugal,Hombre,29 o menos,4.01 a 6.00,1,803110.65
+09,2023,Fovissste infonavit conyugal,Hombre,29 o menos,9.01 a 12.00,1,1438249.09
+09,2023,Fovissste infonavit conyugal,Hombre,30 a 59,2.6 o menos,4,2117618.08
+09,2023,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,8,5435273.94
+09,2023,Fovissste infonavit conyugal,Hombre,30 a 59,4.01 a 6.00,3,3030413.29
+09,2023,Fovissste infonavit conyugal,Hombre,30 a 59,6.01 a 9.00,5,6608049.86
+09,2023,Fovissste infonavit conyugal,Hombre,30 a 59,9.01 a 12.00,1,1434245.71
+09,2023,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,6,3910411.85
+09,2023,Fovissste infonavit conyugal,Mujer,29 o menos,4.01 a 6.00,1,891817.04
+09,2023,Fovissste infonavit conyugal,Mujer,29 o menos,6.01 a 9.00,3,3349316.35
+09,2023,Fovissste infonavit conyugal,Mujer,30 a 59,2.6 o menos,3,1611860.42
+09,2023,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,20,13595636.29
+09,2023,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,3,2957941.95
+09,2023,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,8,9751247.52
+09,2023,Pensionados,Mujer,60 o más,2.61 a 4.00,1,219812.89
+09,2023,Pensionados,Mujer,60 o más,6.01 a 9.00,1,544943.23
+09,2023,Fovissste para todos,Hombre,29 o menos,2.61 a 4.00,2,31758.02
+09,2023,Fovissste para todos,Hombre,29 o menos,4.01 a 6.00,3,89186.42
+09,2023,Fovissste para todos,Hombre,29 o menos,6.01 a 9.00,6,289263.31
+09,2023,Fovissste para todos,Hombre,29 o menos,9.01 a 12.00,2,200922.89
+09,2023,Fovissste para todos,Hombre,30 a 59,2.6 o menos,12,1010653.95
+09,2023,Fovissste para todos,Hombre,30 a 59,2.61 a 4.00,62,4764916.11
+09,2023,Fovissste para todos,Hombre,30 a 59,4.01 a 6.00,59,7051408.97
+09,2023,Fovissste para todos,Hombre,30 a 59,6.01 a 9.00,61,10435796.35
+09,2023,Fovissste para todos,Hombre,30 a 59,9.01 a 12.00,104,25777941.97
+09,2023,Fovissste para todos,Hombre,30 a 59,Más de 12,15,2295417.16
+09,2023,Fovissste para todos,Hombre,60 o más,2.61 a 4.00,6,744684.77
+09,2023,Fovissste para todos,Hombre,60 o más,4.01 a 6.00,2,516516.47
+09,2023,Fovissste para todos,Hombre,60 o más,6.01 a 9.00,10,2588649.79
+09,2023,Fovissste para todos,Hombre,60 o más,9.01 a 12.00,18,8207816.6
+09,2023,Fovissste para todos,Hombre,60 o más,Más de 12,5,2040171.12
+09,2023,Fovissste para todos,Mujer,29 o menos,2.6 o menos,1,25339.53
+09,2023,Fovissste para todos,Mujer,29 o menos,2.61 a 4.00,8,205891.99
+09,2023,Fovissste para todos,Mujer,29 o menos,4.01 a 6.00,7,252919.43
+09,2023,Fovissste para todos,Mujer,29 o menos,6.01 a 9.00,2,63092.48
+09,2023,Fovissste para todos,Mujer,29 o menos,9.01 a 12.00,3,362074.42
+09,2023,Fovissste para todos,Mujer,30 a 59,2.6 o menos,15,895139.5
+09,2023,Fovissste para todos,Mujer,30 a 59,2.61 a 4.00,112,7858512.8
+09,2023,Fovissste para todos,Mujer,30 a 59,4.01 a 6.00,96,10247484.49
+09,2023,Fovissste para todos,Mujer,30 a 59,6.01 a 9.00,115,17384413.74
+09,2023,Fovissste para todos,Mujer,30 a 59,9.01 a 12.00,102,26270459.42
+09,2023,Fovissste para todos,Mujer,30 a 59,Más de 12,19,2583855.59
+09,2023,Fovissste para todos,Mujer,60 o más,2.6 o menos,1,42170.1
+09,2023,Fovissste para todos,Mujer,60 o más,2.61 a 4.00,2,422803.01
+09,2023,Fovissste para todos,Mujer,60 o más,4.01 a 6.00,3,695181.57
+09,2023,Fovissste para todos,Mujer,60 o más,6.01 a 9.00,7,1863994.86
+09,2023,Fovissste para todos,Mujer,60 o más,9.01 a 12.00,14,5028808.31
+09,2023,Fovissste para todos,Mujer,60 o más,Más de 12,1,291266.35
+09,2023,Individual fov-inf,Hombre,30 a 59,2.6 o menos,2,801503.45
+09,2023,Individual fov-inf,Hombre,30 a 59,2.61 a 4.00,4,3016310.02
+09,2023,Individual fov-inf,Hombre,30 a 59,4.01 a 6.00,4,3450097.59
+09,2023,Individual fov-inf,Hombre,30 a 59,6.01 a 9.00,1,1751968.29
+09,2023,Individual fov-inf,Mujer,30 a 59,2.61 a 4.00,6,4105094.04
+09,2023,Individual fov-inf,Mujer,30 a 59,4.01 a 6.00,4,4067652.24
+09,2023,Individual fov-inf,Mujer,30 a 59,6.01 a 9.00,1,1276951.54
+09,2024,Tradicional,Hombre,29 o menos,2.6 o menos,1,558532.73
+09,2024,Tradicional,Hombre,29 o menos,2.61 a 4.00,13,8889640.15
+09,2024,Tradicional,Hombre,29 o menos,4.01 a 6.00,10,9129097.1
+09,2024,Tradicional,Hombre,29 o menos,6.01 a 9.00,12,15882715.26
+09,2024,Tradicional,Hombre,29 o menos,9.01 a 12.00,3,4154665.36
+09,2024,Tradicional,Hombre,30 a 59,2.6 o menos,20,10968189.54
+09,2024,Tradicional,Hombre,30 a 59,2.61 a 4.00,146,110147230.4
+09,2024,Tradicional,Hombre,30 a 59,4.01 a 6.00,130,128197058.22
+09,2024,Tradicional,Hombre,30 a 59,6.01 a 9.00,164,220159384.75
+09,2024,Tradicional,Hombre,30 a 59,9.01 a 12.00,89,130931185.97
+09,2024,Tradicional,Hombre,30 a 59,Más de 12,10,10733705.12
+09,2024,Tradicional,Hombre,60 o más,2.6 o menos,1,408922.57
+09,2024,Tradicional,Hombre,60 o más,2.61 a 4.00,7,5614749.69
+09,2024,Tradicional,Hombre,60 o más,4.01 a 6.00,7,7317694.55
+09,2024,Tradicional,Hombre,60 o más,6.01 a 9.00,20,30030596.13
+09,2024,Tradicional,Hombre,60 o más,9.01 a 12.00,14,25092306.9
+09,2024,Tradicional,Hombre,60 o más,Más de 12,5,7408717.09
+09,2024,Tradicional,Mujer,29 o menos,2.6 o menos,2,1002000.0
+09,2024,Tradicional,Mujer,29 o menos,2.61 a 4.00,20,15615370.03
+09,2024,Tradicional,Mujer,29 o menos,4.01 a 6.00,7,5509147.3
+09,2024,Tradicional,Mujer,29 o menos,6.01 a 9.00,19,24429743.62
+09,2024,Tradicional,Mujer,29 o menos,9.01 a 12.00,5,7235061.49
+09,2024,Tradicional,Mujer,30 a 59,2.6 o menos,14,8093152.95
+09,2024,Tradicional,Mujer,30 a 59,2.61 a 4.00,202,151585019.06
+09,2024,Tradicional,Mujer,30 a 59,4.01 a 6.00,184,186411021.88
+09,2024,Tradicional,Mujer,30 a 59,6.01 a 9.00,284,377849242.75
+09,2024,Tradicional,Mujer,30 a 59,9.01 a 12.00,99,155007964.26
+09,2024,Tradicional,Mujer,30 a 59,Más de 12,11,9959595.1
+09,2024,Tradicional,Mujer,60 o más,2.6 o menos,1,301092.49
+09,2024,Tradicional,Mujer,60 o más,2.61 a 4.00,18,14624363.01
+09,2024,Tradicional,Mujer,60 o más,4.01 a 6.00,10,10087792.46
+09,2024,Tradicional,Mujer,60 o más,6.01 a 9.00,21,30235958.21
+09,2024,Tradicional,Mujer,60 o más,9.01 a 12.00,24,40037035.98
+09,2024,Tradicional,Mujer,60 o más,Más de 12,1,1930000.0
+09,2024,Fovissste infonavit conyugal,Hombre,29 o menos,2.6 o menos,3,1626065.77
+09,2024,Fovissste infonavit conyugal,Hombre,29 o menos,2.61 a 4.00,2,1203234.2
+09,2024,Fovissste infonavit conyugal,Hombre,30 a 59,2.6 o menos,4,2298310.4
+09,2024,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,11,7888914.75
+09,2024,Fovissste infonavit conyugal,Hombre,30 a 59,4.01 a 6.00,11,10888187.77
+09,2024,Fovissste infonavit conyugal,Hombre,30 a 59,6.01 a 9.00,8,11054465.89
+09,2024,Fovissste infonavit conyugal,Hombre,30 a 59,9.01 a 12.00,1,1963507.22
+09,2024,Fovissste infonavit conyugal,Hombre,60 o más,2.61 a 4.00,1,621276.82
+09,2024,Fovissste infonavit conyugal,Mujer,29 o menos,2.6 o menos,2,1200130.0
+09,2024,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,2,1364999.53
+09,2024,Fovissste infonavit conyugal,Mujer,30 a 59,2.6 o menos,4,2179859.69
+09,2024,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,20,14126296.3
+09,2024,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,17,16645590.45
+09,2024,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,10,12882741.06
+09,2024,Fovissste infonavit conyugal,Mujer,30 a 59,9.01 a 12.00,1,1578019.46
+09,2024,Fovissste infonavit conyugal,Mujer,60 o más,2.61 a 4.00,2,1779944.65
+09,2024,Pensionados,Mujer,60 o más,4.01 a 6.00,1,387812.28
+09,2024,Pensionados,Mujer,60 o más,9.01 a 12.00,1,703012.89
+09,2024,Fovissste para todos,Hombre,29 o menos,2.61 a 4.00,1,41858.85
+09,2024,Fovissste para todos,Hombre,29 o menos,4.01 a 6.00,4,113256.26
+09,2024,Fovissste para todos,Hombre,29 o menos,6.01 a 9.00,3,164177.41
+09,2024,Fovissste para todos,Hombre,29 o menos,9.01 a 12.00,1,112817.37
+09,2024,Fovissste para todos,Hombre,30 a 59,2.6 o menos,6,429567.96
+09,2024,Fovissste para todos,Hombre,30 a 59,2.61 a 4.00,40,2378206.03
+09,2024,Fovissste para todos,Hombre,30 a 59,4.01 a 6.00,51,5342795.82
+09,2024,Fovissste para todos,Hombre,30 a 59,6.01 a 9.00,54,7381187.24
+09,2024,Fovissste para todos,Hombre,30 a 59,9.01 a 12.00,60,16733766.66
+09,2024,Fovissste para todos,Hombre,30 a 59,Más de 12,26,3502235.92
+09,2024,Fovissste para todos,Hombre,60 o más,2.61 a 4.00,1,213613.55
+09,2024,Fovissste para todos,Hombre,60 o más,4.01 a 6.00,2,381159.39
+09,2024,Fovissste para todos,Hombre,60 o más,6.01 a 9.00,5,2173390.42
+09,2024,Fovissste para todos,Hombre,60 o más,9.01 a 12.00,8,5378664.3
+09,2024,Fovissste para todos,Hombre,60 o más,Más de 12,1,110202.75
+09,2024,Fovissste para todos,Mujer,29 o menos,2.6 o menos,1,30919.81
+09,2024,Fovissste para todos,Mujer,29 o menos,2.61 a 4.00,4,76513.66
+09,2024,Fovissste para todos,Mujer,29 o menos,4.01 a 6.00,3,107678.83
+09,2024,Fovissste para todos,Mujer,29 o menos,6.01 a 9.00,3,147309.43
+09,2024,Fovissste para todos,Mujer,29 o menos,9.01 a 12.00,7,560236.6
+09,2024,Fovissste para todos,Mujer,30 a 59,2.6 o menos,7,327320.04
+09,2024,Fovissste para todos,Mujer,30 a 59,2.61 a 4.00,55,4916598.76
+09,2024,Fovissste para todos,Mujer,30 a 59,4.01 a 6.00,59,6682204.51
+09,2024,Fovissste para todos,Mujer,30 a 59,6.01 a 9.00,89,14514868.35
+09,2024,Fovissste para todos,Mujer,30 a 59,9.01 a 12.00,73,17593738.27
+09,2024,Fovissste para todos,Mujer,30 a 59,Más de 12,42,5353608.44
+09,2024,Fovissste para todos,Mujer,60 o más,2.61 a 4.00,1,221121.2
+09,2024,Fovissste para todos,Mujer,60 o más,4.01 a 6.00,1,238371.59
+09,2024,Fovissste para todos,Mujer,60 o más,6.01 a 9.00,3,1306812.47
+09,2024,Fovissste para todos,Mujer,60 o más,9.01 a 12.00,8,3807272.92
+09,2024,Fovissste para todos,Mujer,60 o más,Más de 12,9,1483773.11
+09,2024,Individual fov-inf,Hombre,30 a 59,2.61 a 4.00,3,1933339.16
+09,2024,Individual fov-inf,Hombre,30 a 59,4.01 a 6.00,1,850665.96
+09,2024,Individual fov-inf,Hombre,30 a 59,6.01 a 9.00,1,1459185.53
+09,2024,Individual fov-inf,Mujer,30 a 59,2.61 a 4.00,1,623274.15
+09,2024,Individual fov-inf,Mujer,30 a 59,4.01 a 6.00,3,3118352.1
+09,2025,Tradicional,Hombre,29 o menos,2.6 o menos,1,520592.62
+09,2025,Tradicional,Hombre,29 o menos,2.61 a 4.00,6,4395752.9
+09,2025,Tradicional,Hombre,29 o menos,4.01 a 6.00,12,10961939.3
+09,2025,Tradicional,Hombre,29 o menos,6.01 a 9.00,7,9763516.29
+09,2025,Tradicional,Hombre,29 o menos,9.01 a 12.00,6,10160780.06
+09,2025,Tradicional,Hombre,30 a 59,2.6 o menos,6,3848977.91
+09,2025,Tradicional,Hombre,30 a 59,2.61 a 4.00,117,94814218.39
+09,2025,Tradicional,Hombre,30 a 59,4.01 a 6.00,96,105159524.77
+09,2025,Tradicional,Hombre,30 a 59,6.01 a 9.00,135,190383217.52
+09,2025,Tradicional,Hombre,30 a 59,9.01 a 12.00,92,153674115.34
+09,2025,Tradicional,Hombre,30 a 59,Más de 12,11,15472179.44
+09,2025,Tradicional,Hombre,60 o más,2.61 a 4.00,6,4208629.22
+09,2025,Tradicional,Hombre,60 o más,4.01 a 6.00,2,2304043.7
+09,2025,Tradicional,Hombre,60 o más,6.01 a 9.00,13,17800486.19
+09,2025,Tradicional,Hombre,60 o más,9.01 a 12.00,15,23708475.45
+09,2025,Tradicional,Hombre,60 o más,Más de 12,2,4124429.44
+09,2025,Tradicional,Mujer,29 o menos,2.6 o menos,3,1894992.29
+09,2025,Tradicional,Mujer,29 o menos,2.61 a 4.00,11,9093223.81
+09,2025,Tradicional,Mujer,29 o menos,4.01 a 6.00,11,12201088.65
+09,2025,Tradicional,Mujer,29 o menos,6.01 a 9.00,11,17940305.1
+09,2025,Tradicional,Mujer,29 o menos,9.01 a 12.00,9,15399837.33
+09,2025,Tradicional,Mujer,30 a 59,2.6 o menos,15,10186494.87
+09,2025,Tradicional,Mujer,30 a 59,2.61 a 4.00,169,139244856.48
+09,2025,Tradicional,Mujer,30 a 59,4.01 a 6.00,199,229953826.39
+09,2025,Tradicional,Mujer,30 a 59,6.01 a 9.00,288,444921761.86
+09,2025,Tradicional,Mujer,30 a 59,9.01 a 12.00,118,204495127.77
+09,2025,Tradicional,Mujer,30 a 59,Más de 12,8,13701980.3
+09,2025,Tradicional,Mujer,60 o más,2.6 o menos,1,248382.47
+09,2025,Tradicional,Mujer,60 o más,2.61 a 4.00,9,5928299.24
+09,2025,Tradicional,Mujer,60 o más,4.01 a 6.00,3,3341494.98
+09,2025,Tradicional,Mujer,60 o más,6.01 a 9.00,7,8454072.9
+09,2025,Tradicional,Mujer,60 o más,9.01 a 12.00,17,29632455.98
+09,2025,Tradicional,Mujer,60 o más,Más de 12,1,1026252.76
+09,2025,Fovissste infonavit conyugal,Hombre,29 o menos,2.6 o menos,1,560085.39
+09,2025,Fovissste infonavit conyugal,Hombre,29 o menos,2.61 a 4.00,1,748698.95
+09,2025,Fovissste infonavit conyugal,Hombre,29 o menos,4.01 a 6.00,1,1131274.14
+09,2025,Fovissste infonavit conyugal,Hombre,30 a 59,2.6 o menos,2,1178824.95
+09,2025,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,13,9894537.01
+09,2025,Fovissste infonavit conyugal,Hombre,30 a 59,4.01 a 6.00,5,5393012.83
+09,2025,Fovissste infonavit conyugal,Hombre,30 a 59,6.01 a 9.00,13,18260546.5
+09,2025,Fovissste infonavit conyugal,Hombre,30 a 59,9.01 a 12.00,5,8180638.07
+09,2025,Fovissste infonavit conyugal,Hombre,60 o más,4.01 a 6.00,1,1357110.58
+09,2025,Fovissste infonavit conyugal,Mujer,29 o menos,2.6 o menos,2,1008223.12
+09,2025,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,3,1976375.5
+09,2025,Fovissste infonavit conyugal,Mujer,30 a 59,2.6 o menos,2,761037.84
+09,2025,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,21,16661287.57
+09,2025,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,11,11611168.6
+09,2025,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,11,14845725.41
+09,2025,Fovissste infonavit conyugal,Mujer,30 a 59,9.01 a 12.00,2,3139022.13
+09,2025,Fovissste infonavit conyugal,Mujer,60 o más,2.61 a 4.00,1,948436.11
+09,2025,Pensionados,Hombre,60 o más,No disponible,2,951673.35
+09,2025,Pensionados,Mujer,60 o más,No disponible,3,1581353.73
+09,2025,Fovissste para todos,Hombre,29 o menos,6.01 a 9.00,1,53027.46
+09,2025,Fovissste para todos,Hombre,29 o menos,9.01 a 12.00,1,62975.03
+09,2025,Fovissste para todos,Hombre,30 a 59,2.6 o menos,1,108794.04
+09,2025,Fovissste para todos,Hombre,30 a 59,2.61 a 4.00,21,1949552.57
+09,2025,Fovissste para todos,Hombre,30 a 59,4.01 a 6.00,23,2578126.18
+09,2025,Fovissste para todos,Hombre,30 a 59,6.01 a 9.00,33,3974500.81
+09,2025,Fovissste para todos,Hombre,30 a 59,9.01 a 12.00,32,9887526.09
+09,2025,Fovissste para todos,Hombre,30 a 59,Más de 12,17,5230424.32
+09,2025,Fovissste para todos,Hombre,60 o más,2.61 a 4.00,1,254002.71
+09,2025,Fovissste para todos,Hombre,60 o más,4.01 a 6.00,1,422396.44
+09,2025,Fovissste para todos,Hombre,60 o más,9.01 a 12.00,6,3652476.07
+09,2025,Fovissste para todos,Hombre,60 o más,Más de 12,2,317915.95
+09,2025,Fovissste para todos,Mujer,29 o menos,2.6 o menos,1,18077.53
+09,2025,Fovissste para todos,Mujer,29 o menos,4.01 a 6.00,3,109064.39
+09,2025,Fovissste para todos,Mujer,29 o menos,6.01 a 9.00,1,96344.95
+09,2025,Fovissste para todos,Mujer,30 a 59,2.6 o menos,6,409311.94
+09,2025,Fovissste para todos,Mujer,30 a 59,2.61 a 4.00,36,3473783.67
+09,2025,Fovissste para todos,Mujer,30 a 59,4.01 a 6.00,33,4515970.14
+09,2025,Fovissste para todos,Mujer,30 a 59,6.01 a 9.00,49,8140098.11
+09,2025,Fovissste para todos,Mujer,30 a 59,9.01 a 12.00,41,10970752.93
+09,2025,Fovissste para todos,Mujer,30 a 59,Más de 12,18,2840818.97
+09,2025,Fovissste para todos,Mujer,60 o más,2.61 a 4.00,3,290431.59
+09,2025,Fovissste para todos,Mujer,60 o más,4.01 a 6.00,5,961365.47
+09,2025,Fovissste para todos,Mujer,60 o más,6.01 a 9.00,3,746408.59
+09,2025,Fovissste para todos,Mujer,60 o más,9.01 a 12.00,7,3432332.22
+09,2025,Fovissste para todos,Mujer,60 o más,Más de 12,3,716886.03
+09,2025,Individual fov-inf,Hombre,30 a 59,2.61 a 4.00,4,3165523.18
+09,2025,Individual fov-inf,Hombre,30 a 59,4.01 a 6.00,1,889434.24
+09,2025,Individual fov-inf,Hombre,30 a 59,6.01 a 9.00,1,1214769.08
+09,2025,Individual fov-inf,Mujer,30 a 59,2.61 a 4.00,3,2390197.86
+09,2025,Individual fov-inf,Mujer,30 a 59,4.01 a 6.00,2,1785399.63
+09,2025,Individual fov-inf,Mujer,30 a 59,6.01 a 9.00,1,1218867.79
+09,2026,Tradicional,Hombre,29 o menos,2.6 o menos,2,1847246.64
+09,2026,Tradicional,Hombre,29 o menos,2.61 a 4.00,4,2962175.61
+09,2026,Tradicional,Hombre,29 o menos,4.01 a 6.00,4,4417083.62
+09,2026,Tradicional,Hombre,29 o menos,6.01 a 9.00,6,9746571.17
+09,2026,Tradicional,Hombre,29 o menos,9.01 a 12.00,3,5309000.0
+09,2026,Tradicional,Hombre,30 a 59,2.6 o menos,5,3348458.66
+09,2026,Tradicional,Hombre,30 a 59,2.61 a 4.00,52,45812421.42
+09,2026,Tradicional,Hombre,30 a 59,4.01 a 6.00,59,63647984.37
+09,2026,Tradicional,Hombre,30 a 59,6.01 a 9.00,76,114571328.14
+09,2026,Tradicional,Hombre,30 a 59,9.01 a 12.00,37,65139538.81
+09,2026,Tradicional,Hombre,30 a 59,Más de 12,5,9949868.73
+09,2026,Tradicional,Hombre,60 o más,2.61 a 4.00,2,805706.27
+09,2026,Tradicional,Hombre,60 o más,6.01 a 9.00,2,983231.19
+09,2026,Tradicional,Hombre,60 o más,9.01 a 12.00,10,13474015.02
+09,2026,Tradicional,Mujer,29 o menos,2.6 o menos,1,679637.19
+09,2026,Tradicional,Mujer,29 o menos,2.61 a 4.00,9,7872267.35
+09,2026,Tradicional,Mujer,29 o menos,4.01 a 6.00,8,10218029.31
+09,2026,Tradicional,Mujer,29 o menos,6.01 a 9.00,10,15595271.85
+09,2026,Tradicional,Mujer,29 o menos,9.01 a 12.00,2,3614983.51
+09,2026,Tradicional,Mujer,30 a 59,2.61 a 4.00,92,82879905.12
+09,2026,Tradicional,Mujer,30 a 59,4.01 a 6.00,105,134039969.17
+09,2026,Tradicional,Mujer,30 a 59,6.01 a 9.00,134,223967017.88
+09,2026,Tradicional,Mujer,30 a 59,9.01 a 12.00,54,97369736.97
+09,2026,Tradicional,Mujer,30 a 59,Más de 12,1,2697767.33
+09,2026,Tradicional,Mujer,60 o más,2.61 a 4.00,1,755105.55
+09,2026,Tradicional,Mujer,60 o más,4.01 a 6.00,4,2883104.19
+09,2026,Tradicional,Mujer,60 o más,6.01 a 9.00,3,4256169.77
+09,2026,Tradicional,Mujer,60 o más,9.01 a 12.00,10,14433386.57
+09,2026,Fovissste infonavit conyugal,Hombre,29 o menos,2.61 a 4.00,1,647905.33
+09,2026,Fovissste infonavit conyugal,Hombre,30 a 59,2.61 a 4.00,6,4667471.62
+09,2026,Fovissste infonavit conyugal,Mujer,29 o menos,2.61 a 4.00,2,1406551.79
+09,2026,Fovissste infonavit conyugal,Mujer,29 o menos,4.01 a 6.00,2,2146832.53
+09,2026,Fovissste infonavit conyugal,Mujer,30 a 59,2.61 a 4.00,16,12418023.28
+09,2026,Fovissste infonavit conyugal,Mujer,30 a 59,4.01 a 6.00,9,8736187.8
+09,2026,Fovissste infonavit conyugal,Mujer,30 a 59,6.01 a 9.00,2,3047296.56
+09,2026,Pensionados,Mujer,60 o más,9.01 a 12.00,4,3392739.59
+09,2026,Fovissste para todos,Hombre,29 o menos,9.01 a 12.00,1,2935591.53
+09,2026,Fovissste para todos,Hombre,30 a 59,2.61 a 4.00,10,13379709.419999989
+09,2026,Fovissste para todos,Hombre,30 a 59,4.01 a 6.00,16,35672314.42
+09,2026,Fovissste para todos,Hombre,30 a 59,6.01 a 9.00,17,34438000.13
+09,2026,Fovissste para todos,Hombre,30 a 59,9.01 a 12.00,29,57617716.77
+09,2026,Fovissste para todos,Hombre,30 a 59,Más de 12,3,8014692.08
+09,2026,Fovissste para todos,Hombre,60 o más,6.01 a 9.00,1,1088674.69
+09,2026,Fovissste para todos,Hombre,60 o más,9.01 a 12.00,11,27199862.35
+09,2026,Fovissste para todos,Hombre,60 o más,Más de 12,1,1427000.0
+09,2026,Fovissste para todos,Mujer,29 o menos,2.61 a 4.00,2,4026443.23
+09,2026,Fovissste para todos,Mujer,29 o menos,4.01 a 6.00,2,2700000.0
+09,2026,Fovissste para todos,Mujer,29 o menos,9.01 a 12.00,1,3136154.64
+09,2026,Fovissste para todos,Mujer,30 a 59,2.6 o menos,2,3249253.16
+09,2026,Fovissste para todos,Mujer,30 a 59,2.61 a 4.00,15,20708164.49
+09,2026,Fovissste para todos,Mujer,30 a 59,4.01 a 6.00,15,29249377.22999999
+09,2026,Fovissste para todos,Mujer,30 a 59,6.01 a 9.00,19,30650644.16
+09,2026,Fovissste para todos,Mujer,30 a 59,9.01 a 12.00,24,50926825.99999997
+09,2026,Fovissste para todos,Mujer,30 a 59,Más de 12,1,4600000.0
+09,2026,Fovissste para todos,Mujer,60 o más,2.61 a 4.00,1,590197.54
+09,2026,Fovissste para todos,Mujer,60 o más,4.01 a 6.00,1,2540108.81
+09,2026,Fovissste para todos,Mujer,60 o más,9.01 a 12.00,2,3207977.97
+09,2026,Individual fov-inf,Hombre,30 a 59,2.61 a 4.00,1,741950.71
+09,2026,Individual fov-inf,Hombre,30 a 59,4.01 a 6.00,2,1808253.0
+09,2026,Individual fov-inf,Hombre,30 a 59,6.01 a 9.00,1,1333456.15
+09,2026,Individual fov-inf,Mujer,30 a 59,6.01 a 9.00,2,3018857.86
