@@ -1,48 +1,41 @@
-# Primeros pasos – Qué hacer HOY / esta semana
+# Cómo ejecutar el proyecto
 
-## Orden recomendado (no saltarse pasos)
-
-### Día 1 (hoy)
-1. **Reunión de kick-off** (60-90 min)
-   - Revisar el Excel de plan de ejecución
-   - Confirmar roles
-   - Elegir canal de comunicación y día de reunión semanal (viernes)
-   - Angel explica que es el único que aprueba cambios de alcance
-
-2. **Crear el repositorio en GitHub**
-   - Subir la carpeta `proyecto_carteras_uma` que ya está preparada
-   - Invitar a los 4 integrantes
-   - Cada quien clona el repo en su computadora
-
-3. **Crear entorno virtual**
+1. Clonar el repositorio.
+2. Crear el entorno e instalar dependencias:
    ```bash
    python -m venv venv
    source venv/bin/activate   # Windows: venv\Scripts\activate
    pip install -r requirements.txt
    ```
+3. Abrir Jupyter desde la carpeta `notebooks/` y ejecutar en orden:
+   - `01_diagnostico_brecha_SM_UMA.ipynb`
+   - `02_eda_sector_asegurador.ipynb`
+   - `03_tfovis_14U_ilusion_de_pago.ipynb`
+   - `04_simulador_reestructura.ipynb`
+   - `05_microsimulacion_fovissste.ipynb` (genera la cartera; menos de un minuto)
+   - `06_modelos_incumplimiento.ipynb` (tarda unos tres minutos)
+   - `07_programas_oficiales.ipynb` (menos de un minuto)
 
-### Día 2
-4. **Daniela**: Abrir el notebook `notebooks/01_carga_datos_oficiales.ipynb` y ejecutarlo.
-   - Verificar que se genera el gráfico de la brecha SM-UMA
-   - Guardar el CSV procesado
+Los datos necesarios ya están en `data/raw/` y `data/processed/`. El único archivo que no se versiona es `historico_estado_municipio.csv` (355 MB); quien lo necesite lo copia a `data/raw/` desde el Drive del equipo.
 
-5. **Diego**: Empezar a buscar papers de credit scoring y SHAP (guardar referencias en Zotero o en `docs/`).
+`archivo/` guarda versiones anteriores: la exploración inicial de Colab (00) y la versión 1 de la cartera sintética y los modelos (05 y 06). Se conservan como evidencia; no se citan.
 
-6. **Daniel**: Verificar que la estructura de carpetas y el `.gitignore` están correctos. Preparar el esqueleto del dashboard (archivo vacío de Streamlit).
+Los notebooks 05, 06 y 07 se generan con `scripts/construir_notebook_0X.py`. Para cambiar su texto o su código, se edita el script y se vuelve a generar; así la fuente queda versionada.
 
-7. **Angel**: Completar el documento `docs/plan_proyecto.md` con fechas reales y subir el Excel de cronograma a la carpeta `docs/`.
+## Descarga del SNIIV y pruebas de rendimiento
 
-### Día 3-5
-8. **Daniela**: Buscar reportes de cartera vencida de Infonavit (2025-2026) y datos de FOVISSSTE.
-9. Empezar el EDA completo (notebook `02_eda_diagnostico.ipynb`).
-10. Actualizar el estado de las tareas en el Excel (columna Estado).
+4. Bajar el perfil de créditos FOVISSSTE (requiere internet; tarda menos de un minuto para CDMX):
+   ```bash
+   python -m src.descarga_sniiv --benchmark
+   ```
+   Deja tres tablas y la bitácora en `data/raw/sniiv/`, y los tiempos en `data/processed/hpc_descarga_benchmark.csv`. Después hay que volver a correr los notebooks 05 a 07: la microsimulación toma en automático el perfil del SNIIV en lugar del provisional.
+5. Prueba de cómputo paralelo (sin internet):
+   ```bash
+   python -m src.hpc_cpu
+   ```
+6. Pruebas automáticas: `python tests/test_microsim.py` y `python tests/test_descarga_sniiv.py`
 
-## Fuentes prioritarias para datos (Daniela)
-- UMA: https://www.inegi.org.mx/temas/uma/
-- Salario mínimo: https://www.gob.mx/conasami
-- FOVISSSTE datos abiertos: https://www.datos.gob.mx/dataset/creditos_otorgados_fovissste
-- Reportes Infonavit: buscar “informe financiero Infonavit 2026” o “cartera vencida Infonavit”
-- ENIGH / ENOE: sitio de INEGI
-
-## Regla de oro
-No avancen a modelado hasta tener el Producto 1 (Diagnóstico) cerrado y documentado.
+## Reglas del equipo
+- Las cifras del documento y del dashboard salen solo de los notebooks 01 a 07 y de `data/processed/`.
+- En los archivos 51 a 54 siempre se suma `numero_creditos`; no se cuentan filas.
+- Todo hallazgo de calidad se anota en `docs/bitacora_calidad.md` y toda decisión en `docs/decisiones.md`.

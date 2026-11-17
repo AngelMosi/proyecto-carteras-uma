@@ -12,7 +12,7 @@ Problema Prototípico
 | **Diego**     | Modelado y Cómputo Cognitivo |
 | **Daniel**    | Dashboard, HPC y Documentación técnica |
 
-## Objetivo del MVP (8 semanas)
+## Objetivo
 Diseñar un sistema predictivo de riesgo crediticio que permita:
 1. Diagnosticar la cartera vencida indexada a UMA en CDMX
 2. Modelar y simular probabilidad de incumplimiento
@@ -26,20 +26,44 @@ proyecto_carteras_uma/
 │   ├── raw/          # Datos originales descargados
 │   ├── processed/    # Datos limpios listos para modelar
 │   ├── external/     # Fuentes externas (UMA, SM, reportes)
-│   └── synthetic/    # Dataset sintético (si se genera)
+│   └── synthetic/    # Cartera microsimulada (notebook 05)
 ├── notebooks/        # Jupyter notebooks por fase
-├── src/              # Código reutilizable (funciones, pipelines)
+├── src/              # Código: microsim, programas, simulador, descarga_sniiv, hpc_cpu, utils
+├── scripts/          # Generadores de los notebooks 05 a 07 (fuente versionada)
+├── tests/            # Pruebas automáticas
+├── models/           # Modelo entrenado (joblib)
 ├── dashboard/        # Código del dashboard (Streamlit/Dash)
 ├── docs/             # Documentación del proyecto
 ├── reports/          # Informes y entregables
 └── figures/          # Gráficos exportados
 ```
 
+## Notebooks
+| Notebook | Contenido |
+|---|---|
+| `01_diagnostico_brecha_SM_UMA` | Indicador de brecha salario mínimo-UMA 2016-2026 |
+| `02_eda_sector_asegurador` | Composición, perfiles, atraso y causas de siniestro (CNSF 2015-2024), ponderado por número de créditos |
+| `03_tfovis_14U_ilusion_de_pago` | Cartera FOVISSSTE indexada: saldo en unidades contra pesos, revaluación, origen de la cobranza |
+| `04_simulador_reestructura` | Cinco alternativas de reestructura en tres escenarios de inflación: pagos, costo institucional y carga por tipo de ingreso |
+| `05_microsimulacion_fovissste` | Cartera de 60,000 créditos FOVISSSTE simulada mes a mes con las reglas oficiales del crédito; calibración con TFOVIS 14U, validación con cifras oficiales, tres grupos y sensibilidad |
+| `06_modelos_incumplimiento` | Alerta temprana a 12 meses: regla mecánica contra regresión logística, random forest, XGBoost y red neuronal; SHAP, aporte de la brecha y sesgos |
+| `07_programas_oficiales` | Cobertura, costo y efecto de los programas de FOVISSSTE 2019-2026 y de dos alternativas ilustrativas; quién queda fuera |
+| `archivo/` | Versiones anteriores (00 de Colab; 05 y 06 de la versión 1). Evidencia; no citar |
+
+## Scripts
+| Script | Qué hace | Cómo se corre |
+|---|---|---|
+| `src/descarga_sniiv.py` | Baja el perfil de créditos FOVISSSTE de la API del SNIIV con hilos y mide secuencial contra paralelo | `python -m src.descarga_sniiv --benchmark` |
+| `src/microsim.py` | Motor de microsimulación y tabla de parámetros con su fuente | Lo usan los notebooks 05 a 07 |
+| `src/programas.py` | Reglas de elegibilidad y condiciones de los programas oficiales; proyección y costo | Lo usa el notebook 07 |
+| `src/hpc_cpu.py` | Evalúa los programas sobre la cartera en bloques y mide secuencial contra paralelo | `python -m src.hpc_cpu` |
+| `scripts/construir_notebook_0X.py` | Regenera los notebooks 05, 06 y 07 desde su fuente | `python scripts/construir_notebook_05.py` |
+| `tests/` | Pruebas de la microsimulación, los programas y la descarga | `python tests/test_microsim.py` y `python tests/test_descarga_sniiv.py` |
+
+Estado, alcance y pendientes: `docs/plan_proyecto.md`. Sustento de cada parámetro: `docs/sustento_parametros.md`. Reglas y programas de FOVISSSTE: `docs/investigacion_fovissste.md`. Evidencia de alto rendimiento: `docs/hpc.md`.
+
 ## Cómo empezar
-1. Clonar / descargar este repositorio
-2. Crear entorno virtual e instalar dependencias (`requirements.txt`)
-3. Seguir el plan en `docs/plan_proyecto.md` y el Excel de cronograma
-4. Actualizar el estado de las tareas cada viernes
+Ver `docs/primeros_pasos.md`. Documentación de datos: `docs/diccionario_datos.md`, `docs/bitacora_calidad.md` y `docs/decisiones.md`.
 
 ## Entregables principales
 - Producto 1: Diagnóstico basado en datos

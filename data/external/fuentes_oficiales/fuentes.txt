@@ -11,7 +11,7 @@ https://www.gob.mx/conasami/documentos/tabla-de-salarios-minimos-generales-y-pro
 
 Archivos descargados:
 - Tablas de salarios mínimos vigentes 2015 a 2026 (PDFs oficiales)
-Ubicación en el repositorio: data/external/fuentes_oficiales/salarios_minimos/
+Ubicación en el repositorio: data/external/fuentes_oficiales/salario_minimo/
 
 ====================================================
 2. UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA)
@@ -25,12 +25,52 @@ Comunicado de prensa UMA 2026:
 https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf
 
 Archivos descargados / generados:
-- INEGI_tabla_historica_UMA_2016_2026.pdf   → Impresión a PDF de la página oficial de INEGI
-- INEGI_comunicado_UMA_2026.pdf             → Comunicado de prensa oficial (8 enero 2026)
+- UMA.pdf                                   → Impresión a PDF de la página oficial de INEGI (tabla histórica 2016-2026)
+- uma2026.pdf                               → Comunicado de prensa oficial (8 enero 2026)
 - Tabla_UMA.xlsx                            → Tabla de valores diarios, mensuales y anuales 2016-2026 
                                               (elaborada a partir de la página oficial de INEGI)
 
 Ubicación en el repositorio: data/external/fuentes_oficiales/uma/
+
+====================================================
+3. TFOVIS 14U (cartera FOVISSSTE bursatilizada)
+====================================================
+Documento: Histórico de Reporte de Cobranza Mensual
+Emisión: TFOVIS 14U | Fideicomiso F/310042 (HSBC) | Administrador: FOVISSSTE
+Periodo: febrero 2014 a junio 2025 (137 meses). PDF generado el 18 de julio de 2025.
+URL de descarga: PENDIENTE (anotar la página de donde se bajó y la fecha)
+Ubicación en el repositorio: data/external/fuentes_oficiales/tfovis/
+Versión tabular: data/processed/tfovis_14U_historico_2014_2025.csv
+
+====================================================
+4. SECTOR ASEGURADOR DE CRÉDITO A LA VIVIENDA (CNSF)
+====================================================
+Conjunto: Información estadística de crédito a la vivienda (sector asegurador)
+https://www.datos.gob.mx/dataset/informacion_estadistica_credito_vivienda_sector_asegurador
+Archivos: 51 (crédito asegurado), 52 (clientes), 53 (cobranza), 54 (siniestros). Periodo 2015-2024.
+Ubicación en el repositorio: data/raw/
+Huellas SHA-256: ver docs/Bitacora_memoria_tecnica_v2_2026-11-05.pdf, página 12
+Fecha de descarga: PENDIENTE
+
+====================================================
+5. OTRAS FUENTES (data/raw/)
+====================================================
+- data-2026-10-26.csv                      → Créditos otorgados FOVISSSTE por entidad, datos.gob.mx (descarga: 26 oct 2026)
+- INPC.CSV                                 → INEGI, Índice Nacional de Precios al Consumidor (URL y fecha: PENDIENTE)
+- TIIE.xlsx                                → Banco de México, SIE, TIIE de fondeo a un día (descarga: 26 oct 2026)
+- Historico_Consumo_Portafolio_Total.csv   → CNBV, cartera de consumo (URL y fecha: PENDIENTE)
+- Historico_Consumo_Marginal.csv           → CNBV, cartera de consumo (URL y fecha: PENDIENTE)
+
+====================================================
+6. SNIIV (SEDATU) - API del cubo FOVISSSTE
+====================================================
+Documentación: https://sniiv.sedatu.gob.mx/Reporte/Datos_abiertos
+Endpoint: https://sniiv.sedatu.gob.mx/api/CuboAPI/GetFOVISSSTE/{años}/{estado}/{municipio}/{dimensiones}
+Contenido: créditos FOVISSSTE otorgados (acciones y monto) por año, entidad, sexo, grupo de edad,
+           rango salarial, valor de vivienda, esquema, modalidad y línea de crédito. Sin autenticación.
+Descarga: python -m src.descarga_sniiv   (deja la bitácora con URL, fecha y controles en data/raw/sniiv/)
+Ubicación en el repositorio: data/raw/sniiv/
+Fecha de descarga: PENDIENTE (primera consulta manual de prueba: 13 nov 2026)
 
 ====================================================
 NOTAS

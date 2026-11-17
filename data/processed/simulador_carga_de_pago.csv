@@ -1,0 +1,10 @@
+ingreso,alternativa,carga_inicial_pct,carga_final_pct,carga_maxima_pct
+Ligado al salario mínimo (+8%),A. Seguir en UMA,30.0,23.920968413211618,30.0
+Ligado al salario mínimo (+8%),"B. Pesos, tasa fija equivalente",32.868501858896714,20.712731552627574,32.868501858896714
+Ligado al salario mínimo (+8%),"C. Pesos, tasa actual",30.0,18.905088806493136,30.0
+Pensión (sigue a la inflación),A. Seguir en UMA,30.0,30.000000000000004,30.000000000000004
+Pensión (sigue a la inflación),"B. Pesos, tasa fija equivalente",32.868501858896714,25.976454458074375,32.868501858896714
+Pensión (sigue a la inflación),"C. Pesos, tasa actual",30.0,23.709435771904374,30.0
+Sin aumentos (0%),A. Seguir en UMA,30.0,37.95957055488001,37.95957055488001
+Sin aumentos (0%),"B. Pesos, tasa fija equivalente",32.868501858896714,32.868501858896714,32.868501858896714
+Sin aumentos (0%),"C. Pesos, tasa actual",30.0,30.0,30.0

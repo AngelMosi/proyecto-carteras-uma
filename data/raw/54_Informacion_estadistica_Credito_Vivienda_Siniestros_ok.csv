@@ -1,0 +1,453 @@
+anio,causa_incumplimiento,evento_origen_siniestro,numero_creditos,monto_siniestro,monto_recuperado_reaseguro,monto_pagado,valor_ultimo_avaluo,valor_recuperado
+2015,Habitante diferente al acreditado / coacreditado,Periodo establecido en la poliza desde el inicio de mora,1,69131,0,69131,637000,0
+2015,Divorcio o separacion o viudez,Adjudicacion al Intermediario Financiero,79,10702193,56157,5883128,40888684,0
+2015,Negacion de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,362115,0,362115,2192000,0
+2015,Habitante diferente al acreditado / coacreditado,Adjudicacion a un tercero,7,743147,0,569408,2708970,0
+2015,Negacion de pago,Adjudicacion a un tercero,23,2722715,17727,1107110,12023463,0
+2015,Reduccion del ingreso disponible por motivo de enfermedad,Periodo establecido en la poliza desde el inicio de mora,3,210005,0,210005,1041496,0
+2015,Perdida de empleo del acreditado,Ejecucion de convenio judicial,1,466839,0,466839,3771000,0
+2015,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion a un tercero,346,45406267,392176,30225778,182799551,0
+2015,Preferencia por el pago hacia otras deudas,Adjudicacion a un tercero,34,3980236,0,3395863,15419615,0
+2015,Preferencia por el pago hacia otras deudas,Adjudicacion al Intermediario Financiero,72,9153792,441143,6285616,33806524,0
+2015,Divorcio o separacion o viudez,Adjudicacion a un tercero,29,3032605,0,2191938,13591478,0
+2015,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),120,14781236,0,13975253,87314000,0
+2015,Carencia de voluntad de pago,Adjudicacion a un tercero,73,10430355,73752,5125659,38184766,0
+2015,Reduccion del ingreso disponible por motivo de enfermedad,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,22997,0,22997,651900,0
+2015,Problemas familiares,Periodo establecido en la poliza desde el inicio de mora,1,27629,0,27629,427000,0
+2015,Reduccion del ingreso disponible por motivo de enfermedad,Ejecucion de convenio judicial,1,67755,0,67755,573000,0
+2015,Problemas familiares,Adjudicacion a un tercero,5,534835,0,309484,2083000,0
+2015,Reduccion del ingreso disponible por motivo de enfermedad,Adjudicacion al Intermediario Financiero,60,6217260,153753,3619348,24292226,0
+2015,Perdida de empleo de ambos,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,115160,0,0,756000,0
+2015,Carencia de voluntad de pago,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,8,750521,0,317795,3630262,0
+2015,Preferencia por el pago hacia otras deudas,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,56100,0,56100,220000,0
+2015,No recibe estados de cuenta,Adjudicacion al Intermediario Financiero,2,219199,0,219199,794100,0
+2015,Insolvencia,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,6,708600,0,708600,2197360,0
+2015,Reduccion del ingreso disponible por cambio de empleo,Periodo establecido en la poliza desde el inicio de mora,2,237568,0,237568,905900,0
+2015,Divorcio o separacion o viudez,Periodo establecido en la poliza desde el inicio de mora,3,204272,0,204272,1420000,0
+2015,Habitante diferente al acreditado / coacreditado,Adjudicacion al Intermediario Financiero,31,2999033,0,1608582,10865235,0
+2015,Cambio de residencia,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),6,683038,0,654958,5287000,0
+2015,Insolvencia,Adjudicacion a un tercero,93,11848387,0,8099219,49097724,0
+2015,Deterioro notorio de la calidad de vida en la zona,Adjudicacion a un tercero,7,650218,0,482211,2273587,0
+2015,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion a un tercero,22,2289061,0,1402227,9080066,0
+2015,Carencia de voluntad de pago,Adjudicacion al Intermediario Financiero,370,43378020,229494,24137565,166055025,0
+2015,Migracion a otro pais,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),3,389485,0,389485,3066000,0
+2015,Fallecimiento de un miembro de la familia diferente a acreditado / coacreditado,Adjudicacion al Intermediario Financiero,7,792584,106178,459200,3050121,0
+2015,Insolvencia,Periodo establecido en la poliza desde el inicio de mora,3,624657,0,624657,3252000,0
+2015,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion al Intermediario Financiero,59,7460003,118028,4099142,29728406,0
+2015,Perdida de empleo del acreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),20,2823786,0,2676036,13495000,0
+2015,Deterioro notorio de la calidad de vida en la zona,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,197547,0,197547,499000,0
+2015,Divorcio o separacion o viudez,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,4,734113,0,367621,2699521,0
+2015,Reduccion del ingreso disponible por cambio de empleo,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,2,229874,0,106040,762510,0
+2015,Negacion de pago,Adjudicacion al Intermediario Financiero,178,21344897,0,11167304,78331922,0
+2015,Problemas familiares,Adjudicacion al Intermediario Financiero,8,1000396,0,334687,3864155,0
+2015,Reduccion del ingreso disponible por motivo de enfermedad,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),6,516479,0,516479,2894000,0
+2015,Cambio de residencia,Adjudicacion a un tercero,21,2497797,0,1857730,9560145,0
+2015,Carencia de voluntad de pago,Ejecucion de convenio judicial,1,256944,0,256944,1148000,0
+2015,Negacion de pago,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,5,557952,0,338352,1744231,0
+2015,Insolvencia,Adjudicacion al Intermediario Financiero,254,28818083,547243,17485114,120518093,0
+2015,Revelacion de vicios ocultos (defectos) en la vivienda,Adjudicacion al Intermediario Financiero,3,717138,0,188149,2216904,0
+2015,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,19,1967347,0,1170532,9673683,0
+2015,"Abandono de la vivienda por privacion de servicios basicos (electricidad, agua potable, drenaje)",Adjudicacion al Intermediario Financiero,2,146808,0,135634,577500,0
+2015,Fallecimiento del acreditado / coacreditado,Adjudicacion al Intermediario Financiero,12,1281780,0,316501,4353453,0
+2015,Negacion de pago,Periodo establecido en la poliza desde el inicio de mora,78,9808313,0,9808313,51865269,0
+2015,Cambio de residencia,Periodo establecido en la poliza desde el inicio de mora,4,546500,0,546500,3864000,0
+2015,Perdida de empleo del coacreditado,Adjudicacion a un tercero,5,761738,0,601442,2958601,0
+2015,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion al Intermediario Financiero,462,55711646,403222,28044637,238612248,0
+2015,Deterioro notorio de la calidad de vida en la zona,Adjudicacion al Intermediario Financiero,3,309620,0,144535,1063849,0
+2015,Cambio de residencia,Adjudicacion al Intermediario Financiero,40,4366480,0,1946366,18920180,0
+2015,Perdida de empleo del acreditado,Periodo establecido en la poliza desde el inicio de mora,4,881667,0,881667,3582528,0
+2015,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Periodo establecido en la poliza desde el inicio de mora,14,1882928,0,1857327,11648579,0
+2015,Migracion a otro pais,Adjudicacion a un tercero,32,4184150,0,2803333,16298226,0
+2015,Perdida de empleo del coacreditado,Adjudicacion al Intermediario Financiero,6,638963,0,519211,2619100,0
+2015,Reduccion del ingreso disponible por cambio de empleo,Ejecucion de convenio judicial,1,144676,0,144676,600000,0
+2015,Preferencia por el pago hacia otras deudas,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,235757,0,235757,1261000,0
+2015,Negacion de pago,Ejecucion de convenio judicial,4,696555,0,554458,8288000,0
+2015,Reduccion del ingreso disponible por cambio de empleo,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),18,2167595,0,2107011,13288000,0
+2015,Perdida de empleo del acreditado,Adjudicacion al Intermediario Financiero,290,31908672,156131,19817440,132954781,0
+2015,Divorcio o separacion o viudez,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,83579,0,83579,394000,0
+2015,Insolvencia,Ejecucion de convenio judicial,2,340122,0,340122,2246000,0
+2015,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Ejecucion de convenio judicial,7,1047868,0,1047868,7166000,0
+2015,Perdida de empleo del acreditado,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,13,1390604,0,583013,7039552,0
+2015,Migracion a otro pais,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,64992,0,64992,294408,0
+2015,Insolvencia,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),15,1489812,0,1388181,10189000,0
+2015,Habitante de la vivienda supuesto dueño de ella por venta por parte del acreditado original,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,122119,0,122118,302000,0
+2015,Reduccion del ingreso disponible por motivo de enfermedad,Adjudicacion a un tercero,26,2964495,0,2043168,12117935,0
+2015,Migracion a otro pais,Adjudicacion al Intermediario Financiero,61,6783084,106577,3152695,23881367,0
+2015,Deterioro notorio de la calidad de vida en la zona,Periodo establecido en la poliza desde el inicio de mora,2,0,0,361813,4642000,0
+2015,Perdida de empleo del acreditado,Adjudicacion a un tercero,126,14413821,23462,9847054,56769578,0
+2015,Habitante de la vivienda supuesto dueño de ella por venta por parte del acreditado original,Adjudicacion al Intermediario Financiero,38,4845519,0,1583073,16432833,0
+2015,Habitante de la vivienda supuesto dueño de ella por venta por parte del acreditado original,Adjudicacion a un tercero,11,1990898,162948,1521251,6212572,0
+2015,Cambio de residencia,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,3,415598,0,241335,1792000,0
+2016,Reduccion del ingreso disponible por motivo de enfermedad,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,109591,0,109591,450619,0
+2016,Reduccion del ingreso disponible por cambio de empleo,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),21,2223234,25245,1631417,10456215,0
+2016,Perdida de empleo del acreditado,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,7,726858,0,726856,3172823,0
+2016,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion al Intermediario Financiero,49,5496813,0,3317540,24414149,0
+2016,Migracion a otro pais,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,2,305842,0,305842,1096000,0
+2016,No recibe estados de cuenta,Adjudicacion al Intermediario Financiero,4,225105,0,56898,2032169,0
+2016,Negacion de pago,Periodo establecido en la poliza desde el inicio de mora,12,2088821,0,1537222,12154880,0
+2016,Insolvencia,Periodo establecido en la poliza desde el inicio de mora,1,15010,0,15010,290996,0
+2016,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion al Intermediario Financiero,407,50702291,307990,31803367,208899494,0
+2016,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),205,22720361,477409,15723799,107273283,0
+2016,Revelacion de vicios ocultos (defectos) en la vivienda,Adjudicacion al Intermediario Financiero,2,646881,0,110562,3604000,0
+2016,Migracion a otro pais,Adjudicacion al Intermediario Financiero,50,5931692,205246,3209217,21629428,0
+2016,Insolvencia,Adjudicacion al Intermediario Financiero,321,38367701,1053510,21864695,165847475,0
+2016,Insolvencia,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),66,8158732,217684,5159027,33887334,0
+2016,Cambio de residencia,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,285709,0,0,850000,0
+2016,Divorcio o separacion o viudez,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,46256,0,46256,359600,0
+2016,Habitante de la vivienda supuesto dueño de ella por venta por parte del acreditado original,Adjudicacion al Intermediario Financiero,16,2107994,0,975657,8069834,0
+2016,Carencia de voluntad de pago,Adjudicacion al Intermediario Financiero,291,35065650,1102456,15907985,137809119,0
+2016,Deterioro notorio de la calidad de vida en la zona,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),6,519269,14496,392294,2435491,0
+2016,Cambio de residencia,Ejecucion de convenio judicial,1,125187,0,125187,1115000,0
+2016,Problemas familiares,Adjudicacion al Intermediario Financiero,21,3004881,100575,1512648,10422073,0
+2016,Reduccion del ingreso disponible por motivo de enfermedad,Ejecucion de convenio judicial,1,199751,0,0,1397000,0
+2016,Revelacion de vicios ocultos (defectos) en la vivienda,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,100537,0,99536,360000,0
+2016,Habitante de la vivienda supuesto dueño de ella por venta por parte del acreditado original,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,321024,147446,0,1145800,0
+2016,Reduccion del ingreso disponible por cambio de empleo,Periodo establecido en la poliza desde el inicio de mora,3,279959,0,279959,1829000,0
+2016,Preferencia por el pago hacia otras deudas,Adjudicacion al Intermediario Financiero,216,25263990,505852,15934081,110012792,0
+2016,Carencia de voluntad de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),36,5812251,277083,3042903,24371050,0
+2016,Deterioro notorio de la calidad de vida en la zona,Adjudicacion al Intermediario Financiero,1,100524,0,100524,264000,0
+2016,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Periodo establecido en la poliza desde el inicio de mora,25,3232723,0,3327861,22771656,0
+2016,Negacion de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),19,2340657,60786,901923,10088364,0
+2016,Habitante diferente al acreditado / coacreditado,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,164970,0,164970,488800,0
+2016,Perdida de empleo del acreditado,Periodo establecido en la poliza desde el inicio de mora,3,312012,0,322439,2297009,0
+2016,Negacion de pago,Ejecucion de convenio judicial,4,869272,0,352603,5579000,0
+2016,Otra causa de incumplimiento,Adjudicacion al Intermediario Financiero,1,62265,0,62265,363900,0
+2016,Migracion a otro pais,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),14,1915074,0,1412656,6535838,0
+2016,Perdida de empleo del acreditado,Adjudicacion al Intermediario Financiero,279,31192971,454985,17669685,133742953,0
+2016,Perdida de empleo del acreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),67,8102957,303171,5128448,35490604,0
+2016,Fallecimiento de un miembro de la familia diferente a acreditado / coacreditado,Adjudicacion al Intermediario Financiero,3,256271,0,156007,1251000,0
+2016,Reduccion del ingreso disponible por motivo de enfermedad,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),15,1756063,0,1199513,6111327,0
+2016,Carencia de voluntad de pago,Ejecucion de convenio judicial,1,288208,0,288208,5621000,0
+2016,Reduccion del ingreso disponible por motivo de enfermedad,Adjudicacion al Intermediario Financiero,52,6563080,271582,3996694,28139424,0
+2016,Cambio de residencia,Adjudicacion al Intermediario Financiero,30,3067291,0,1590801,14285048,0
+2016,Cambio de residencia,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),22,2385986,133223,1296054,14850802,0
+2016,Divorcio o separacion o viudez,Adjudicacion al Intermediario Financiero,51,6363288,86077,3486298,26497022,0
+2016,Perdida de empleo del coacreditado,Adjudicacion al Intermediario Financiero,9,1087532,0,676808,4149087,0
+2016,Insolvencia,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,4,315200,0,260168,1379371,0
+2016,Divorcio o separacion o viudez,Periodo establecido en la poliza desde el inicio de mora,2,279218,0,279218,1858000,0
+2016,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,14,1207905,0,1207904,7259995,0
+2016,Reduccion del ingreso disponible por motivo de enfermedad,Periodo establecido en la poliza desde el inicio de mora,1,97189,0,0,858000,0
+2016,Cambio de residencia,Periodo establecido en la poliza desde el inicio de mora,1,108179,0,0,623670,0
+2016,"Abandono de la vivienda por privacion de servicios basicos (electricidad, agua potable, drenaje)",Adjudicacion al Intermediario Financiero,1,55700,0,0,496000,0
+2016,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Ejecucion de convenio judicial,8,823628,0,823628,4544000,0
+2016,Problemas familiares,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,49227,0,49226,286000,0
+2016,Habitante diferente al acreditado / coacreditado,Adjudicacion al Intermediario Financiero,22,2522497,20124,1341307,9906027,0
+2016,Fallecimiento del acreditado / coacreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,312774,0,0,945000,0
+2016,Carencia de voluntad de pago,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,7,858221,0,858221,3802696,0
+2016,Preferencia por el pago hacia otras deudas,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),21,2948651,40002,1721299,12250226,0
+2016,Negacion de pago,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,3,297310,0,297310,1565158,0
+2016,Habitante diferente al acreditado / coacreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,117746,0,0,267903,0
+2016,Negacion de pago,Adjudicacion al Intermediario Financiero,202,22921973,560846,10802946,94081161,0
+2016,Fallecimiento del acreditado / coacreditado,Adjudicacion al Intermediario Financiero,3,265392,0,60828,857599,0
+2016,Divorcio o separacion o viudez,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),13,2214706,106887,762509,8736465,0
+2016,Migracion a otro pais,Periodo establecido en la poliza desde el inicio de mora,2,177056,0,177056,950945,0
+2016,Deterioro notorio de la calidad de vida en la zona,Ejecucion de convenio judicial,1,151354,0,151354,959500,0
+2017,Reduccion del ingreso disponible por cambio de empleo,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),4,558082,0,430020,2708000,0
+2017,Perdida de empleo del acreditado,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,2,749169,0,749169,3088000,0
+2017,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion al Intermediario Financiero,32,4648500,0,3890484,15121440,0
+2017,Perdida de empleo de ambos,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,-1589,0,113571,756000,0
+2017,Migracion a otro pais,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,3,198003,0,198003,1521000,0
+2017,No recibe estados de cuenta,Adjudicacion al Intermediario Financiero,1,135811,0,0,271922,0
+2017,Negacion de pago,Periodo establecido en la poliza desde el inicio de mora,5,-92220,0,477252,5328800,0
+2017,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion al Intermediario Financiero,682,94375323,2250700,91166097,386233489,0
+2017,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),205,25714939,1038074,25098879,119235975,0
+2017,Revelacion de vicios ocultos (defectos) en la vivienda,Adjudicacion al Intermediario Financiero,1,451439,0,451439,1235500,0
+2017,Migracion a otro pais,Adjudicacion al Intermediario Financiero,45,6003370,0,5466706,21704811,0
+2017,Preferencia por el pago hacia otras deudas,Poder notarial irrevocable,1,39292,0,39292,361000,0
+2017,Insolvencia,Adjudicacion al Intermediario Financiero,126,15872624,295105,11572716,60562168,0
+2017,Insolvencia,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),22,2111766,63481,1599254,11365888,0
+2017,Cambio de residencia,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,89017,0,89017,456000,0
+2017,Habitante de la vivienda supuesto dueno de ella por venta por parte del acreditado original,Adjudicacion al Intermediario Financiero,8,1310529,0,1067646,3069511,0
+2017,Divorcio o separacion o viudez,Ejecucion de convenio judicial,3,468042,0,468042,2018601,0
+2017,Carencia de voluntad de pago,Adjudicacion al Intermediario Financiero,183,22887198,579449,13244049,87155589,0
+2017,Perdida de empleo de ambos,Adjudicacion al Intermediario Financiero,2,189828,0,189828,577009,0
+2017,Preferencia por el pago hacia otras deudas,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,56936,0,56915,245000,0
+2017,Preferencia por el pago hacia otras deudas,Periodo establecido en la poliza desde el inicio de mora,4,510628,0,510628,2983905,0
+2017,Problemas familiares,Adjudicacion al Intermediario Financiero,7,807106,61945,442125,4067827,0
+2017,Reduccion de ingreso disponible por motivo de enfermedad,Ejecucion de convenio judicial,3,1166640,0,1366391,7990900,0
+2017,Habitante de la vivienda supuesto dueno de ella por venta por parte del acreditado original,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,203491,40570,202851,1097000,0
+2017,Otra causa de incumplimiento,Poder notarial irrevocable,1,11194,0,11194,240000,0
+2017,Preferencia por el pago hacia otras deudas,Adjudicacion al Intermediario Financiero,39,4832831,0,2863627,18744224,0
+2017,Deterioro notorio de la calidad de vida en la zona,Adjudicacion al Intermediario Financiero,1,166931,0,166931,408000,0
+2017,Carencia de voluntad de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),13,1850814,107178,952911,7144281,0
+2017,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Periodo establecido en la poliza desde el inicio de mora,88,9693905,0,8522515,63423810,0
+2017,Negacion de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),12,1711037,51429,1541666,6465009,0
+2017,Perdida de empleo del acreditado,Periodo establecido en la poliza desde el inicio de mora,9,681994,0,812355,5911000,0
+2017,Negacion de pago,Ejecucion de convenio judicial,2,-452491,0,206275,3893000,0
+2017,Otra causa de incumplimiento,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,301098,0,203014,1933000,0
+2017,Migracion a otro pais,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),8,568615,11272,568043,4156449,0
+2017,Perdida de empleo del acreditado,Adjudicacion al Intermediario Financiero,258,29265288,137585,22927961,123589269,0
+2017,Perdida de empleo del acreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),36,4824404,330634,4510056,24440992,0
+2017,Fallecimiento de un miembro de la familia diferente a acreditado coacreditado,Adjudicacion al Intermediario Financiero,1,58829,0,58829,371000,0
+2017,Reduccion de ingreso disponible por motivo de enfermedad,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),3,814534,49067,814534,3449000,0
+2017,Reduccion de ingreso disponible por motivo de enfermedad,Adjudicacion al Intermediario Financiero,31,3743635,48342,2839748,15193752,0
+2017,Cambio de residencia,Adjudicacion al Intermediario Financiero,25,3874034,250010,3849925,18239197,0
+2017,Cambio de residencia,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),10,877917,64970,884217,4870656,0
+2017,Divorcio o separacion o viudez,Adjudicacion al Intermediario Financiero,32,4328685,0,3822974,17035108,0
+2017,Perdida de empleo del coacreditado,Adjudicacion al Intermediario Financiero,2,96791,0,0,652000,0
+2017,Insolvencia,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,5,517533,15783,516896,2846769,0
+2017,Divorcio o separacion o viudez,Periodo establecido en la poliza desde el inicio de mora,3,340672,0,340672,1822267,0
+2017,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,26,2836998,76005,2499765,13085522,0
+2017,Reduccion de ingreso disponible por motivo de enfermedad,Periodo establecido en la poliza desde el inicio de mora,1,0,0,97189,858000,0
+2017,Insolvencia,Poder notarial irrevocable,2,67310,0,67310,683000,0
+2017,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Ejecucion de convenio judicial,14,1639188,0,1388572,10512988,0
+2017,Habitante diferente al acreditado coacreditado,Adjudicacion al Intermediario Financiero,16,2591215,0,2402242,7949519,0
+2017,Carencia de voluntad de pago,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,5,494021,11418,326750,2638670,0
+2017,Preferencia por el pago hacia otras deudas,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),9,1032334,23979,766980,4904772,0
+2017,Negacion de pago,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,3,598232,72491,596776,3378888,0
+2017,Habitante diferente al acreditado coacreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),3,612617,0,612414,2477846,0
+2017,Negacion de pago,Adjudicacion al Intermediario Financiero,224,27915223,554171,17241813,109800785,0
+2017,Fallecimiento del acreditado coacreditado,Adjudicacion al Intermediario Financiero,4,479476,0,190983,2357456,0
+2017,Migracion a otro pais,Periodo establecido en la poliza desde el inicio de mora,3,246273,0,354452,2553000,0
+2017,Divorcio o separacion o viudez,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),7,672037,59111,671790,3616127,0
+2017,Preferencia por el pago hacia otras deudas,Ejecucion de convenio judicial,1,144143,0,144143,630031,0
+2018,Reduccion de ingreso disponible por motivo de enfermedad,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,61402,0,0,1513000,0
+2018,Reduccion del ingreso disponible por cambio de empleo,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,198077,0,198077,874000,0
+2018,Perdida de empleo del acreditado,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,7,1313270,290327,406668,6589771,0
+2018,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion al Intermediario Financiero,12,2032505,19870,2032106,7571149,0
+2018,Migracion a otro pais,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,2,269082,39343,269082,1156000,0
+2018,No recibe estados de cuenta,Adjudicacion al Intermediario Financiero,1,38652,0,38652,289000,0
+2018,Negacion de pago,Periodo establecido en la poliza desde el inicio de mora,4,878966,0,878966,4640200,0
+2018,Insolvencia,Periodo establecido en la poliza desde el inicio de mora,3,-87412,0,112367,2197200,199779
+2018,Perdida de empleo del acreditado,Ejecucion de convenio judicial,2,290762,0,290762,1649000,0
+2018,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion al Intermediario Financiero,626,88898090,2027985,86079641,372350438,0
+2018,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),38,3870132,0,4004533,26256000,0
+2018,Revelacion de vicios ocultos (defectos) en la vivienda,Adjudicacion al Intermediario Financiero,1,193150,0,193150,360000,0
+2018,Migracion a otro pais,Adjudicacion al Intermediario Financiero,35,5740518,175638,5113644,19859346,0
+2018,Negacion de pago,Adjudicacion a un tercero,3,467586,0,109446,4346300,0
+2018,Preferencia por el pago hacia otras deudas,Poder notarial irrevocable,3,57583,0,57583,1293000,0
+2018,Cambio de residencia,Adjudicacion a un tercero,4,878808,134301,878730,3931000,0
+2018,Insolvencia,Adjudicacion al Intermediario Financiero,139,18639620,520816,12669787,94614695,0
+2018,Carencia de voluntad de pago,Adjudicacion a un tercero,8,881604,61416,649209,3008294,0
+2018,Divorcio o separacion o viudez,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,3,390560,0,390346,1744779,0
+2018,Habitante de la vivienda supuesto dueño de ella por venta por parte del acreditado original,Adjudicacion al Intermediario Financiero,9,1122105,0,664098,2871387,0
+2018,Carencia de voluntad de pago,Adjudicacion al Intermediario Financiero,210,25573025,1918291,9080905,112875078,0
+2018,Perdida de empleo de ambos,Adjudicacion al Intermediario Financiero,1,153055,0,152219,318000,0
+2018,Preferencia por el pago hacia otras deudas,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,167188,0,161940,886000,0
+2018,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion a un tercero,1,221340,0,221340,1019000,0
+2018,Problemas familiares,Adjudicacion al Intermediario Financiero,6,911522,0,181641,2834112,0
+2018,Preferencia por el pago hacia otras deudas,Auto admisorio de la demanda,51,1327722,0,1327722,20177600,0
+2018,Revelacion de vicios ocultos (defectos) en la vivienda,Adjudicacion a un tercero,1,33091,0,33091,236742,0
+2018,Preferencia por el pago hacia otras deudas,Adjudicacion al Intermediario Financiero,42,3773233,118012,2777121,21439468,0
+2018,Deterioro notorio de la calidad de vida en la zona,Adjudicacion al Intermediario Financiero,1,99083,0,99083,280600,0
+2018,Carencia de voluntad de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,119719,0,0,301381,0
+2018,Insolvencia,Adjudicacion a un tercero,7,688002,72083,323065,3039730,0
+2018,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Periodo establecido en la poliza desde el inicio de mora,179,19933127,0,21048186,135722648,0
+2018,Habitante diferente al acreditado / coacreditado,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,4,455794,0,453469,2606406,0
+2018,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion a un tercero,79,10243239,1170167,9981934,45993410,0
+2018,Negacion de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),3,292864,0,0,1233000,0
+2018,Perdida de empleo del acreditado,Periodo establecido en la poliza desde el inicio de mora,4,911146,0,911146,4583912,0
+2018,Perdida de empleo del acreditado,Adjudicacion al Intermediario Financiero,170,20398916,966442,14996677,102607600,173244
+2018,Perdida de empleo del acreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,36159,0,36159,267000,0
+2018,Preferencia por el pago hacia otras deudas,Adjudicacion a un tercero,2,147194,0,76264,581413,0
+2018,Reduccion del ingreso disponible por cambio de empleo,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,1,175714,0,175714,576000,0
+2018,Reduccion de ingreso disponible por motivo de enfermedad,Adjudicacion al Intermediario Financiero,9,1110064,0,858155,4944022,0
+2018,Cambio de residencia,Adjudicacion al Intermediario Financiero,10,1478625,0,781443,4873447,0
+2018,Divorcio o separacion o viudez,Adjudicacion al Intermediario Financiero,24,3640204,0,3198868,13849595,0
+2018,Perdida de empleo del coacreditado,Adjudicacion al Intermediario Financiero,2,221997,0,221997,639500,0
+2018,Migracion a otro pais,Adjudicacion a un tercero,8,1286905,172978,1236864,6231000,0
+2018,Insolvencia,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,8,3075564,604766,2950903,15999000,0
+2018,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,41,5860338,453472,5204528,31766648,0
+2018,Perdida de empleo del acreditado,Adjudicacion a un tercero,3,474657,25942,445833,2187000,0
+2018,Insolvencia,Ejecucion de convenio judicial,1,92550,0,92550,583000,0
+2018,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Ejecucion de convenio judicial,44,4552168,0,4802783,32315367,0
+2018,Habitante diferente al acreditado / coacreditado,Adjudicacion al Intermediario Financiero,17,2663938,54506,1020758,6945421,0
+2018,Carencia de voluntad de pago,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,10,985896,266141,563844,11540200,0
+2018,Preferencia por el pago hacia otras deudas,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,71318,0,71318,751380,0
+2018,Negacion de pago,Resultado de la solucion definitiva por dacion o adjudicacion al intermediario financiero,6,1411043,46702,1387031,7250000,0
+2018,Negacion de pago,Adjudicacion al Intermediario Financiero,197,24155184,810956,16899303,102588645,0
+2018,Divorcio o separacion o viudez,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,140123,63055,0,1100000,0
+2018,Preferencia por el pago hacia otras deudas,Ejecucion de convenio judicial,1,183008,0,183008,721447,0
+2018,Reduccion del ingreso disponible por cambio de empleo,Ejecucion de convenio judicial,3,164763,0,164763,1488000,0
+2019,Carencia de voluntad de pago,Adjudicacion al Intermediario Financiero,101,16728914,641710,10440220,67413149,0
+2019,Divorcio o separacion o viudez,Adjudicacion al Intermediario Financiero,2,202875,25609,201686,1230227,0
+2019,Habitante diferente al acreditado / coacreditado,Adjudicacion al Intermediario Financiero,6,835122,0,641149,2985800,0
+2019,Migracion a otro pais,Adjudicacion al Intermediario Financiero,3,1489498,0,350549,4197000,0
+2019,Negacion de pago,Adjudicacion al Intermediario Financiero,111,16544776,701598,11629360,65096297,0
+2019,Perdida de empleo del acreditado,Adjudicacion al Intermediario Financiero,211,29305363,2430530,27853368,145747870,0
+2019,Perdida de empleo del coacreditado,Adjudicacion al Intermediario Financiero,1,35606,0,35606,335000,0
+2019,Preferencia por el pago hacia otras deudas,Adjudicacion al Intermediario Financiero,22,1932198,88732,1588513,13865579,0
+2019,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion al Intermediario Financiero,815,120354698,7739715,119348197,504756204,0
+2019,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion al Intermediario Financiero,27,3944169,78031,3870917,16886611,0
+2019,Reduccion de ingreso disponible por motivo de enfermedad,Adjudicacion al Intermediario Financiero,10,990549,18056,490555,4132668,0
+2019,Revelacion de vicios ocultos (defectos) en la vivienda,Adjudicacion al Intermediario Financiero,1,37585,0,37585,1020000,0
+2019,Insolvencia,Adjudicacion al Intermediario Financiero,72,12604422,1073006,10106597,73012052,0
+2019,Otra causa de incumplimiento,Adjudicacion al Intermediario Financiero,1,114034,0,0,446000,0
+2019,Carencia de voluntad de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),5,640336,0,66791,1770500,0
+2019,Migracion a otro pais,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,28007,0,28007,509000,0
+2019,Negacion de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,26301,0,26301,335000,0
+2019,Perdida de empleo del acreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),15,2241060,303627,2160412,8634512,0
+2019,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),52,8898666,1610729,8902881,41199632,0
+2019,Reduccion del ingreso disponible por cambio de empleo,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),3,277708,20966,277708,1106500,0
+2019,Cambio de residencia,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,281938,63436,211544,1695000,0
+2019,Deterioro notorio de la calidad de vida en la zona,Ejecucion de convenio judicial,1,216814,0,216814,1319000,0
+2019,Migracion a otro pais,Ejecucion de convenio judicial,1,48648,0,48648,389000,0
+2019,Negacion de pago,Ejecucion de convenio judicial,2,350857,0,350857,1227000,0
+2019,Preferencia por el pago hacia otras deudas,Ejecucion de convenio judicial,7,410127,0,410127,4315000,0
+2019,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Ejecucion de convenio judicial,26,3688596,0,3625249,22918800,0
+2019,Reduccion del ingreso disponible por cambio de empleo,Ejecucion de convenio judicial,14,1765644,0,1747000,19719298,0
+2019,Reduccion de ingreso disponible por motivo de enfermedad,Ejecucion de convenio judicial,1,449649,0,449649,2189000,0
+2019,Migracion a otro pais,Periodo establecido en la poliza desde el inicio de mora,1,50905,0,50905,701000,0
+2019,Negacion de pago,Periodo establecido en la poliza desde el inicio de mora,14,1892446,0,1869484,10303869,0
+2019,Perdida de empleo del acreditado,Periodo establecido en la poliza desde el inicio de mora,1,196362,0,196362,582000,0
+2019,Preferencia por el pago hacia otras deudas,Periodo establecido en la poliza desde el inicio de mora,18,2312075,0,2192759,14458416,0
+2019,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Periodo establecido en la poliza desde el inicio de mora,42,5099141,0,4994201,32938196,0
+2019,Reduccion del ingreso disponible por cambio de empleo,Periodo establecido en la poliza desde el inicio de mora,27,4101057,0,4096573,22784611,0
+2019,Insolvencia,Periodo establecido en la poliza desde el inicio de mora,2,224361,0,224361,1271400,0
+2019,Preferencia por el pago hacia otras deudas,Poder notarial irrevocable,1,22765,0,22765,310000,0
+2019,Negacion de pago,Auto admisorio de la demanda,9,219407,0,219407,3371100,0
+2019,Perdida de empleo del acreditado,Auto admisorio de la demanda,1,33742,0,33742,395000,0
+2019,Preferencia por el pago hacia otras deudas,Auto admisorio de la demanda,1,20296,0,20296,365000,0
+2020,Carencia de voluntad de pago,Adjudicacion al Intermediario Financiero,76,12133974,1266155,4590302,66983331,0
+2020,Divorcio o separacion o viudez,Adjudicacion al Intermediario Financiero,1,58590,0,58590,236000,0
+2020,Habitante diferente al acreditado / coacreditado,Adjudicacion al Intermediario Financiero,4,1495039,30888,1495039,4019000,0
+2020,Habitante de la vivienda supuesto dueño de ella por venta por parte del acreditado original,Adjudicacion al Intermediario Financiero,1,147468,0,147468,290000,0
+2020,Migracion a otro pais,Adjudicacion al Intermediario Financiero,2,225370,0,91638,614052,0
+2020,Negacion de pago,Adjudicacion al Intermediario Financiero,41,7510895,677518,5695304,33505113,0
+2020,Perdida de empleo del acreditado,Adjudicacion al Intermediario Financiero,91,13011469,1470732,10319361,60521774,0
+2020,Preferencia por el pago hacia otras deudas,Adjudicacion al Intermediario Financiero,25,3474914,44261,2863020,17735727,0
+2020,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion al Intermediario Financiero,385,56987136,7159156,55071535,258732924,0
+2020,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion al Intermediario Financiero,13,3107025,159897,3107025,14182000,0
+2020,Reduccion de ingreso disponible por motivo de enfermedad,Adjudicacion al Intermediario Financiero,2,259406,21629,259406,1271127,0
+2020,Insolvencia,Adjudicacion al Intermediario Financiero,41,6215232,357720,4297404,46080308,0
+2020,Otra causa de incumplimiento,Adjudicacion al Intermediario Financiero,2,490717,0,0,3040000,0
+2020,Perdida de empleo del acreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,214346,19743,214346,1303000,0
+2020,Preferencia por el pago hacia otras deudas,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,151523,0,0,653000,0
+2020,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),20,3927856,838204,3915402,18198319,0
+2020,Negacion de pago,Ejecucion de convenio judicial,2,64965,0,64965,788000,0
+2020,Preferencia por el pago hacia otras deudas,Ejecucion de convenio judicial,2,197430,0,197430,1212000,0
+2020,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Ejecucion de convenio judicial,12,1253547,0,1040147,7244506,0
+2020,Reduccion del ingreso disponible por cambio de empleo,Ejecucion de convenio judicial,7,712928,0,731572,5343500,0
+2020,Negacion de pago,Periodo establecido en la poliza desde el inicio de mora,10,1166209,0,1165560,8019897,0
+2020,Preferencia por el pago hacia otras deudas,Periodo establecido en la poliza desde el inicio de mora,25,2328090,0,1917269,16958521,0
+2020,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Periodo establecido en la poliza desde el inicio de mora,26,3096064,0,2781301,21240090,0
+2020,Reduccion del ingreso disponible por cambio de empleo,Periodo establecido en la poliza desde el inicio de mora,20,3213094,0,3007558,20226999,0
+2020,Insolvencia,Periodo establecido en la poliza desde el inicio de mora,16,4913259,0,3224617,30031000,0
+2021,Carencia de voluntad de pago,Adjudicacion al Intermediario Financiero,86,12866071,1135629,9395404,71001121,0
+2021,Divorcio o separacion o viudez,Adjudicacion al Intermediario Financiero,3,511643,15273,216590,2729767,0
+2021,Fallecimiento de un miembro de la familia diferente a acreditado / coacreditado,Adjudicacion al Intermediario Financiero,1,115177,51830,0,726000,0
+2021,Habitante diferente al acreditado / coacreditado,Adjudicacion al Intermediario Financiero,2,520933,0,240844,703024,0
+2021,Negacion de pago,Adjudicacion al Intermediario Financiero,26,3752412,52342,2191397,14427377,0
+2021,Perdida de empleo del acreditado,Adjudicacion al Intermediario Financiero,90,15230260,1924621,14295534,78943272,0
+2021,Perdida de empleo del coacreditado,Adjudicacion al Intermediario Financiero,1,102631,0,102631,274000,0
+2021,Preferencia por el pago hacia otras deudas,Adjudicacion al Intermediario Financiero,20,2469608,60484,2620365,15466030,0
+2021,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion al Intermediario Financiero,334,50427007,6788561,46325968,225456521,0
+2021,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion al Intermediario Financiero,9,1407025,4005,1466919,7940007,0
+2021,Reduccion de ingreso disponible por motivo de enfermedad,Adjudicacion al Intermediario Financiero,2,159398,0,159398,544703,0
+2021,Problemas familiares,Adjudicacion al Intermediario Financiero,3,875320,99530,654142,4501000,0
+2021,Insolvencia,Adjudicacion al Intermediario Financiero,62,11705633,646514,9728575,82924755,0
+2021,Otra causa de incumplimiento,Adjudicacion al Intermediario Financiero,3,403674,0,235270,2271000,0
+2021,Carencia de voluntad de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,114624,0,114624,381000,0
+2021,Divorcio o separacion o viudez,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,209437,0,209437,476800,0
+2021,Preferencia por el pago hacia otras deudas,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,9983,0,161505,1232000,0
+2021,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),8,1438694,297298,1438693,7603000,0
+2021,Reduccion del ingreso disponible por cambio de empleo,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,70459,0,70459,950000,0
+2021,Insolvencia,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,306478,0,306478,1204000,0
+2021,Preferencia por el pago hacia otras deudas,Ejecucion de convenio judicial,3,182263,0,182263,1219000,0
+2021,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Ejecucion de convenio judicial,9,658020,0,822439,6057000,0
+2021,Reduccion del ingreso disponible por cambio de empleo,Ejecucion de convenio judicial,2,167441,0,167441,870004,0
+2021,Negacion de pago,Periodo establecido en la poliza desde el inicio de mora,1,7093,0,30705,230000,0
+2021,Preferencia por el pago hacia otras deudas,Periodo establecido en la poliza desde el inicio de mora,19,699988,0,1181195,11750107,0
+2021,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Periodo establecido en la poliza desde el inicio de mora,23,1681425,0,2182827,12845690,0
+2021,Reduccion del ingreso disponible por cambio de empleo,Periodo establecido en la poliza desde el inicio de mora,14,1597687,0,1807707,9414996,0
+2021,Reduccion de ingreso disponible por motivo de enfermedad,Periodo establecido en la poliza desde el inicio de mora,1,71272,0,71272,430000,0
+2021,Insolvencia,Periodo establecido en la poliza desde el inicio de mora,41,8769802,0,9302780,82191000,0
+2022,Carencia de voluntad de pago,Adjudicacion al Intermediario Financiero,120,24525563,943602,18114359,158699142,0
+2022,Divorcio o separacion o viudez,Adjudicacion al Intermediario Financiero,6,1359577,42928,942377,8169000,0
+2022,Habitante diferente al acreditado / coacreditado,Adjudicacion al Intermediario Financiero,2,1135619,0,1135619,6903000,0
+2022,Habitante de la vivienda supuesto dueño de ella por venta por parte del acreditado original,Adjudicacion al Intermediario Financiero,1,713465,0,713465,4529000,0
+2022,Migracion a otro pais,Adjudicacion al Intermediario Financiero,5,2692629,0,2086449,13800000,0
+2022,Negacion de pago,Adjudicacion al Intermediario Financiero,74,16306801,1173450,11759239,79434190,0
+2022,Perdida de empleo del acreditado,Adjudicacion al Intermediario Financiero,82,18588552,1413640,17134897,110521258,0
+2022,Preferencia por el pago hacia otras deudas,Adjudicacion al Intermediario Financiero,9,1494955,0,1448607,6462475,0
+2022,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion al Intermediario Financiero,322,49323534,8216260,47110694,272647112,0
+2022,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion al Intermediario Financiero,9,852503,0,852503,5566278,0
+2022,Reduccion de ingreso disponible por motivo de enfermedad,Adjudicacion al Intermediario Financiero,12,3433305,191957,3234164,19571709,0
+2022,Problemas familiares,Adjudicacion al Intermediario Financiero,3,545300,0,545300,2818000,0
+2022,Cambio de residencia,Adjudicacion al Intermediario Financiero,1,128186,0,128186,1085000,0
+2022,Insolvencia,Adjudicacion al Intermediario Financiero,48,13008573,872880,10132741,84890626,0
+2022,Perdida de empleo del acreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),5,2090228,485914,2084260,9475000,0
+2022,Preferencia por el pago hacia otras deudas,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,154854,0,154854,937000,0
+2022,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),15,3654315,854128,3654303,18584771,0
+2022,Insolvencia,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,385281,24455,303764,1786000,0
+2022,Negacion de pago,Ejecucion de convenio judicial,3,262981,0,262981,2797000,0
+2022,Preferencia por el pago hacia otras deudas,Ejecucion de convenio judicial,7,996770,0,996770,6048800,0
+2022,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Ejecucion de convenio judicial,16,1450852,0,1535955,11012498,0
+2022,Reduccion del ingreso disponible por cambio de empleo,Ejecucion de convenio judicial,1,117033,0,117033,921000,0
+2022,Insolvencia,Ejecucion de convenio judicial,3,1406507,0,504958,8982000,0
+2022,Negacion de pago,Periodo establecido en la poliza desde el inicio de mora,2,312019,0,312019,1263000,0
+2022,Preferencia por el pago hacia otras deudas,Periodo establecido en la poliza desde el inicio de mora,13,1322681,0,1371612,7339733,0
+2022,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Periodo establecido en la poliza desde el inicio de mora,47,4926083,0,4962145,34655717,0
+2022,Reduccion del ingreso disponible por cambio de empleo,Periodo establecido en la poliza desde el inicio de mora,5,978178,0,978178,6840000,0
+2022,Insolvencia,Periodo establecido en la poliza desde el inicio de mora,63,13752662,0,13381331,126412149,0
+2022,Otra causa de incumplimiento,Periodo establecido en la poliza desde el inicio de mora,1,42589,0,42589,302000,0
+2023,Carencia de voluntad de pago,Adjudicacion al Intermediario Financiero,129,32646409,766050,27231672,180579728,0
+2023,Divorcio o separacion o viudez,Adjudicacion al Intermediario Financiero,5,1141841,0,937861,7451795,0
+2023,Fallecimiento de un miembro de la familia diferente a acreditado / coacreditado,Adjudicacion al Intermediario Financiero,1,20428,0,20428,232770,0
+2023,Fallecimiento del acreditado / coacreditado,Adjudicacion al Intermediario Financiero,1,126640,0,0,1076000,0
+2023,Habitante diferente al acreditado / coacreditado,Adjudicacion al Intermediario Financiero,1,626300,0,626300,3420000,0
+2023,Migracion a otro pais,Adjudicacion al Intermediario Financiero,2,678777,0,88848,4047000,0
+2023,Negacion de pago,Adjudicacion al Intermediario Financiero,79,20986957,667530,14193809,121125884,0
+2023,Perdida de empleo del acreditado,Adjudicacion al Intermediario Financiero,69,16502140,807590,14161293,98125038,0
+2023,Preferencia por el pago hacia otras deudas,Adjudicacion al Intermediario Financiero,12,2752513,350992,1176857,14423102,0
+2023,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion al Intermediario Financiero,202,35586178,5822588,33401454,201168549,0
+2023,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion al Intermediario Financiero,2,289772,0,0,888700,0
+2023,Reduccion de ingreso disponible por motivo de enfermedad,Adjudicacion al Intermediario Financiero,9,1857490,5662,1643583,13606000,0
+2023,Problemas familiares,Adjudicacion al Intermediario Financiero,2,491051,65973,188493,1989557,0
+2023,Cambio de residencia,Adjudicacion al Intermediario Financiero,3,735822,0,588715,3319200,0
+2023,Insolvencia,Adjudicacion al Intermediario Financiero,71,18473792,780561,15323304,139762077,0
+2023,Otra causa de incumplimiento,Adjudicacion al Intermediario Financiero,5,1905228,0,1669329,10709214,0
+2023,Carencia de voluntad de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,977175,0,977175,5910000,0
+2023,Negacion de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,731418,0,731418,4838000,0
+2023,Perdida de empleo del acreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,654897,0,654897,2884000,0
+2023,Preferencia por el pago hacia otras deudas,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),4,1751423,23512,1091291,11858000,0
+2023,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),4,1092899,292722,1092899,6738000,0
+2023,Reduccion de ingreso disponible por motivo de enfermedad,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,1592816,0,1592816,9540000,0
+2023,Insolvencia,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),6,2183001,161592,2183001,16634000,0
+2023,Carencia de voluntad de pago,Ejecucion de convenio judicial,1,672441,0,672441,2403000,0
+2023,Habitante diferente al acreditado / coacreditado,Ejecucion de convenio judicial,1,736275,0,736275,4062000,0
+2023,Negacion de pago,Ejecucion de convenio judicial,2,224681,0,224681,1999000,0
+2023,Perdida de empleo del acreditado,Ejecucion de convenio judicial,1,184697,0,184697,1439000,0
+2023,Preferencia por el pago hacia otras deudas,Ejecucion de convenio judicial,2,257847,0,257847,1096252,0
+2023,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Ejecucion de convenio judicial,9,622970,0,622970,8504780,0
+2023,Reduccion del ingreso disponible por cambio de empleo,Ejecucion de convenio judicial,1,146335,0,0,1877000,0
+2023,Insolvencia,Ejecucion de convenio judicial,4,364567,0,819028,12464000,0
+2023,Carencia de voluntad de pago,Periodo establecido en la poliza desde el inicio de mora,2,2008418,0,2008418,8807000,0
+2023,Perdida de empleo del acreditado,Periodo establecido en la poliza desde el inicio de mora,7,2112992,0,1929172,11968600,0
+2023,Preferencia por el pago hacia otras deudas,Periodo establecido en la poliza desde el inicio de mora,5,847176,0,821197,8826000,0
+2023,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Periodo establecido en la poliza desde el inicio de mora,26,2599173,0,1840107,25336999,0
+2023,Insolvencia,Periodo establecido en la poliza desde el inicio de mora,17,4908075,0,6435071,43293000,0
+2024,Carencia de voluntad de pago,Adjudicacion al Intermediario Financiero,73,23496001,803247,21568015,134705425,0
+2024,Divorcio o separacion o viudez,Adjudicacion al Intermediario Financiero,8,2943510,250410,2943510,22349700,0
+2024,Fallecimiento de un miembro de la familia diferente a acreditado / coacreditado,Adjudicacion al Intermediario Financiero,2,542693,0,542693,3594000,0
+2024,Fallecimiento del acreditado / coacreditado,Adjudicacion al Intermediario Financiero,1,65161,0,65161,308000,0
+2024,Habitante diferente al acreditado / coacreditado,Adjudicacion al Intermediario Financiero,3,187428,9117,187428,1668000,0
+2024,Negacion de pago,Adjudicacion al Intermediario Financiero,33,9169596,271401,8390202,52676301,0
+2024,Perdida de empleo del acreditado,Adjudicacion al Intermediario Financiero,132,43408615,1071364,35900749,241987466,0
+2024,Preferencia por el pago hacia otras deudas,Adjudicacion al Intermediario Financiero,34,7731992,625624,7610805,44420340,0
+2024,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Adjudicacion al Intermediario Financiero,295,61163792,5876360,56118810,361702657,0
+2024,Reduccion del ingreso disponible por cambio de empleo,Adjudicacion al Intermediario Financiero,5,754197,5562,1028449,4887000,0
+2024,Reduccion de ingreso disponible por motivo de enfermedad,Adjudicacion al Intermediario Financiero,29,11079771,117719,7637924,60502495,0
+2024,Problemas familiares,Adjudicacion al Intermediario Financiero,10,5826863,0,5287066,25942000,0
+2024,Cambio de residencia,Adjudicacion al Intermediario Financiero,2,553079,0,553079,1827094,0
+2024,Insolvencia,Adjudicacion al Intermediario Financiero,108,39969396,739227,36151082,240237195,0
+2024,Otra causa de incumplimiento,Adjudicacion al Intermediario Financiero,1,469395,0,469395,2489000,0
+2024,Carencia de voluntad de pago,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),2,941595,0,397048,5733000,0
+2024,Perdida de empleo del acreditado,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,286272,0,286272,740000,0
+2024,Preferencia por el pago hacia otras deudas,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),6,1912849,0,1439131,31977000,0
+2024,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),5,1930282,65754,1372928,23990000,0
+2024,Reduccion de ingreso disponible por motivo de enfermedad,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),1,57175,25729,57175,1950000,0
+2024,Insolvencia,Dacion en Pago (cliente entrega titulo y posesion de la propiedad al Intermediario),8,4166582,0,2759446,27432590,0
+2024,Negacion de pago,Ejecucion de convenio judicial,2,272662,0,272662,2469000,0
+2024,Preferencia por el pago hacia otras deudas,Ejecucion de convenio judicial,5,731038,0,221529,6302969,0
+2024,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Ejecucion de convenio judicial,14,2383518,0,2383518,14686000,0
+2024,Reduccion del ingreso disponible por cambio de empleo,Ejecucion de convenio judicial,2,-7086,0,0,2696999,0
+2024,Insolvencia,Ejecucion de convenio judicial,7,2728375,0,2728375,33997000,0
+2024,Otra causa de incumplimiento,Ejecucion de convenio judicial,1,102465,0,102465,600000,0
+2024,Perdida de empleo del acreditado,Periodo establecido en la poliza desde el inicio de mora,4,2377069,0,1625473,15711000,0
+2024,Preferencia por el pago hacia otras deudas,Periodo establecido en la poliza desde el inicio de mora,13,4219746,0,3308585,42995000,0
+2024,Reduccion del ingreso por naturaleza del empleo (trabajo estacional),Periodo establecido en la poliza desde el inicio de mora,58,23320627,0,15858449,208075028,0
+2024,Problemas familiares,Periodo establecido en la poliza desde el inicio de mora,1,656859,0,656859,3604000,0
+2024,Cambio de residencia,Periodo establecido en la poliza desde el inicio de mora,1,305257,0,305257,1693000,0
+2024,Insolvencia,Periodo establecido en la poliza desde el inicio de mora,12,7988414,0,7988414,48896000,0
+2024,Otra causa de incumplimiento,Periodo establecido en la poliza desde el inicio de mora,4,2350243,0,2350243,12507000,0

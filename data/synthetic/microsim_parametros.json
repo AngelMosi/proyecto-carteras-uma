@@ -1,0 +1,102 @@
+{
+ "descuento_sueldo": 0.3,
+ "plazo_meses": 360,
+ "plazo_meses_pensionados": 240,
+ "tasa_por_veces_uma": {
+  "2": 0.04,
+  "3": 0.045,
+  "4": 0.0475,
+  "5": 0.05,
+  "6": 0.0525,
+  "7": 0.055,
+  "99": 0.06
+ },
+ "tope_monto_veces_uma_mensual": 520,
+ "aportacion_sobre_descuento": 0.107,
+ "prepago_anual": 0.0129,
+ "crecimiento_real_sueldo": 0.02,
+ "baja_anual": 0.006,
+ "aumento_salarial_sector_publico": {
+  "2019": 0.0335,
+  "2020": 0.053,
+  "2021": 0.054,
+  "2022": 0.035,
+  "2023": 0.077,
+  "2024": 0.067,
+  "2025": 0.09,
+  "2026": 0.09
+ },
+ "dispersion_crecimiento_sueldo": 0.04,
+ "choque_anual_sueldo": 0.03,
+ "piso_salario_minimo": true,
+ "edad_retiro": [
+  60,
+  3,
+  55,
+  68
+ ],
+ "reemplazo_pension": [
+  0.6,
+  1.0
+ ],
+ "pago_directo_tras_baja": 0.25,
+ "dependencia_morosa_anual": 0.02,
+ "mujeres": 0.5,
+ "edad_origen": {
+  "29 o menos": [
+   0.2,
+   22,
+   29
+  ],
+  "30 a 59": [
+   0.78,
+   30,
+   59
+  ],
+  "60 o más": [
+   0.02,
+   60,
+   70
+  ]
+ },
+ "rango_salarial": {
+  "2.6 o menos": [
+   0.15,
+   1.5,
+   2.6
+  ],
+  "2.61 a 4.00": [
+   0.35,
+   2.61,
+   4.0
+  ],
+  "4.01 a 6.00": [
+   0.3,
+   4.01,
+   6.0
+  ],
+  "6.01 a 9.00": [
+   0.13,
+   6.01,
+   9.0
+  ],
+  "9.01 a 12.00": [
+   0.04,
+   9.01,
+   12.0
+  ],
+  "Más de 12": [
+   0.03,
+   12.01,
+   16.0
+  ]
+ },
+ "tipos_incluidos": [
+  "credito_tradicional",
+  "credito_subsidio",
+  "credito_pensionados",
+  "credito_conyugales"
+ ],
+ "n_creditos": 60000,
+ "semilla": 801
+}

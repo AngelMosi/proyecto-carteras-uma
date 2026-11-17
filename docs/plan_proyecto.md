@@ -1,41 +1,49 @@
-# Plan de Proyecto MVP – 8 Semanas
+# Plan de Proyecto
+
+Actualizado el 17 de noviembre de 2026. Entrega: finales de noviembre de 2026.
 
 ## 1. Información general
 - **Nombre**: Ciencia de datos para la gestión del riesgo en carteras hipotecarias indexadas a UMAs
-- **Duración**: 8 semanas
-- **Equipo**: Angel (Líder), Daniela, Diego, Daniel
-- **Enfoque**: MVP que cumpla los 4 Productos + integración de UCAS + respuesta a Incidentes Críticos
+- **Equipo**: Angel (líder e integración), Daniela (datos y diagnóstico), Diego (modelado y cómputo cognitivo), Daniel (dashboard, HPC y documentación técnica)
 
-## 2. Objetivos del MVP
-1. Diagnosticar con evidencia la magnitud y comportamiento de la cartera vencida indexada a UMA.
-2. Desarrollar y comparar al menos 2 modelos predictivos de incumplimiento.
-3. Proponer una alternativa de reestructuración (principalmente conversión a pesos) con criterios claros.
-4. Comunicar resultados mediante dashboard interactivo.
-5. Demostrar integración de las 5 UCAS del semestre.
+## 2. Objetivos
+1. Diagnosticar con evidencia el comportamiento de carteras indexadas a UMA.
+2. Desarrollar y comparar al menos dos modelos de incumplimiento, con escenarios de reestructura.
+3. Proponer una reestructuración (principalmente conversión a pesos) con criterios de elegibilidad.
+4. Comunicar los resultados con un dashboard interactivo.
+5. Integrar las cinco UCAs y resolver sus incidentes críticos.
 
-## 3. Alcance (qué SÍ incluye)
-- Datos públicos/agregados + dataset sintético justificado
-- Indicador de brecha SM-UMA
-- ≥ 2 modelos comparados + interpretabilidad
-- Simulación de conversión UMA → pesos
-- Dashboard que responda las 6 preguntas del documento
-- Documentación de ciberseguridad, HPC, cognitivo y gestión de proyectos
-- Resolución documentada de los Incidentes Críticos
+## 3. Alcance
+- Caso: cartera hipotecaria de FOVISSSTE, con acotación a Ciudad de México donde los datos lo permiten.
+- Datos públicos agregados (SNIIV, CNSF, FOVISSSTE, INEGI, Banxico, CONASAMI) y el reporte TFOVIS 14U.
+- Microsimulación por crédito con las reglas oficiales del crédito, calibrada con TFOVIS 14U y cifras oficiales, y declarada como tal.
+- Simulación de conversión UMA → pesos sobre el TFOVIS 14U.
+- Documento final de 80 a 100 cuartillas en APA 7.
 
-## 4. Fuera de alcance (para proteger las 8 semanas)
-- Microdatos reales de créditos individuales (usar sintéticos)
-- HPC de producción a gran escala
-- PLN muy complejo
-- Documento de 80-100 cuartillas (apuntar a 50-70 de alta calidad + anexos)
+## 4. Fuera de alcance
+- Microdatos reales de acreditados.
+- HPC de producción; se hace una prueba comparativa secuencial contra paralela.
+- Modelos de lenguaje entrenados desde cero.
 
-## 5. Hitos
-| Hito | Semana | Entregable |
-|------|--------|------------|
-| H1   | 1      | Plan + repositorio + datos crudos |
-| H2   | 2      | Producto 1 – Diagnóstico |
-| H3   | 5      | Producto 2 – Modelos y escenarios |
-| H4   | 6      | Producto 3 – Propuesta + Ciberseguridad |
-| H5   | 8      | Entrega final completa |
+## 5. Estado al 17 de noviembre
+| Entregable | Estado |
+|---|---|
+| Producto 1 · Diagnóstico | Notebooks 01 a 03 terminados; notebook 05 agrega los tres grupos y el mecanismo del deterioro; falta redactarlo |
+| Producto 2 · Modelo y escenarios | Microsimulación calibrada (05) y modelos de alerta temprana (06) terminados; falta conectar el SNIIV y redactarlo |
+| Producto 3 · Propuesta | Base de evidencia lista (07): cobertura, huecos y costo de los programas oficiales; falta definir la propuesta del equipo |
+| Producto 4 · Dashboard y presentación | Sin iniciar; insumos listos (`cartera_alerta_temprana.csv`, `programas_*.csv`) |
+| Incidente HPC | Dos pruebas programadas; la de procesador corre sobre la evaluación de programas; falta la descarga real y más núcleos (`docs/hpc.md`) |
+| Incidente Cómputo Cognitivo (PLN y chatbot) | Sin iniciar; corpus disponible (`docs/investigacion_fovissste.md`, notebooks); falta definir el modelo de lenguaje |
+| Incidentes Analítica, Ciberseguridad y Gestión | Sin iniciar |
 
-## 6. Gestión de cambios
-Cualquier cambio de alcance debe ser propuesto por escrito y aprobado únicamente por Angel.
+## 6. Calendario
+| Fechas | Entregables | Responsables |
+|---|---|---|
+| 13 al 17 de noviembre | Microsimulación con reglas oficiales, modelos de alerta temprana y evaluación de programas (hecho) | Equipo |
+| 18 al 19 de noviembre | Descarga del SNIIV y nueva corrida de los notebooks 05 a 07; visto bueno del profesorado; reglas de 2026 en el DOF | Daniel, Angel, Daniela |
+| 17 al 22 de noviembre | Chatbot con recuperación sobre corpus cerrado; informe de crisis (degradación del modelo con datos faltantes, atípicos y desactualizados); estrategia de ciberseguridad; replaneación con 25 % menos presupuesto; informe de HPC | Diego, Daniela, Daniel, Angel |
+| 23 al 28 de noviembre | Propuesta de intervención; dashboard; documento integrado; presentación | Todos |
+| 29 y 30 de noviembre | Revisión final, ortografía, APA 7, ensayo de la presentación | Todos |
+
+## 7. Gestión de cambios
+Cualquier cambio de alcance se propone por escrito en `docs/decisiones.md` y lo aprueba Angel.

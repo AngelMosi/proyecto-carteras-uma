@@ -16,13 +16,11 @@ build/
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 
-# Data (no subir datos pesados o sensibles)
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-!data/external/.gitkeep
-!data/synthetic/.gitkeep
+# Data: se versionan los datos públicos ligeros; fuera los archivos de más de 50 MB
+data/raw/historico_estado_municipio.csv
+data/raw/*.zip
+# Temporales de Excel
+~$*
 
 # OS
 .DS_Store
