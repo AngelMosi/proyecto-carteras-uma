@@ -1,30 +1,30 @@
 {
   "modelo_elegido": "XGBoost",
-  "umbral": 0.35954786603042743,
+  "umbral": 0.2828110132881454,
   "criterio_umbral": "maximiza F2 en validación cruzada",
   "objetivo": "llegar a 6 o más mensualidades vencidas en los 12 meses siguientes (oct. 2025 a oct. 2026)",
   "metricas_prueba": {
-    "auc_roc": 0.9505,
-    "auc_cv": 0.9454,
-    "auc_pr": 0.8461,
-    "ks": 0.8353,
-    "brier": 0.0109,
-    "recall": 0.8052,
-    "precision": 0.8552,
-    "f2": 0.8147,
-    "senalados_pct": 3.7497,
-    "segundos": 23.0053
+    "auc_roc": 0.9212,
+    "auc_cv": 0.9513,
+    "auc_pr": 0.7984,
+    "ks": 0.7851,
+    "brier": 0.0121,
+    "recall": 0.7586,
+    "precision": 0.7942,
+    "f2": 0.7655,
+    "senalados_pct": 3.4935,
+    "segundos": 14.3243
   },
   "regla_mecanica_prueba": {
-    "auc_roc": 0.9246,
+    "auc_roc": 0.9054,
     "auc_cv": NaN,
-    "auc_pr": 0.6194,
-    "ks": 0.833,
+    "auc_pr": 0.5879,
+    "ks": 0.7801,
     "brier": NaN,
-    "recall": 0.8279,
-    "precision": 0.8095,
-    "f2": 0.8242,
-    "senalados_pct": 4.0729,
+    "recall": 0.7655,
+    "precision": 0.7986,
+    "f2": 0.7719,
+    "senalados_pct": 3.5061,
     "segundos": 0.0
   },
   "hiperparametros": {
@@ -43,7 +43,7 @@
       "hidden_layer_sizes": "(64, 32)"
     }
   },
-  "n_entrenamiento": 23200,
-  "n_prueba": 7734,
+  "n_entrenamiento": 23786,
+  "n_prueba": 7929,
   "semilla": 801
 }

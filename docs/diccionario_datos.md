@@ -182,4 +182,4 @@ Los valores observados vienen de dos consultas manuales del 13 de noviembre; la 
 | Archivo | Origen | Contenido |
 |---|---|---|
 | `hpc_cpu_benchmark.csv` | `src/hpc_cpu.py` | Tiempo, aceleración y eficiencia de la evaluación de programas por número de procesos |
-| `hpc_descarga_benchmark.csv` | `src/descarga_sniiv.py --benchmark` | Tiempo, aceleración y eficiencia de la descarga por número de hilos (pendiente de generar) |
+| `hpc_descarga_benchmark.csv` | `src/descarga_sniiv.py --benchmark` | Tiempo, aceleración y eficiencia de la descarga por número de hilos (medido con el servidor real, ver docs/hpc.md) |

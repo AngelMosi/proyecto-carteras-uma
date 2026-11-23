@@ -60,11 +60,25 @@ Registro cronológico de revisiones y hallazgos. La memoria técnica 2.0 del 5 d
 | M04 | Con el sueldo atado a la UMA, la simulación daba 8 mil activos deteriorados contra 76 mil oficiales | Corrida del 17 de noviembre | Se incorporan los aumentos SHCP-FSTSE 2019-2026 y se calibra la dispersión del sueldo: 81 mil | Resuelto |
 | M05 | Validación externa sin calibrar | Vigentes simulados: 798 mil; oficial: 800 a 850 mil | — | Verificado |
 | M06 | Créditos con problemas por encima de la cifra oficial | 558 mil simulados contra cerca de 400 mil | Esperable: la simulación no aplica los programas de 2025-2026 y cuenta como problema cualquier saldo mayor al monto original | Documentado |
-| M07 | Perfil del acreditado provisional | Sexo, edad y rango salarial sin datos | El código toma el SNIIV en automático cuando existe `data/raw/sniiv/fovissste_perfil.csv` | Abierto |
+| M07 | Perfil del acreditado provisional | Sexo, edad y rango salarial sin datos | El código toma el SNIIV en automático cuando existe `data/raw/sniiv/fovissste_perfil.csv` | Cerrado el 22 de noviembre: el perfil ya viene del SNIIV, por año y sin entidad (ver W01) |
 | M08 | Créditos anteriores a 2007 fuera de la población | No hay datos de otorgamiento por año antes de 2007 | Declarado en limitaciones | Abierto |
 | M09 | Ruido de simulación en los costos de los programas | Cinco semillas: desviación de 0.1 a 0.3 puntos; por bloques (HPC) hasta 1 punto | Declarado en el notebook 07 y en `docs/hpc.md` | Documentado |
 | M10 | La reestructura 2026 sube el pago de quien entra | Pago medio +36 %; 9 de cada 10 pagan más de 30 % del sueldo | Hallazgo que depende de la regla "obligación vigente o pago actual, el mayor"; confirmar en el DOF | Abierto |
 | M11 | Archivos de la versión 1 retirados | `creditos_sinteticos.csv`, `supuestos.json`, `cartera_sintetica_con_riesgo.csv`, `sintetico_validacion.csv`, `modelo_valor_de_actualizar_ingreso.csv`, `modelo_aporte_brecha.csv`, `reestructura_cartera_indexada.csv`, `modelo_incumplimiento.joblib` | Se regeneran con `src/sintetico.py` y los notebooks archivados si hace falta | Cerrado |
+
+## 22 de noviembre de 2026 · Ámbito de la Ciudad de México y consistencia de cifras
+
+| # | Hallazgo | Evidencia | Acción | Estado |
+|---|---|---|---|---|
+| W01 | El perfil del SNIIV no se usa por entidad | `_perfil_sniiv()` agrupa por año, sexo, edad y rango salarial y suma las entidades (el archivo sí trae `cve_ent`); el Plan maestro y una nota del notebook decían "por entidad" | Texto corregido en notebook 05, docs y plan; usar la entidad queda como mejora | Documentado |
+| W02 | Los 76 mil activos deteriorados figuraban como validación | `microsim.py` y el notebook los usan para calibrar la dispersión del sueldo (`uso: calibración`) | Se presentan como calibración; la comprobación independiente es el total de vigentes | Corregido |
+| W03 | La Ciudad de México no se ajusta a un total nacional | `poblacion()` sortea una muestra nacional con factor de expansión único (17.6); `es_cdmx` solo marca el subconjunto (cerca de 6 % de los vigentes) | Se declara en la sección 4 del notebook 05 y en `decisiones.md` | Documentado |
+| W04 | Texto del notebook 05 desactualizado frente a sus salidas | La sección 5 decía 38 % frente a 32 % para la ciudad y 3.3 % de mora anual; la salida guardada mostraba 44.0 % frente a 36.5 % y 4.0 % | Texto reescrito con rangos | Corregido |
+| W05 | Las cifras cambian entre semillas y entornos | Revisión con numpy 2.5.3 y pandas 3.0.5, semilla 801: 802 mil vigentes, 42.7 % de deteriorados en la ciudad, 82.8 mil activos deteriorados; cinco semillas: ciudad de 41.4 a 43.8 %. Salida guardada: 799.7 mil, 44.0 % y 78.8 mil | Citar cifras redondeadas con su rango; fijar versiones en `requirements.txt` o repetir con varias semillas | Abierto |
+| W06 | Parámetros del Plan maestro distintos de los del repositorio | Plan: baja del servicio de 0.4 % y error de 0.90 puntos; repositorio: 0.6 % y error de 0.97 a 1.12 | Rige el repositorio; plan actualizado | Corregido |
+| W07 | Salidas guardadas de los notebooks 05 a 07 construidas con un perfil del SNIIV solo de la ciudad | Al comparar columnas generadas con la misma semilla, las del perfil diferían de lo que produce el código actual (perfil sumado sobre entidades) | Se regeneraron los notebooks 05 a 07, los datos procesados, los modelos y las figuras | Corregido |
+| W08 | Cifras de hpc.md: 917 mil créditos y tabla de la descarga con servidor simulado | 917 mil es una cifra del PDF del problema, no de la cartera simulada (unos 800 mil vigentes); la descarga ya se midió con el servidor real | hpc.md actualizado | Corregido |
+| W09 | Posible quiebre en los créditos de la ciudad en 2023 | Créditos otorgados de diciembre: 2,752 en 2022 y 552, 569 y 449 en 2023 a 2025 | Se agregó como limitación; falta confirmar con la fuente si es real o cambio de registro | Abierto |
 
 ## Pendientes heredados de la memoria 2.0
 

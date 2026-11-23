@@ -25,7 +25,7 @@
 | 2026-11-13 | Requisitos del profesorado: al menos dos modelos entre logística, random forest, XGBoost y redes; paralelización o API para la descarga; chatbot de respuestas precisas | Indicación de los profesores de Cómputo Cognitivo y HPC; el documento del problema es sugerente en métodos | Equipo |
 | 2026-11-17 | La cartera sintética se reemplaza por una microsimulación con las reglas oficiales del crédito (versión 2) | En la versión 1 el incumplimiento salía de coeficientes elegidos a mano y el perfil era de la CNSF; ahora la mora resulta de aplicar 30 % de descuento, actualización por la unidad y el umbral oficial de 6 mensualidades | Equipo |
 | 2026-11-17 | Cada parámetro declara su tipo (oficial, dato, calibrado o supuesto) y su fuente; `docs/sustento_parametros.md` se genera del código | Trazabilidad que pide la rúbrica | Equipo |
-| 2026-11-17 | Calibración: crecimiento real del sueldo 2 % antes de 2019, baja del servicio 0.6 % anual y dispersión del sueldo 4 % | Reproducen TFOVIS 14U (error de 0.9 puntos) y los 76 mil activos deteriorados de junio de 2026 | Equipo |
+| 2026-11-17 | Calibración: crecimiento real del sueldo 2 % antes de 2019, baja del servicio 0.6 % anual y dispersión del sueldo 4 % | Reproducen TFOVIS 14U (error cercano a 1 punto porcentual: de 0.9 a 1.1 según semilla y entorno) y los 76 mil activos deteriorados de junio de 2026 | Equipo |
 | 2026-11-17 | Desde 2019 el sueldo sigue los aumentos negociados SHCP-FSTSE | Explican años como 2022, en que la UMA subió 7.4 % y el aumento fue de 3.5 % | Equipo |
 | 2026-11-17 | Nuevo objetivo de los modelos: llegar a 6 mensualidades vencidas en los 12 meses siguientes (alerta temprana) | Es el umbral de los programas oficiales; anticipar es lo que los programas no hacen | Equipo |
 | 2026-11-17 | Se agrega una regla mecánica sin modelo como referencia obligatoria | Ordena el riesgo con AUC-ROC de 0.93; un modelo debe superarla | Equipo |
@@ -34,15 +34,19 @@
 | 2026-11-17 | Notebook 07 de programas oficiales como base del Producto 3 | El problema pide evaluar si los programas vigentes deben ampliarse o complementarse | Equipo |
 | 2026-11-17 | La prueba de procesador de HPC usa la evaluación de programas del notebook 07 | Es el cálculo más costoso del proyecto y escala con créditos y escenarios | Equipo |
 | 2026-11-17 | Versión 1 (notebooks 05 y 06, `creditos_sinteticos.csv`) archivada | Evitar mezclar cifras de dos versiones | Equipo |
+| 2026-11-22 | Ámbito de la microsimulación: la muestra es nacional y la Ciudad de México es un subconjunto (`es_cdmx`) con el mismo factor de expansión | Los datos oficiales para calibrar y validar son nacionales; ajustar solo la ciudad a un total nacional sería incorrecto | Angel (por confirmar con el equipo) |
+| 2026-11-22 | Los 76 mil activos deteriorados se presentan como calibración, no como validación; la comprobación independiente es el total de créditos vigentes | Esa cifra se usó para ajustar la dispersión del sueldo | Angel (por confirmar con el equipo) |
+| 2026-11-22 | El perfil del SNIIV se describe como "por año de origen, nacional", no "por entidad" | `_perfil_sniiv()` suma las entidades; usar `cve_ent` queda como mejora | Angel (por confirmar con el equipo) |
+| 2026-11-22 | Las cifras de la ciudad se citan redondeadas y con su rango entre semillas (deteriorados de 41 a 44 %) | Con unos 3 mil créditos simulados el ruido es de 1 a 2 puntos | Angel (por confirmar con el equipo) |
 
 ## Decisiones pendientes
 
 | Decisión | Opciones | Responsable | Fecha límite |
 |---|---|---|---|
 | Visto bueno del profesorado a la microsimulación | Presentar qué es oficial, qué es dato, qué se calibró y qué es supuesto (`docs/sustento_parametros.md`); las métricas miden el método, no el desempeño con acreditados reales | Angel | 19 de noviembre |
-| Conectar el perfil del SNIIV a la microsimulación | Correr `python -m src.descarga_sniiv` y volver a correr los notebooks 05 a 07; el código ya lo toma en automático | Daniel | 19 de noviembre |
+| Conectar el perfil del SNIIV a la microsimulación | Hecho el 22 de noviembre: notebooks 05 a 07 regenerados con el perfil nacional por año de origen. Opcional: usar el perfil por entidad (`cve_ent`) | Daniel | Cerrada |
 | Confirmar en el DOF las reglas de 2026 no publicadas en notas | Definición de los grupos de pago inicial, cálculo de la quita y cómo se cobra el pago por encima de 30 % del sueldo | Daniela | 20 de noviembre |
 | Monto real de las pensiones | Anuario estadístico del ISSSTE; es el supuesto con más efecto en el deterioro de pensionados | Daniela | 20 de noviembre |
 | Modelo de lenguaje del chatbot | API de pago o modelo abierto en la infraestructura de la UCA | Diego, con el profesor de Cómputo Cognitivo | 16 de noviembre |
-| Cómo acotar la mora a CDMX | Los reportes TFOVIS son nacionales; buscar el suplemento de la emisión o declarar la limitación | Daniela | 18 de noviembre |
+| Cómo acotar la mora a CDMX | Decidido el 22 de noviembre: la ciudad es un segmento de la cartera simulada y la limitación se declara. Opcional: pedir por transparencia los beneficiarios por entidad para una primera comprobación local | Daniela | 18 de noviembre |
 | Referencias exigidas por la rúbrica (Allen et al., 1998; Chandola et al., 2009; Brown et al., 2020) | Pedir la cita completa al profesor | Angel | 13 de noviembre |

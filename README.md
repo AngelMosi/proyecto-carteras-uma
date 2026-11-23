@@ -45,7 +45,7 @@ proyecto_carteras_uma/
 | `02_eda_sector_asegurador` | Composición, perfiles, atraso y causas de siniestro (CNSF 2015-2024), ponderado por número de créditos |
 | `03_tfovis_14U_ilusion_de_pago` | Cartera FOVISSSTE indexada: saldo en unidades contra pesos, revaluación, origen de la cobranza |
 | `04_simulador_reestructura` | Cinco alternativas de reestructura en tres escenarios de inflación: pagos, costo institucional y carga por tipo de ingreso |
-| `05_microsimulacion_fovissste` | Cartera de 60,000 créditos FOVISSSTE simulada mes a mes con las reglas oficiales del crédito; calibración con TFOVIS 14U, validación con cifras oficiales, tres grupos y sensibilidad |
+| `05_microsimulacion_fovissste` | Cartera de 60,000 créditos FOVISSSTE simulada mes a mes con las reglas oficiales del crédito; muestra nacional de la que la Ciudad de México es un subconjunto; calibración con TFOVIS 14U y con los 76 mil activos deteriorados, validación con el total de créditos vigentes, tres grupos y sensibilidad |
 | `06_modelos_incumplimiento` | Alerta temprana a 12 meses: regla mecánica contra regresión logística, random forest, XGBoost y red neuronal; SHAP, aporte de la brecha y sesgos |
 | `07_programas_oficiales` | Cobertura, costo y efecto de los programas de FOVISSSTE 2019-2026 y de dos alternativas ilustrativas; quién queda fuera |
 | `archivo/` | Versiones anteriores (00 de Colab; 05 y 06 de la versión 1). Evidencia; no citar |

@@ -130,7 +130,11 @@ comp.round(2)"""),
 md("""**Lectura.** La simulación sigue la tendencia de las dos series: la amortización regular sube con los años y los intereses vencidos se acumulan, sobre todo desde 2020. Al inicio amortiza menos que el fideicomiso, por la diferencia de antigüedad de los créditos. Los intereses vencidos se comparan como aumento desde 2014, porque el fideicomiso ya arrancó con 0.5 %."""),
 md("""## 4. Cartera completa y validación con cifras oficiales
 
-60 mil créditos simulados representan a los 1.05 millones de créditos en UMA otorgados de 2007 a 2025. Ninguna de las cifras de esta tabla, salvo los activos deteriorados, se usó para calibrar."""),
+**Cómo se arma la cartera y dónde queda la Ciudad de México.** La muestra es nacional: 60 mil créditos sorteados de la tabla de créditos en UMA otorgados de 2007 a 2025 por año, entidad y tipo, con peso igual al número de créditos de cada celda. Cada crédito simulado representa a unos 17.6 créditos reales, con el mismo factor para todo el país, y los totales de esta sección salen de sumar todas las entidades. La Ciudad de México no se ajusta a ninguna cifra: es el subconjunto de créditos cuya entidad es la ciudad (`es_cdmx`), y por eso pesa cerca de 6 % de la cartera vigente.
+
+**Qué se calibró y qué se validó.** Se calibraron tres parámetros (crecimiento real del sueldo, baja del servicio y dispersión del sueldo) con TFOVIS 14U y con los 76 mil activos deteriorados. Esta última cifra se usó para ajustar, así que **no cuenta como validación**. Ninguna otra cifra de la tabla se usó para calibrar: el total de créditos vigentes es la comprobación independiente.
+
+**Límites para la Ciudad de México.** El perfil del acreditado (sexo, edad y rango salarial) viene del SNIIV por año de origen, sumado sobre todas las entidades; lo que distingue a la ciudad son sus conteos reales de créditos por año y tipo. Los parámetros calibrados son nacionales y no hay una cifra oficial de la ciudad contra la cual validar, por lo que sus resultados son estimaciones del modelo, no datos observados. Con unos 51 mil créditos estimados (cerca de 3 mil simulados), la proporción de deteriorados de la ciudad cambia entre semillas y entornos de ejecución (en nuestras corridas, de 41 a 44 %): conviene citarla redondeada."""),
 code("""t0 = time.time()
 df, pob, fotos, cartera = M.correr_historia()
 E = pob.attrs['expansion']
@@ -151,9 +155,10 @@ validacion = pd.DataFrame([
 validacion.to_csv(PROCESSED / 'microsim_validacion.csv', index=False)
 validacion.round(1)"""),
 md("""**Lectura.**
-- **Vigentes:** la simulación da cerca de 800 mil créditos vigentes, igual que la cifra oficial, sin haberse ajustado para ello.
+- **Vigentes:** la simulación da entre 800 y 808 mil créditos vigentes según la semilla y el entorno, dentro del rango oficial, sin haberse ajustado para ello.
 - **Con problemas:** la simulación da bastante más de 400 mil. Es esperable por dos razones: la simulación no aplica los programas de 2025 y 2026 (que ya atendieron a más de 320 mil acreditados), y aquí cuenta como problema cualquier crédito cuyo saldo en pesos supere al monto original, criterio más amplio que el que usa FOVISSSTE en sus declaraciones.
-- **Mora anual:** 3.3 % de los créditos sin atraso llegan a 6 mensualidades vencidas en un año, cerca del 3 % del sector asegurador."""),
+- **Activos deteriorados:** la simulación da entre 79 y 83 mil contra 76 mil oficiales, pero esa cifra se usó para calibrar la dispersión del sueldo; no es una validación.
+- **Mora anual:** entre 3.7 y 4.0 % de los créditos sin atraso llegan a 6 mensualidades vencidas en un año. La referencia del sector asegurador (3.05 %) cuenta 3 o más mensualidades y es otra cartera, así que sirve solo como orden de magnitud."""),
 md("""## 5. Los tres grupos en octubre de 2026
 
 - **Sano:** saldo en pesos menor o igual al monto original y menos de 6 mensualidades vencidas.
@@ -188,7 +193,7 @@ md("""**Lectura.**
 1. **Entre los activos, el problema principal es la ilusión de pago:** cerca de la mitad paga puntual y debe más pesos que al principio. Uno de cada seis está deteriorado: son quienes tuvieron aumentos por debajo de la UMA, sobre todo en 2019 y 2022.
 2. **El deterioro se concentra en pensionados y en quienes dejaron el servicio** (más de la mitad y tres de cada cuatro, respectivamente). Al pensionarse, el descuento pasa a 30 % de una pensión menor que el sueldo, mientras la obligación sigue subiendo con la UMA. Esto respalda con mecánica, no con un supuesto, la hipótesis del problema prototípico.
 3. **Los créditos más antiguos están más deteriorados** porque sus acreditados ya se pensionaron. Los recientes están casi todos en ilusión de pago: en los primeros 15 años de un crédito a 30 años, la actualización con la UMA suele superar a lo que se amortiza.
-4. **Ciudad de México** tiene más deteriorados que el resto del país (38 % frente a 32 %): sus créditos son en promedio casi dos años más antiguos y tiene más pensionados. Con el perfil del SNIIV por entidad esta comparación se podrá afinar."""),
+4. **Ciudad de México** tiene más deteriorados que el resto del país (de 41 a 44 % frente a 34 a 37 %, según la semilla): sus créditos son en promedio cerca de dos años más antiguos y tiene más pensionados (de 39 a 43 % frente a 35 %). El perfil de ingreso y edad es nacional por año de origen; el SNIIV trae la entidad (`cve_ent`) y usarla es la mejora pendiente para afinar esta comparación."""),
 md("""## 6. Cómo se ve un crédito por dentro
 
 Un crédito de ejemplo: originado en marzo de 2008, acreditado de 47 años con sueldo de 4 veces la unidad, cuyo sueldo crece un poco menos que el promedio y que se pensiona en 2021 con 65 % de su sueldo. Desde octubre de 2026 se proyecta con inflación de 4 %."""),
@@ -259,7 +264,7 @@ for nombre, cambios in casos.items():
 sensibilidad = pd.DataFrame(filas).set_index('caso')
 sensibilidad.to_csv(PROCESSED / 'microsim_sensibilidad.csv')
 sensibilidad.round(1)"""),
-md("""**Lectura.** En todos los casos se mantiene el patrón central: el deterioro de los pensionados es entre tres y ocho veces el de los activos, y la ilusión de pago afecta a más de un tercio de la cartera. Lo que más mueve el deterioro de los pensionados es el monto de la pensión (de 43 % a 73 % según el supuesto); el de los activos, la dispersión del sueldo. Por eso conseguir montos reales de pensión (anuario del ISSSTE) y la distribución de aumentos por rama (maestros, salud, administrativos) son los datos con más valor para afinar la simulación."""),
+md("""**Lectura.** En todos los casos se mantiene el patrón central: el deterioro de los pensionados es entre dos y medio y ocho veces el de los activos, y la ilusión de pago afecta a más de un tercio de la cartera. Lo que más mueve el deterioro de los pensionados es el monto de la pensión (de 46 % a 76 % según el supuesto); el de los activos, la dispersión del sueldo. Por eso conseguir montos reales de pensión (anuario del ISSSTE) y la distribución de aumentos por rama (maestros, salud, administrativos) son los datos con más valor para afinar la simulación."""),
 md("## 8. Guardar la cartera"),
 code("""SINTETICO.mkdir(parents=True, exist_ok=True)
 df.to_csv(SINTETICO / 'cartera_microsim.csv.gz', index=False, compression='gzip')
@@ -268,7 +273,7 @@ with open(SINTETICO / 'microsim_parametros.json', 'w', encoding='utf-8') as f:
 print(f'{len(df):,} créditos | {df.shape[1]} columnas | expansión {E:.2f} | perfil: {pob["fuente_perfil"].iloc[0]}')"""),
 md("""## 9. Limitaciones
 
-- **Perfil provisional.** Sexo, edad y rango salarial al originar usan distribuciones provisionales hasta que se descargue el cubo FOVISSSTE del SNIIV (`python -m src.descarga_sniiv`). El código las toma en automático cuando existe `data/raw/sniiv/fovissste_perfil.csv`.
+- **Perfil del acreditado.** Sexo, edad y rango salarial al originar vienen del cubo FOVISSSTE del SNIIV (`python -m src.descarga_sniiv`), por año de origen y sumando las 32 entidades: el perfil es nacional, y la Ciudad de México solo se distingue por sus conteos de créditos por año y tipo. Si no existe `data/raw/sniiv/fovissste_perfil.csv`, el código usa distribuciones provisionales declaradas. Usar la entidad (`cve_ent`) es una mejora pendiente.
 - **Créditos anteriores a 2007** no están en la población (no hay datos de otorgamiento por año). Son de los más deteriorados y los que más atendieron los programas de liquidación.
 - **Sin programas.** La cartera simula lo que habría pasado sin los programas de 2025 y 2026; es la base para medir su efecto (notebook 07), no una foto de la cartera actual.
 - **Supuestos con fuerte efecto:** pensión al retiro, edad de retiro y dispersión del sueldo. Ver la sección 7.

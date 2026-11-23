@@ -185,7 +185,12 @@ def _otorgados(tipos):
 
 
 def _perfil_sniiv():
-    """Perfil (sexo, grupo de edad, rango salarial) por año desde el cubo FOVISSSTE del SNIIV, si ya se descargó."""
+    """Perfil (sexo, grupo de edad, rango salarial) por año desde el cubo FOVISSSTE del SNIIV, si ya se descargó.
+
+    OJO: el archivo trae la entidad (`cve_ent`), pero aquí se SUMAN todas las entidades. El perfil es nacional
+    por año de origen; lo que distingue a una entidad (p. ej. la Ciudad de México) son sus conteos reales de
+    créditos otorgados por año y tipo (`_otorgados`). Usar `cve_ent` es una mejora pendiente.
+    """
     ruta = RAW / "sniiv" / "fovissste_perfil.csv"
     if not ruta.exists():
         return None
@@ -195,7 +200,12 @@ def _perfil_sniiv():
 
 
 def poblacion(p=None):
-    """Muestra de créditos originados 2007-2025 con sus condiciones al origen."""
+    """Muestra de créditos originados 2007-2025 con sus condiciones al origen.
+
+    La muestra es NACIONAL: se sortean `n_creditos` de la tabla de créditos otorgados por año, entidad y tipo,
+    con peso igual al número de créditos de cada celda. El factor de expansión (`attrs["expansion"]`) es único
+    para todo el país. La Ciudad de México es el subconjunto con `es_cdmx == 1`; no se ajusta por separado.
+    """
     p = valores(p)
     rng = np.random.default_rng(p["semilla"])
     n = p["n_creditos"]

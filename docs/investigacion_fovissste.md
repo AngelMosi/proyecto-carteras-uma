@@ -132,12 +132,12 @@ Las dos cosas describen partes del mismo trabajo, pero conviene nombrarlo con cu
 - **Nombre recomendado:** modelo de microsimulación de la cartera FOVISSSTE, calibrado con fuentes oficiales. Puede presentarse como prototipo de gemelo digital si se aclara que la conexión a datos reales es trabajo futuro.
 
 **Diseño propuesto**
-1. Población: créditos por año de origen, entidad, sexo, edad y rango salarial (SNIIV).
+1. Población: créditos otorgados por año de origen, entidad y tipo (conteos reales); sexo, edad y rango salarial del SNIIV por año de origen (hoy sumado sobre las entidades).
 2. Reglas del crédito: 30 % del sueldo o de la pensión, tasa de 4 a 6 % según salario, actualización anual por la unidad, plazo de 30 años.
 3. Trayectorias: sueldo del sector público, jubilación, baja del servicio.
 4. Estados que resultan de las reglas: sano, saldo mayor al monto inicial, adeudo vencido de 6 meses o más.
 5. Calibración: curva de saldos e intereses de TFOVIS 14U y la proporción oficial de cerca de la mitad de la cartera con problemas.
-6. Validación: contra un dato no usado para calibrar (universo de 76 a 80 mil créditos elegibles para la reestructura de 2026, o la cartera vencida de los estados financieros).
+6. Validación: contra un dato no usado para calibrar (total de créditos vigentes de 800 a 850 mil, o la cartera vencida de los estados financieros). Los 76 mil activos deteriorados de 2026 se usan para calibrar la dispersión del sueldo, no para validar.
 7. Política: aplicar cada programa oficial y las alternativas propias; medir cobertura, costo y equidad.
 8. Predicción: los modelos (logística, XGBoost, red neuronal) estiman quién llegará a los 6 meses de adeudo vencido, antes de que ocurra.
 

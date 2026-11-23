@@ -1,19 +1,19 @@
 estado,situacion,antiguedad,creditos_estimados,sin_programa_estimados,% sin programa
-Deteriorado,Activo,menos de 5 años,1406.1146666666668,1406.1146666666668,100.0
-Deteriorado,Activo,5 a 9 años,18771.6308,0.0,0.0
-Deteriorado,Activo,10 años o más,59970.79053333333,0.0,0.0
-Deteriorado,Fuera del servicio,menos de 5 años,1458.8439666666668,1458.8439666666668,100.0
-Deteriorado,Fuera del servicio,5 a 9 años,5835.375866666667,5835.375866666667,100.0
-Deteriorado,Fuera del servicio,10 años o más,25081.570366666667,1863.1019333333334,7.428170988086896
-Deteriorado,Pensionado,menos de 5 años,7311.796266666667,0.0,0.0
-Deteriorado,Pensionado,5 a 9 años,31866.073633333333,0.0,0.0
-Deteriorado,Pensionado,10 años o más,143704.91893333333,0.0,0.0
-Ilusión de pago,Activo,menos de 5 años,95773.98523333334,95773.98523333334,100.0
-Ilusión de pago,Activo,5 a 9 años,95070.92790000001,95070.92790000001,100.0
-Ilusión de pago,Activo,10 años o más,37806.9081,175.76433333333335,0.46490004649000466
+Deteriorado,Activo,menos de 5 años,1634.6083,1634.6083,100.0
+Deteriorado,Activo,5 a 9 años,18578.290033333335,0.0,0.0
+Deteriorado,Activo,10 años o más,64171.5581,0.0,0.0
+Deteriorado,Fuera del servicio,menos de 5 años,1617.0318666666667,1617.0318666666667,100.0
+Deteriorado,Fuera del servicio,5 a 9 años,5659.611533333334,5659.611533333334,100.0
+Deteriorado,Fuera del servicio,10 años o más,24940.9589,1898.2548000000002,7.6109936575052854
+Deteriorado,Pensionado,menos de 5 años,6468.127466666667,0.0,0.0
+Deteriorado,Pensionado,5 a 9 años,28491.398433333336,0.0,0.0
+Deteriorado,Pensionado,10 años o más,131752.94426666666,0.0,0.0
+Ilusión de pago,Activo,menos de 5 años,99271.69546666667,99271.69546666667,100.0
+Ilusión de pago,Activo,5 a 9 años,99183.81330000001,99183.81330000001,100.0
+Ilusión de pago,Activo,10 años o más,42745.88586666667,281.22293333333334,0.6578947368421053
 Ilusión de pago,Fuera del servicio,menos de 5 años,773.3630666666667,773.3630666666667,100.0
-Ilusión de pago,Fuera del servicio,5 a 9 años,1493.9968333333334,1493.9968333333334,100.0
-Ilusión de pago,Fuera del servicio,10 años o más,4552.2962333333335,17.576433333333334,0.3861003861003861
-Ilusión de pago,Pensionado,menos de 5 años,13041.713533333334,826.0923666666667,6.334231805929919
-Ilusión de pago,Pensionado,5 a 9 años,20001.981133333335,2812.2293333333337,14.0597539543058
-Ilusión de pago,Pensionado,10 años o más,23253.621300000003,0.0,0.0
+Ilusión de pago,Fuera del servicio,5 a 9 años,2126.748433333333,2126.748433333333,100.0
+Ilusión de pago,Fuera del servicio,10 años o más,4974.130633333333,35.15286666666667,0.7067137809187279
+Ilusión de pago,Pensionado,menos de 5 años,11494.9874,826.0923666666667,7.186544342507645
+Ilusión de pago,Pensionado,5 a 9 años,18736.477933333335,2935.264366666667,15.666041275797374
+Ilusión de pago,Pensionado,10 años o más,20107.439733333333,0.0,0.0

@@ -24,15 +24,17 @@ python -m src.descarga_sniiv --benchmark --estados todas   # 32 entidades: 1,344
 
 Resultados en `data/processed/hpc_descarga_benchmark.csv`.
 
-**Estado: pendiente de correr contra el servidor real.** El código está probado contra un servidor simulado con 0.15 s de latencia por consulta (`tests/test_descarga_sniiv.py`):
+**Resultado medido con el servidor real del SNIIV** (CDMX, 42 consultas, 3,686 registros, 0 errores; `data/processed/hpc_descarga_benchmark.csv`):
 
 | Hilos | Consultas | Segundos | Aceleración | Eficiencia |
 |---|---|---|---|---|
-| 1 | 24 | 3.64 | 1.00 | 1.00 |
-| 4 | 24 | 0.92 | 3.96 | 0.99 |
-| 8 | 24 | 0.47 | 7.80 | 0.98 |
+| 1 | 42 | 18.9 | 1.00 | 1.00 |
+| 2 | 42 | 9.4 | 2.02 | 1.01 |
+| 4 | 42 | 4.9 | 3.83 | 0.96 |
+| 8 | 42 | 3.0 | 6.36 | 0.79 |
+| 16 | 42 | 2.1 | 9.08 | 0.57 |
 
-Esos números prueban que el mecanismo funciona, no el rendimiento real. Con el servidor del SNIIV la aceleración será menor si el servidor limita conexiones simultáneas; eso es lo que hay que medir y reportar.
+La aceleración sigue creciendo hasta 16 hilos, pero la eficiencia cae: a partir de 8 hilos cada hilo adicional aporta menos, lo que sugiere que el servidor o la red empiezan a limitar. Para el informe, 8 hilos es un punto razonable (6.4 veces más rápido con eficiencia de 0.79). Con 42 consultas la prueba es corta y una sola corrida, así que las diferencias pequeñas pueden ser ruido. El código también se probó contra un servidor simulado (`tests/test_descarga_sniiv.py`).
 
 Cuidados: es un servidor público. No pasar de 16 hilos, y correr la prueba completa una sola vez.
 
@@ -63,7 +65,7 @@ Resultado medido el 17 de noviembre en una máquina de **2 núcleos** (`data/pro
 1. Arquitectura: ingesta con hilos, cálculo con procesos, y por qué cada una.
 2. Tablas de tiempos de las dos pruebas, con la máquina usada (procesador, núcleos, memoria, conexión).
 3. Límite teórico (ley de Amdahl): la parte que no se paraleliza (leer la cartera, unir resultados, escribir archivos) acota la aceleración.
-4. Proyección de escala: con unas 17,800 proyecciones de crédito a 30 años por segundo en un núcleo, evaluar seis programas en tres escenarios sobre los 917 mil créditos del problema prototípico (unos 33 millones de proyecciones) tomaría cerca de media hora en secuencial; con 8 núcleos y eficiencia de 0.9, unos 4 minutos. Un análisis Monte Carlo con 100 escenarios de inflación multiplicaría el tiempo por 33.
+4. Proyección de escala: con unas 17,800 proyecciones de crédito a 30 años por segundo en un núcleo, evaluar seis programas en tres escenarios sobre los unos 800 mil créditos vigentes de la cartera (unos 29 millones de proyecciones) tomaría cerca de media hora en secuencial; con 8 núcleos y eficiencia de 0.9, unos 4 minutos. Un análisis Monte Carlo con 100 escenarios de inflación multiplicaría el tiempo por 33.
 5. Limitaciones y mejoras: el motor ya está vectorizado; el siguiente paso sería compilarlo (Numba) o usar GPU. Un clúster (Dask o Spark) solo se justifica para Monte Carlo masivo o carteras de varios millones de créditos.
 
 ## Relación con el Producto 3
