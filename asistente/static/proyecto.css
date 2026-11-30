@@ -1,0 +1,26 @@
+/* Piezas nuevas del PP 801 sobre la identidad visual de La Baticuenta (original.css). */
+.shell{display:grid}
+.view[hidden]{display:none}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:6px 0 22px}
+.kpi{padding:16px 18px}.kpi small{display:block;color:var(--muted);font-size:11px;letter-spacing:.5px;text-transform:uppercase}
+.kpi strong{display:block;font-size:30px;color:var(--yellow);line-height:1.15;margin:4px 0}.kpi span{color:var(--muted);font-size:12px}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:18px}
+.card{padding:18px;text-align:left;color:var(--text);cursor:pointer;font:inherit}
+.card strong{display:block;color:var(--yellow);margin-bottom:4px}.card span{color:var(--muted);font-size:12.5px}
+.block{padding:20px 22px;margin-bottom:18px}.block h3{margin-bottom:4px}.block>.hint{margin-bottom:12px}
+.barrow{display:grid;grid-template-columns:170px minmax(0,1fr) 76px;gap:12px;align-items:center;margin:9px 0;font-size:13px}
+.barrow .lbl small{display:block;color:var(--muted);font-size:11px}
+.stack{display:flex;height:22px;border-radius:4px;overflow:hidden;background:#0b141d}
+.stack span{display:block;height:100%}.c1{background:#8cdbac}.c2{background:#f5cc54}.c3{background:#ffa59e}.c4{background:#72c8d4}
+.lg{display:flex;flex-wrap:wrap;gap:16px;color:var(--muted);font-size:12px;margin:4px 0 8px}
+.lg i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.single{height:14px;border-radius:3px;background:#72c8d4}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}tr.top td{color:var(--yellow);font-weight:600}
+.pct-bad{color:#ffa59e}.msgbox{height:430px}
+.chat-wrap{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:20px;align-items:start}
+.chat-wrap .messages{height:430px}.src{margin-top:8px;font-size:11.5px;color:var(--muted);white-space:normal}
+.src summary{cursor:pointer}.src div{margin:3px 0}.mode{display:block;margin-top:6px;font-size:10.5px;color:var(--muted)}
+.msg.err{color:#ffa59e}.banner{display:none;margin-bottom:14px}.parameters .btn{margin-top:6px}
+@media(max-width:900px){.kpis{grid-template-columns:1fr}.chat-wrap{grid-template-columns:1fr}.barrow{grid-template-columns:110px minmax(0,1fr) 62px}}
+.barrow.wide{grid-template-columns:240px minmax(0,1fr) 64px}.kpi.sm strong{font-size:22px}
+@media(max-width:900px){.barrow.wide{grid-template-columns:130px minmax(0,1fr) 56px}}

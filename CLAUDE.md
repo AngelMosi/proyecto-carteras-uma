@@ -83,6 +83,8 @@ institucional, conflictos legales, presión mediática, escalabilidad (917 mil c
 ## Cómo trabajar en este repositorio
 - El **dashboard** (`dashboard/`, Producto 4) lo desarrolla otra integrante del equipo por separado: no crearlo
   ni modificarlo salvo que se pida. Sí cuidar que los datos de `data/processed/` que consume sigan estables.
+- El **asistente** (chatbot, componente de Cómputo Cognitivo) vive en `asistente/`; ver `asistente/LEEME.md`. Modelo:
+  Nemotron 3.5 Bolt q4_k_xl local con Ollama. Toma tasas y reglas de `src/`; no copiarlas. Evaluación: `python -m asistente.evaluar`.
 - Escribir en español. Cada parámetro de `src/microsim.py` declara tipo y fuente; mantener esa disciplina.
 - Las decisiones van en `docs/decisiones.md`; la calidad de datos en `docs/bitacora_calidad.md`.
 - Los notebooks 05 a 07 se regeneran desde `scripts/construir_notebook_0X.py`: editar el script, no el notebook.

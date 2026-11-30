@@ -24,6 +24,8 @@ from . import microsim as M
 TASA_REAL_REFERENCIA = 0.0534        # tasa implícita de TFOVIS 14U (notebook 03)
 ESCENARIOS = {"Inflación baja (3%)": 0.03, "Inflación base (4%)": 0.04, "Inflación alta (7%)": 0.07}
 HORIZONTE = 360                      # meses proyectados después del corte
+TASA_UMA_PESOS_2019 = 0.1054         # Acuerdo 30.1367.2019: tasa fija en pesos de la reestructura 2019-2024
+TASA_REESTRUCTURA_2026 = 0.09        # Acuerdo 16.1394.2026: tasa fija en pesos de la reestructura de deteriorados
 
 
 @dataclass
@@ -127,13 +129,13 @@ def aplicar(c, clave, mask, k=M.K_CORTE):
         c.obligacion[mask] = pago[mask]
 
     if clave == "uma_pesos_2019":
-        a_pesos(0.1054, d * ingreso)
+        a_pesos(TASA_UMA_PESOS_2019, d * ingreso)
     elif clave == "deteriorados_2026":
-        a_pesos(0.09, np.maximum(c.obligacion, d * ingreso))
+        a_pesos(TASA_REESTRUCTURA_2026, np.maximum(c.obligacion, d * ingreso))
     elif clave == "ampliacion_pensionados":
-        a_pesos(0.09, d * c.pension)
+        a_pesos(TASA_REESTRUCTURA_2026, d * c.pension)
     elif clave == "preventiva_activos":
-        a_pesos(0.09, d * c.sueldo, con_quita=False)
+        a_pesos(TASA_REESTRUCTURA_2026, d * c.sueldo, con_quita=False)
     elif clave == "congelamiento_2025":
         c.denominacion[mask] = M.PESOS          # deja de actualizarse; conserva tasa y obligación vigentes
     elif clave == "pensionados_2025":
