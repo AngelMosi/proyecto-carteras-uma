@@ -31,10 +31,11 @@ Actualizado el 17 de noviembre de 2026. Entrega: finales de noviembre de 2026.
 | Producto 1 · Diagnóstico | Notebooks 01 a 03 terminados; notebook 05 agrega los tres grupos y el mecanismo del deterioro; falta redactarlo |
 | Producto 2 · Modelo y escenarios | Microsimulación calibrada (05) y modelos de alerta temprana (06) terminados y regenerados con el perfil del SNIIV (22 de noviembre); falta redactarlo |
 | Producto 3 · Propuesta | Base de evidencia lista (07): cobertura, huecos y costo de los programas oficiales; falta definir la propuesta del equipo |
-| Producto 4 · Dashboard y presentación | Sin iniciar; insumos listos (`cartera_alerta_temprana.csv`, `programas_*.csv`) |
+| Producto 4 · Dashboard y presentación | Dashboard terminado (Daniela, `dashboard/`, 1 de diciembre); falta la presentación |
 | Incidente HPC | Dos pruebas programadas; la de procesador corre sobre la evaluación de programas; descarga real ya medida (hasta 16 hilos); falta repetir la de procesos con más núcleos (`docs/hpc.md`) |
-| Incidente Cómputo Cognitivo (PLN y chatbot) | Sin iniciar; corpus disponible (`docs/investigacion_fovissste.md`, notebooks); falta definir el modelo de lenguaje |
-| Incidentes Analítica, Ciberseguridad y Gestión | Sin iniciar |
+| Incidente Cómputo Cognitivo (PLN y chatbot) | Asistente en `asistente/` con Nemotron 3.5 Bolt local (Ollama) y banco de 42 preguntas (`python -m asistente.evaluar`); falta redactarlo |
+| Incidente Analítica (informe de crisis) | Hecho el 1 de diciembre: `notebooks/08_informe_crisis_modelo.ipynb` (degradación, grupos, monitoreo, corrección, decisión A/B/C, viabilidad, informe ejecutivo); falta redactarlo |
+| Incidentes Ciberseguridad y Gestión | Sin iniciar |
 
 ## 6. Calendario
 | Fechas | Entregables | Responsables |
