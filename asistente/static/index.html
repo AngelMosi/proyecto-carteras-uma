@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090e14"><title>Mi crédito FOVISSSTE · PP 801</title>
-<link rel="icon" href="data:,"><link rel="stylesheet" href="/static/original.css?v=3"><link rel="stylesheet" href="/static/proyecto.css?v=3"><link rel="stylesheet" href="/static/mi-credito.css?v=7"></head>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/static/original.css?v=3"><link rel="stylesheet" href="/static/proyecto.css?v=3"><link rel="stylesheet" href="/static/mi-credito.css?v=10"></head>
 <body><div class="environment" aria-hidden="true"></div>
 <div class="shell">
 <aside class="sidebar">
@@ -32,44 +32,50 @@
  </section>
 
  <section id="view-tengo" class="view" hidden>
-  <div class="section-head"><div><h2>Ya tengo un crédito en UMA</h2><p>Los datos salen de tu estado de cuenta en el portal de FOVISSSTE.</p></div>
+  <div class="section-head"><div><h2>Ya tengo un crédito en UMA</h2><p>Te decimos cómo está tu crédito, si calificas a la reestructura y qué pasaría si sigues en UMA o pasas a pesos.</p></div>
    <div class="row-btns"><button type="button" class="btn" id="ej-activo">Ejemplo: trabajador en activo</button><button type="button" class="btn" id="ej-pens">Ejemplo: pensionado</button></div></div>
-  <form id="form-tengo" class="panel parameters"><h3>Tu crédito</h3>
+  <div class="modos" role="group" aria-label="Cómo quieres capturar tu crédito">
+   <button type="button" class="modo" data-modo="sencillo" aria-pressed="true"><strong>No tengo mi estado de cuenta</strong><span>Con el año, cuánto te prestaron y tu sueldo o pensión</span></button>
+   <button type="button" class="modo" data-modo="estado" aria-pressed="false"><strong>Tengo mi estado de cuenta</strong><span>Con tu saldo, tu obligación y tu adeudo: más exacto</span></button>
+  </div>
+  <form id="form-amort" class="panel parameters"><h3>Tu crédito</h3>
    <div class="parameter-grid">
-    <div><label for="t-saldo">Saldo actual ($)</label><input id="t-saldo" name="saldo" type="number" min="10000" step="any" required></div>
+    <div><label for="a-anio">Año en que empezó tu crédito</label><input id="a-anio" name="anio_inicio" type="number" min="2007" max="2026" step="1" value="2016" required></div>
+    <div><label for="a-monto">Cuánto te prestaron ($)</label><input id="a-monto" name="monto" type="number" min="50000" step="any" placeholder="Si no lo sabes, déjalo vacío"></div>
+    <div><label for="a-sini">Tu sueldo básico cuando lo pediste ($) <span class="ayuda" tabindex="0" role="note" data-tip="El sueldo de tu talón de pago de aquel año, sin compensaciones. Si no lo sabes, déjalo vacío: con lo que te prestaron lo estimamos.">?</span></label><input id="a-sini" name="sueldo_inicial" type="number" min="1000" step="any" placeholder="Opcional; mejor si sabes los dos"></div>
+    <div><label for="a-sit">Hoy</label><select id="a-sit" name="situacion"><option value="activo" selected>Sigo trabajando</option><option value="pensionado">Ya me pensioné</option></select></div>
+    <div class="si-activo"><label for="a-sueldo">Sueldo básico mensual hoy ($) <span class="ayuda" tabindex="0" role="note" data-tip="El de tu talón de pago, sin compensaciones. Sobre él se calcula tu descuento del 30 %.">?</span></label><input id="a-sueldo" name="sueldo" type="number" min="3000" step="any"></div>
+    <div class="si-pens" hidden><label for="a-pdesde">Año en que te pensionaste</label><input id="a-pdesde" name="pensionado_desde" type="number" min="2007" max="2026" step="1"></div>
+    <div class="si-pens" hidden><label for="a-pension">Pensión mensual hoy ($)</label><input id="a-pension" name="pension_hoy" type="number" min="1000" step="any"></div>
+   </div>
+   <p class="hint">Necesitamos al menos cuánto te prestaron o tu sueldo de entonces. Con uno calculamos el otro, suponiendo que te prestaron el máximo para tu sueldo.</p>
+   <details class="supuestos"><summary>Supuestos que puedes cambiar</summary>
+    <div class="parameter-grid">
+     <div><label for="a-plazo">Plazo (años)</label><input id="a-plazo" name="plazo_anios" type="number" min="5" max="30" step="1" value="30" required></div>
+     <div><label for="a-tasa">Tasa del crédito (% anual) <span class="ayuda" tabindex="0" role="note" data-tip="Tasa real de 2 a 6 % según tu sueldo: se cobra además de lo que sube la UMA. Si no la sabes, deja 4 %.">?</span></label><input id="a-tasa" name="tasa_real" type="number" min="0" max="10" step="any" value="4" required></div>
+     <div><label for="a-esc">Para la tabla: si la UMA sube en el futuro...</label><select id="a-esc" name="escenario"><option value="bajo">lo mínimo que ha subido</option><option value="medio" selected>como en promedio</option><option value="alto">lo máximo que ha subido</option></select></div>
+    </div></details>
+   <button class="btn primary" type="submit">Ver mi crédito</button><p class="error" id="err-amort" role="alert"></p></form>
+  <form id="form-tengo" class="panel parameters" hidden><h3>Tu crédito, con tu estado de cuenta</h3>
+   <div class="parameter-grid">
+    <div><label for="t-saldo">Saldo actual ($) <span class="ayuda" tabindex="0" role="note" data-tip="Lo que debes hoy, en pesos, según tu estado de cuenta.">?</span></label><input id="t-saldo" name="saldo" type="number" min="10000" step="any" required></div>
     <div><label for="t-monto">Monto que te prestaron ($)</label><input id="t-monto" name="monto_original" type="number" min="10000" step="any" required></div>
-    <div><label for="t-tasa">Tasa de tu crédito (% anual)</label><input id="t-tasa" name="tasa_real" type="number" min="0" max="10" step="any" required></div>
+    <div><label for="t-obl">Tu obligación mensual ($) <span class="ayuda" tabindex="0" role="note" data-tip="Lo que pide tu crédito cada mes. Se fijó en UMA al empezar y sube cada febrero con la UMA. Viene en tu estado de cuenta.">?</span></label><input id="t-obl" name="obligacion" type="number" min="500" step="any" required></div>
+    <div><label for="t-adeudo">Adeudo vencido ($, 0 si no tienes) <span class="ayuda" tabindex="0" role="note" data-tip="Lo que has dejado de cubrir de tu obligación. Con 6 mensualidades o más, el crédito se considera deteriorado.">?</span></label><input id="t-adeudo" name="adeudo" type="number" min="0" step="any" required></div>
     <div><label for="t-meses">Meses que te faltan</label><input id="t-meses" name="meses_restantes" type="number" min="12" max="360" step="1" required></div>
-    <div><label for="t-obl">Tu obligación mensual ($)</label><input id="t-obl" name="obligacion" type="number" min="500" step="any" required></div>
-    <div><label for="t-adeudo">Adeudo vencido ($, 0 si no tienes)</label><input id="t-adeudo" name="adeudo" type="number" min="0" step="any" required></div>
-    <div><label for="t-sueldo">Sueldo básico mensual o pensión ($)</label><input id="t-sueldo" name="sueldo" type="number" min="3000" step="any" required></div>
-    <div><label for="t-sit">Situación</label><select id="t-sit" name="situacion"><option value="activo">Trabajador en activo</option><option value="pensionado">Pensionado</option><option value="fuera">Fuera del servicio</option></select></div>
     <div><label for="t-antig">Años desde que se otorgó el crédito</label><input id="t-antig" name="antiguedad_anios" type="number" min="0" max="30" step="any" required></div>
+    <div><label for="t-sit">Situación</label><select id="t-sit" name="situacion"><option value="activo">Trabajador en activo</option><option value="pensionado">Pensionado</option><option value="fuera">Fuera del servicio</option></select></div>
+    <div><label for="t-sueldo">Sueldo básico mensual o pensión ($) <span class="ayuda" tabindex="0" role="note" data-tip="Si trabajas, el de tu talón sin compensaciones; si estás pensionado, tu pensión. Sobre él se calcula tu descuento del 30 %.">?</span></label><input id="t-sueldo" name="sueldo" type="number" min="1000" step="any" required></div>
+    <div class="t-pens" hidden><label for="t-pdesde">Año en que te pensionaste (opcional)</label><input id="t-pdesde" name="pensionado_desde" type="number" min="2007" max="2026" step="1"></div>
     <div><label for="t-nom">¿Has pagado por nómina en el último año?</label><select id="t-nom" name="pago_por_nomina_ultimo_anio"><option value="true">Sí</option><option value="false">No</option></select></div>
+    <div><label for="t-tasa">Tasa de tu crédito (% anual) <span class="ayuda" tabindex="0" role="note" data-tip="Tasa real de 2 a 6 %: se cobra además de lo que sube la UMA.">?</span></label><input id="t-tasa" name="tasa_real" type="number" min="0" max="10" step="any" value="4" required></div>
    </div>
    <details class="supuestos"><summary>Supuestos que puedes cambiar</summary>
     <div class="parameter-grid"><div><label for="t-tp">Tasa fija en pesos (% anual)</label><input id="t-tp" name="tasa_pesos" type="number" min="5" max="15" step="any" value="9"></div>
     <div><label for="t-cs">Aumento anual de tu sueldo (%)</label><input id="t-cs" name="crec_sueldo" type="number" min="0" max="15" step="any" value="6.4"></div></div>
-    <p class="hint">9 % es la tasa de la reestructura 2026. El aumento de 6.4 % es lo que subió en promedio el sueldo del sector público de 2016 a 2026 (índice del proyecto).</p></details>
+    <p class="hint">9 % es la tasa de la reestructura 2026. El aumento de 6.4 % es lo que subió en promedio el sueldo del sector público de 2016 a 2026; si estás pensionado, usamos lo que sube la UMA (tu pensión se actualiza con la inflación).</p></details>
    <button class="btn primary" type="submit">Ver mi crédito</button><p class="error" id="err-tengo" role="alert"></p></form>
   <div id="out-tengo"></div>
-  <form id="form-amort" class="panel parameters"><h3>Tabla de amortización: mi crédito desde que empezó</h3>
-   <p class="hint">Si llevas años pagando y tu deuda casi no baja, aquí ves mes a mes por qué: intereses, actualización por UMA y lo que te retienen. Te descuentan el 30 % de tu sueldo (o pensión) de cada momento, y lo que pide el crédito sube con la UMA: por eso importa cómo cambió tu ingreso.</p>
-   <div class="parameter-grid">
-    <div><label for="a-anio">Año en que empezó tu crédito</label><input id="a-anio" name="anio_inicio" type="number" min="2007" max="2026" step="1" value="2016" required></div>
-    <div><label for="a-monto">Cuánto te prestaron ($)</label><input id="a-monto" name="monto" type="number" min="50000" step="any" placeholder="Si no lo sabes, déjalo vacío"></div>
-    <div><label for="a-sini">Tu sueldo básico cuando lo pediste ($)</label><input id="a-sini" name="sueldo_inicial" type="number" min="1000" step="any" placeholder="Opcional; mejor si sabes los dos"></div>
-    <div><label for="a-sit">Hoy</label><select id="a-sit" name="situacion"><option value="activo" selected>Sigo trabajando</option><option value="pensionado">Ya me pensioné</option></select></div>
-    <div class="si-activo"><label for="a-sueldo">Sueldo básico mensual hoy ($)</label><input id="a-sueldo" name="sueldo" type="number" min="3000" step="any" placeholder="El de tu talón, sin compensaciones"></div>
-    <div class="si-pens" hidden><label for="a-pdesde">Año en que te pensionaste</label><input id="a-pdesde" name="pensionado_desde" type="number" min="2007" max="2026" step="1"></div>
-    <div class="si-pens" hidden><label for="a-pension">Pensión mensual hoy ($)</label><input id="a-pension" name="pension_hoy" type="number" min="1000" step="any"></div>
-    <div><label for="a-plazo">Plazo (años)</label><input id="a-plazo" name="plazo_anios" type="number" min="5" max="30" step="1" value="30" required></div>
-    <div><label for="a-tasa">Tasa real (% anual)</label><input id="a-tasa" name="tasa_real" type="number" min="0" max="10" step="any" value="4" required></div>
-    <div><label for="a-esc">Si la UMA sube en el futuro...</label><select id="a-esc" name="escenario"><option value="bajo">lo mínimo que ha subido</option><option value="medio" selected>como en promedio</option><option value="alto">lo máximo que ha subido</option></select></div>
-   </div>
-   <p class="hint">Desde 2007. Antes de 2016 tu crédito se actualizaba con el salario mínimo y desde 2016 con la UMA. Con cuánto te prestaron o tu sueldo de entonces se calcula el otro (suponiendo que te prestaron el máximo); con tu sueldo de entonces y el de hoy se usa lo que de verdad creció tu sueldo.</p>
-   <button class="btn primary" type="submit">Ver mi tabla</button><p class="error" id="err-amort" role="alert"></p></form>
-  <div id="out-amort"></div>
  </section>
 
  <section id="view-solicitar" class="view" hidden>
@@ -78,9 +84,9 @@
   <div class="notice">El crédito en UMA solo puede solicitarse en lo que resta de 2026; desde 2027 los créditos nuevos serán en pesos. No contamos tu Subcuenta de Vivienda, que se suma al monto.</div>
   <form id="form-sol" class="panel parameters"><h3>Tus datos</h3>
    <div class="parameter-grid">
-    <div><label for="s-sueldo">Sueldo básico mensual ($)</label><input id="s-sueldo" name="sueldo" type="number" min="3000" step="any" required></div>
+    <div><label for="s-sueldo">Sueldo básico mensual ($) <span class="ayuda" tabindex="0" role="note" data-tip="El de tu talón de pago, sin compensaciones. FOVISSSTE te descuenta el 30 % de este sueldo.">?</span></label><input id="s-sueldo" name="sueldo" type="number" min="3000" step="any" required></div>
     <div><label for="s-plazo">Plazo (años)</label><input id="s-plazo" name="plazo_anios" type="number" min="5" max="30" step="1" required></div>
-    <div><label for="s-tasa">Tasa del crédito en UMA (% anual, de 2 a 6 según sueldo)</label><input id="s-tasa" name="tasa_real" type="number" min="1" max="8" step="any" value="4" required></div>
+    <div><label for="s-tasa">Tasa del crédito en UMA (% anual, de 2 a 6 según sueldo) <span class="ayuda" tabindex="0" role="note" data-tip="Es una tasa real: se cobra además de lo que sube la UMA cada año. Por eso parece más baja que la de pesos.">?</span></label><input id="s-tasa" name="tasa_real" type="number" min="1" max="8" step="any" value="4" required></div>
    </div>
    <details class="supuestos"><summary>Supuestos que puedes cambiar</summary>
     <div class="parameter-grid"><div><label for="s-tp">Tasa fija en pesos (% anual)</label><input id="s-tp" name="tasa_pesos" type="number" min="5" max="15" step="any" value="9"></div>
@@ -99,7 +105,7 @@
     <div class="quick" id="quick"></div>
     <form class="compose" id="chat-form"><div class="input-row"><input id="q" maxlength="1000" placeholder="Escribe o habla tu pregunta…" autocomplete="off"><button type="button" class="btn mic" id="mic" title="Hablar" aria-label="Hablar" hidden>🎤</button><button class="btn primary send" id="send">Enviar</button></div>
     <label class="voz-opt" id="voz-opt" hidden><input type="checkbox" id="leer"> Leer las respuestas en voz alta</label></form></section>
-   <aside class="panel right-panel"><h3>Cómo responde</h3><p class="hint" id="caso-estado">Aún no cargas un caso en la calculadora.</p><p class="hint">Responde con las fuentes del proyecto y las cita. Para conceptos básicos de finanzas que no están en ellas, da una explicación general y lo marca. Cifras, tasas, requisitos y fechas solo salen de las fuentes.</p><p class="hint" id="voz-nota" hidden>Voz: pulsa 🎤 y habla. El navegador (Chrome o Edge) convierte tu voz en texto; esa conversión la hace el servicio de voz del navegador, no esta herramienta.</p><p class="hint" id="privacidad"><strong>No escribas tu nombre, RFC, CURP ni números de crédito.</strong> Tu pregunta se envía al servicio del modelo de lenguaje.</p></aside>
+   <aside class="panel right-panel"><h3>Antes de preguntar</h3><p class="hint" id="caso-estado">Si usas «Ya tengo un crédito» o «Voy a pedir uno», después puedes preguntar «Explícame mi caso».</p><p class="hint" id="privacidad"><strong>No escribas tu nombre, RFC, CURP ni número de crédito.</strong></p><p class="hint">Responde con las fuentes del proyecto y te dice de dónde sale cada dato. <button type="button" class="link" data-go="avisos">Cómo funciona</button></p></aside>
   </div>
  </section>
 
@@ -108,8 +114,9 @@
   <div class="panel block article"><h3>No es asesoría ni una oferta</h3><p>Es una simulación informativa hecha por estudiantes de la UNRC. Para decidir sobre tu crédito, consulta tu estado de cuenta en el portal de FOVISSSTE.</p></div>
   <div class="panel block article"><h3>Qué muestran las gráficas</h3><p>Tres ejemplos con la historia real de la UMA (la subida más pequeña, la promedio y la más grande entre 2017 y 2026). No son una predicción: nadie sabe cuánto subirá la UMA.</p></div>
   <div class="panel block article"><h3>Reglas usadas</h3><p>Descuento de 30 % del sueldo básico, actualización anual de la UMA, tope de 520 UMA en UMA y de $1,405,090 en pesos, reestructura 2026 con tasa fija de 9 %. Fuente: notas oficiales de FOVISSSTE y el Acuerdo 16.1394.2026. Algunas tasas difieren entre fuentes y la quita no tiene montos publicados.</p></div>
-  <div class="panel block article"><h3>Tus datos</h3><p>No se guardan en una base de datos. Si usas el asistente, tu pregunta viaja al servicio del modelo de lenguaje.</p></div>
+  <div class="panel block article"><h3>Cómo responde el asistente</h3><p>Responde con las fuentes del proyecto y las cita. Para conceptos básicos de finanzas que no están en ellas, da una explicación general y lo marca. Cifras, tasas, requisitos y fechas solo salen de las fuentes. Los cálculos (cuánto te prestan, cuándo terminas de pagar, tu tabla) los hace el motor del proyecto, no el modelo de lenguaje.</p></div>
+  <div class="panel block article"><h3>Tus datos</h3><p id="datos-modo">No se guardan en una base de datos. El modelo de lenguaje corre en esta computadora: tus preguntas escritas no salen de ella.</p><p id="voz-nota" hidden>Voz: si pulsas 🎤, el navegador (Chrome o Edge) convierte tu voz en texto con su propio servicio, que sí sale de la computadora. Para privacidad total, escribe.</p></div>
   <div class="panel block article"><h3>Cifras de la CDMX</h3><p>Salen de una microsimulación calibrada con datos oficiales: son estimaciones, no créditos reales.</p></div>
  </section>
 </main></div>
-<script src="/static/app.js?v=9"></script></body></html>
+<script src="/static/app.js?v=11"></script></body></html>

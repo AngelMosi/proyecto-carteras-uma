@@ -44,6 +44,8 @@
 | 2026-11-30 | Banco de 37 preguntas y `python -m asistente.evaluar` como evaluación del asistente | Métricas reproducibles de rutas, contenido, cifras sin fuente, tiempos y memoria; base para comparar q3 contra q4 y para la prueba de concurrencia de HPC | Angel |
 | 2026-12-01 | La tabla del asistente pregunta antes de calcular: año, monto o sueldo de entonces, y sueldo o pensión de hoy | Según FOVISSSTE (programa de reestructura), el descuento es el 30 % del sueldo básico vigente y la obligación se fija en UMA con el sueldo al originar; el resultado depende de cómo cambió el ingreso, sobre todo al pensionarse. Si falta un dato, se calcula con supuestos declarados | Angel |
 | 2026-12-01 | La tabla del asistente cuenta la aportación de la dependencia (10.7 % del descuento, dato de TFOVIS 14U) mientras la persona trabaja | Así lo hace la microsimulación (`src/microsim.py`) y lo indican las fuentes sobre la Subcuenta de Vivienda | Angel |
+| 2026-12-01 | Página del asistente: resumen primero, una gráfica por sección (franja entre la subida mínima y máxima de la UMA) y detalle desplegable; «Ya tengo un crédito» en dos modos (sin y con estado de cuenta) con la tabla de amortización dentro del resultado | Revisión de experiencia de usuario: cinco líneas por gráfica, texto repetido y datos pedidos dos veces dificultaban entender el resultado | Angel |
+| 2026-12-01 | En «Ya tengo un crédito», la pensión crece con la UMA (no con el sueldo del sector público) y se avisa si el pago fijo en pesos supera el 30 % del ingreso | Una pensión se actualiza con la inflación (como en `src/microsim.py`); con 6.4 % el resultado de los pensionados salía demasiado optimista | Angel |
 
 ## Decisiones pendientes
 

@@ -153,6 +153,9 @@ def solicitar(sueldo: float, plazo_anios: int, tasa_real: float, tasa_pesos: flo
     }
     r['totales'] = total_por_opcion(r, monto_uma, monto_pesos)
     r['por_que_uma'] = por_que_uma_presta_mas(r)
+    r['ingreso_nombre'] = 'sueldo'
+    r['alerta_pesos'] = None
+    r['resumen'] = resumen(r)
     return r
 
 
@@ -200,10 +203,18 @@ def tengo_credito(saldo: float, monto_original: float, tasa_real: float, meses_r
     diag = diagnostico(saldo, monto_original, obligacion, adeudo)
     elig = elegibilidad_reestructura(situacion, antiguedad_anios, pago_por_nomina_ultimo_anio,
                                      diag['meses_vencidos'], adeudo)
+    # Una pensión no sube como el sueldo del sector público: se actualiza con la inflación (≈ la UMA), como en src/microsim.py
+    pensionado = situacion == 'pensionado'
+    if pensionado:
+        crec_sueldo = escenarios_uma()['medio']['tasa']
     tr = trayectoria(saldo, tasa_real, meses_restantes, tasa_pesos, sueldo, crec_sueldo)
-    return {'totales': total_por_opcion(tr, saldo, saldo), 'entrada': 'tengo', 'diagnostico': diag, 'elegibilidad': elig, 'uma': tr['uma'], 'pesos': tr['pesos'],
-            'escenarios': escenarios_uma(), 'meses': meses_restantes, 'monto': saldo, 'tasa_real': tasa_real,
-            'tasa_pesos': tasa_pesos, 'crec_sueldo': crec_sueldo, 'sueldo': sueldo}
+    r = {'totales': total_por_opcion(tr, saldo, saldo), 'entrada': 'tengo', 'diagnostico': diag, 'elegibilidad': elig, 'uma': tr['uma'], 'pesos': tr['pesos'],
+         'escenarios': escenarios_uma(), 'meses': meses_restantes, 'monto': saldo, 'tasa_real': tasa_real,
+         'tasa_pesos': tasa_pesos, 'crec_sueldo': crec_sueldo, 'sueldo': sueldo, 'situacion': situacion,
+         'ingreso_nombre': 'pensión' if pensionado else 'sueldo'}
+    r['alerta_pesos'] = alerta_pesos(r)
+    r['resumen'] = resumen(r)
+    return r
 
 
 # ---------------------------------------------------------------- Textos en lenguaje sencillo
@@ -211,43 +222,67 @@ def _mx(x: float) -> str:
     return f'${x:,.0f}'
 
 
+def alerta_pesos(r: dict) -> str | None:
+    """Aviso cuando el pago fijo en pesos no cabe en el descuento de nómina (30 % del sueldo o la pensión)."""
+    tope = DESCUENTO_NOMINA * r['sueldo']
+    pago = r['pesos']['pago_inicial']
+    if pago <= tope * 1.001:
+        return None
+    ing = r.get('ingreso_nombre', 'sueldo')
+    return (f"Ojo: en pesos tu pago fijo sería de {_mx(pago)}, el {100 * pago / r['sueldo']:.0f} % de tu {ing}. Tu descuento de nómina es el 30 % "
+            f"({_mx(tope)}): la diferencia, {_mx(pago - tope)} al mes, tendrías que pagarla por tu cuenta o se volvería adeudo.")
+
+
+def resumen(r: dict) -> str:
+    """Dos o tres frases con la respuesta, para leer antes que la gráfica y el detalle."""
+    t = {f['clave']: f for f in r['totales']}
+    if r['entrada'] == 'solicitar':
+        return (f"Con tu sueldo, el descuento de nómina es de {_mx(r['pago_max_inicial'])} al mes. En pesos te prestan {_mx(r['monto_pesos'])} y pagas "
+                f"{_mx(t['pesos']['pago_inicial'])} fijos los {r['meses'] // 12} años: {_mx(t['pesos']['total_pagado'])} en total. En UMA te prestan "
+                f"{_mx(r['monto_uma'])}, pero el pago sube cada año: terminarías pagando entre {_mx(t['bajo']['pago_final'])} y "
+                f"{_mx(t['alto']['pago_final'])} al mes, y entre {_mx(t['bajo']['total_pagado'])} y {_mx(t['alto']['total_pagado'])} en total.")
+    d = r['diagnostico']
+    return (f"Tu crédito está «{d['estado']}». Si sigues en UMA, empiezas pagando {_mx(t['medio']['pago_inicial'])} y al final pagarías entre "
+            f"{_mx(t['bajo']['pago_final'])} y {_mx(t['alto']['pago_final'])} al mes. Si pasaras a pesos, pagarías {_mx(t['pesos']['pago_inicial'])} fijos "
+            f"durante los {r['meses'] // 12} años que te faltan.")
+
+
 def explicacion(r: dict) -> list[str]:
-    """Frases cortas y honestas que acompañan las gráficas. Nunca afirman que pesos sea siempre mejor."""
+    """Detalle en frases cortas (debajo del resumen y la gráfica). Nunca afirma que pesos sea siempre mejor."""
     u, p = r['uma'], r['pesos']
     medio, alto, bajo = u['medio'], u['alto'], u['bajo']
+    ing = r.get('ingreso_nombre', 'sueldo')
     t = []
     if r['entrada'] == 'tengo':
         d = r['diagnostico']
         t.append(f"Tu crédito hoy está en «{d['estado']}»: {d['regla']}")
-    if r['entrada'] == 'solicitar':
-        t.append(f"El descuento de nómina es el 30 % de tu sueldo básico: {_mx(r['pago_max_inicial'])} al mes. Con ese pago te prestarían "
-                 f"hasta unos {_mx(r['monto_uma'])} en UMA o unos {_mx(r['monto_pesos'])} en pesos (sin contar tu subcuenta de vivienda). "
-                 "En UMA te prestan más porque tu pago sube cada año con la UMA: con el mismo pago inicial alcanza para un préstamo mayor, "
-                 "pero en total pagas más pesos (ver «¿Por qué en UMA te prestan más?»).")
-        t.append(f"En pesos pagas {_mx(p['pago_inicial'])} fijos todo el plazo. En UMA pagas {_mx(medio['pago_inicial'])} el primer año y ese pago sube cada febrero.")
-    else:
         t.append(f"En pesos tu pago sería fijo: {_mx(p['pago_inicial'])} al mes durante todo el plazo. "
                  f"En UMA empiezas pagando {_mx(medio['pago_inicial'])}, pero ese pago sube cada febrero con la UMA.")
     if medio['pago_final'] > p['pago_inicial']:
         t.append(f"Si la UMA sube como en promedio desde 2017, tu último pago en UMA sería de unos {_mx(medio['pago_final'])}; "
                  f"si sube como su máximo, {_mx(alto['pago_final'])}; y con su mínimo, {_mx(bajo['pago_final'])}.")
+    referencia = 'lo que pediste' if r['entrada'] == 'solicitar' else 'tu saldo de hoy'
     if alto['anio_saldo_supera_monto']:
-        t.append(f"Con el escenario alto, tu saldo en UMA llegaría a ser mayor que lo que pediste en el año {alto['anio_saldo_supera_monto']}: "
+        t.append(f"Con el escenario alto, tu saldo en UMA llegaría a ser mayor que {referencia} en el año {alto['anio_saldo_supera_monto']}: "
                  f"eso es la ilusión de pago (pagas y la deuda no baja).")
     elif medio['anio_saldo_supera_monto']:
-        t.append(f"Con el escenario medio, tu saldo en UMA supera lo que pediste en el año {medio['anio_saldo_supera_monto']}.")
+        t.append(f"Con el escenario medio, tu saldo en UMA supera {referencia} en el año {medio['anio_saldo_supera_monto']}.")
     else:
-        t.append('Con la UMA subiendo como ha subido, tu saldo en UMA baja desde el inicio en los tres escenarios.')
+        t.append(f"Con la UMA subiendo como ha subido, tu saldo en UMA baja desde {'el inicio' if r['entrada'] == 'solicitar' else 'hoy'} en los tres escenarios.")
+    como = ('como la UMA en promedio: una pensión se actualiza con la inflación' if ing == 'pensión'
+            else 'como el sueldo del sector público desde 2016')
     cruces = [(k, x['anio_pago_supera_30']) for k, x in (('con la UMA mínima', bajo), ('con la UMA promedio', medio), ('con la UMA máxima', alto))
               if x['anio_pago_supera_30']]
     if cruces:
         detalle = '; '.join(f'{k}, en el año {a}' for k, a in cruces)
-        t.append(f"Si tu sueldo crece {r.get('crec_sueldo', 0) * 100:.1f} % al año (como el sueldo del sector público desde 2016), tu pago en UMA pasaría del 30 % de tu sueldo: {detalle}. "
-                 "Tu nómina solo cubre el 30 %: la diferencia se vuelve adeudo.")
+        t.append(f"Si tu {ing} crece {r.get('crec_sueldo', 0) * 100:.1f} % al año ({como}), tu pago en UMA pasaría del 30 % de tu {ing}: {detalle}. "
+                 "Tu descuento solo cubre el 30 %: la diferencia se vuelve adeudo.")
     else:
-        t.append(f"Si tu sueldo crece {r.get('crec_sueldo', 0) * 100:.1f} % al año, tu pago en UMA se mantiene por debajo del 30 % de tu sueldo en los tres escenarios.")
-    t.append('Pesos no es mejor en todos los casos: te da un pago que conoces desde hoy y un saldo que ya no crece por la UMA. '
-             'En UMA, lo que terminas pagando depende de qué tanto suba la UMA frente a tu sueldo, y eso no se sabe de antemano.')
+        t.append(f"Si tu {ing} crece {r.get('crec_sueldo', 0) * 100:.1f} % al año ({como}), tu pago en UMA se mantiene por debajo del 30 % de tu {ing} en los tres escenarios.")
+    if r.get('alerta_pesos'):
+        t.append(r['alerta_pesos'])
+    t.append(f'Pesos no es mejor en todos los casos: te da un pago que conoces desde hoy y un saldo que ya no crece por la UMA. '
+             f'En UMA, lo que terminas pagando depende de qué tanto suba la UMA frente a tu {ing}, y eso no se sabe de antemano.')
     return t
 
 
