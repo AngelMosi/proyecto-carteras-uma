@@ -1,0 +1,5 @@
+procesos,nucleos_disponibles,tareas,proyecciones_de_credito,segundos,proyecciones_por_segundo,aceleracion,eficiencia,mismo_resultado
+1,12,144,401742,44.836,8960.290,1.000,1.000,True
+2,12,144,401742,13.346,30102.634,3.360,1.680,True
+4,12,144,401742,7.637,52602.925,5.871,1.468,True
+8,12,144,401742,6.624,60647.536,6.768,0.846,True

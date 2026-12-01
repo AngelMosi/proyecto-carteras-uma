@@ -52,6 +52,7 @@
 | 2026-12-01 | Informe final en un solo documento: el informe de crisis de Analítica entra como sección 6.5, la prueba 3 de alto rendimiento como 6.4.4 y las capturas en 6.2, 8.1 y 8.2 | Un entregable único y sin duplicados; las tablas y figuras se renumeraron | Angel |
 | 2026-12-01 | La presentación ejecutiva (10 minutos) se expone en el coloquio como resumen y no se documenta en el informe; tampoco se hará la prueba de utilidad del asistente con personas ajenas al equipo | El tiempo del coloquio solo alcanza para un resumen; la prueba con usuarios no es requisito del problema prototípico | Angel |
 | 2026-12-01 | Dashboard verificado contra el informe: coinciden las cifras que muestra; el deterioro laboral de la CDMX, el costo por crédito que deja de estar deteriorado y el costo del paquete solo están en el informe; el hueco de cobertura de la CDMX aparece como N/D | Se regeneró el dashboard desde `data/processed` en un directorio temporal y sus datos son idénticos a los de `dashboard/index.html`; no se modificó `dashboard/` | Angel |
+| 2026-12-01 | Prueba 2 de HPC repetida en la laptop (12 núcleos) y agregada al informe con la advertencia de la base secuencial penalizada; capturas de «Mi crédito» reducidas para que quepan dos por página | Cierra el pendiente de medir con más núcleos; las eficiencias mayores que 1 se explican en lugar de ocultarse | Angel |
 
 ## Decisiones pendientes
 

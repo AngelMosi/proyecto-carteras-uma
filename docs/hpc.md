@@ -57,7 +57,16 @@ Resultado medido el 17 de noviembre en una máquina de **2 núcleos** (`data/pro
 
 "Mismo resultado" comprueba que la versión paralela da exactamente los mismos costos que la secuencial. Los costos por programa difieren hasta en un punto de los del notebook 07 porque cada bloque usa su propia secuencia aleatoria; es ruido de simulación, no un error del paralelismo.
 
-**Pendiente:** repetir en una máquina con más núcleos (laptop del equipo o infraestructura de la UCA) para reportar 4 y 8 procesos. El script detecta los núcleos disponibles y no prueba más procesos que núcleos.
+**Repetición en la laptop del equipo** (1 de diciembre de 2026; i5-13420H, 12 núcleos lógicos, Windows 11; `data/processed/hpc_cpu_benchmark_laptop_12nucleos.csv`). La cartera ya estaba regenerada con el perfil del SNIIV, por eso hay más proyecciones (200,871 créditos-escenario):
+
+| Procesos | Tareas | Proyecciones de crédito | Segundos | Proyecciones por segundo | Aceleración | Eficiencia | Mismo resultado |
+|---|---|---|---|---|---|---|---|
+| 1 | 144 | 401,742 | 44.8 | 8,960 | 1.00 | 1.00 | Sí |
+| 2 | 144 | 401,742 | 13.3 | 30,103 | 3.36 | 1.68 | Sí |
+| 4 | 144 | 401,742 | 7.6 | 52,603 | 5.87 | 1.47 | Sí |
+| 8 | 144 | 401,742 | 6.6 | 60,648 | 6.77 | 0.85 | Sí |
+
+Lectura: de cuatro a ocho procesos el tiempo apenas baja (7.6 a 6.6 s), así que más de ocho aportaría poco. Las eficiencias mayores que 1 indican que la corrida secuencial salió penalizada, no que un proceso rinda más que uno solo: probablemente, en el proceso principal NumPy reparte operaciones pequeñas entre muchos hilos (BLAS) y pierde tiempo coordinándolos, mientras que joblib limita esos hilos en cada proceso. Por eso 6.8 veces es un máximo; la comparación más limpia es entre procesos (de 2 a 8, el tiempo baja a la mitad). Para una base secuencial justa se puede repetir con `$env:OMP_NUM_THREADS=1; python -m src.hpc_cpu` (PowerShell). Al correr el script se sobrescribe `hpc_cpu_benchmark.csv`; la medición de la laptop se guardó aparte para conservar las dos máquinas.
 
 **Por qué el motor ya es rápido.** La microsimulación avanza mes a mes, pero cada mes opera sobre todos los créditos a la vez con NumPy (vectorización). La historia completa de 60 mil créditos de 2007 a 2026 tarda alrededor de un segundo. Esa vectorización es la primera optimización de alto rendimiento del proyecto; el paralelismo por procesos se suma encima.
 
@@ -122,7 +131,7 @@ preguntas; la GPU de 6 GB no aloja el modelo completo.
 1. Arquitectura: ingesta con hilos, cálculo con procesos, modelo de lenguaje en GPU con solicitudes en paralelo, y por qué cada una.
 2. Tablas de tiempos de las tres pruebas, con la máquina usada (procesador, núcleos, memoria, conexión).
 3. Límite teórico (ley de Amdahl): la parte que no se paraleliza (leer la cartera, unir resultados, escribir archivos) acota la aceleración.
-4. Proyección de escala: con unas 17,800 proyecciones de crédito a 30 años por segundo en un núcleo, evaluar seis programas en tres escenarios sobre los unos 800 mil créditos vigentes de la cartera (unos 29 millones de proyecciones) tomaría cerca de media hora en secuencial; con 8 núcleos y eficiencia de 0.9, unos 4 minutos. Un análisis Monte Carlo con 100 escenarios de inflación multiplicaría el tiempo por 33.
+4. Proyección de escala: con unas 17,800 proyecciones de crédito a 30 años por segundo en un núcleo, evaluar seis programas en tres escenarios sobre los unos 800 mil créditos vigentes de la cartera (unos 29 millones de proyecciones) tomaría cerca de media hora en secuencial; con 8 núcleos y eficiencia de 0.9, unos 4 minutos. La laptop, con 8 procesos, midió unas 60,600 proyecciones por segundo: unos 8 minutos para la cartera completa. Un análisis Monte Carlo con 100 escenarios de inflación multiplicaría el tiempo por 33.
 5. Limitaciones y mejoras: el motor ya está vectorizado; el siguiente paso sería compilarlo (Numba) o usar GPU. Un clúster (Dask o Spark) solo se justifica para Monte Carlo masivo o carteras de varios millones de créditos.
 
 ## Relación con el Producto 3 y con Cómputo Cognitivo
