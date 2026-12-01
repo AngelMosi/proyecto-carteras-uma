@@ -80,6 +80,11 @@ function explicacion(r) {
   return `<div class="panel block explica"><h3>Qué significa</h3>${r.explicacion.map(t => `<p>${esc(t)}</p>`).join('')}</div>`;
 }
 
+function tablaTotales(r, conMonto) {
+  const filas = r.totales.map(f => `<tr class="${f.clave === 'pesos' ? 'hit' : ''}"><td>${esc(f.opcion)}</td>${conMonto ? `<td>${mx(f.monto)}</td>` : ''}<td>${mx(f.pago_inicial)}</td><td>${mx(f.pago_final)}</td><td><strong>${mx(f.total_pagado)}</strong></td><td>${mx(f.saldo_maximo)}</td></tr>`).join('');
+  return `<div class="tabla-scroll"><table class="mini-table"><tr><th>Opción</th>${conMonto ? '<th>Te prestan</th>' : ''}<th>Pago al inicio</th><th>Pago al final</th><th>Total que pagas</th><th>Saldo más alto</th></tr>${filas}</table></div>`;
+}
+
 function botonPregunta() {
   return `<div class="ask-case"><button type="button" class="btn primary" data-preguntar>Preguntar al asistente sobre mi caso</button></div>`;
 }
@@ -95,6 +100,7 @@ function renderTengo(r) {
    ${e.cumple ? `<table class="mini-table"><tr><th>Grupo</th><th>Adeudo hasta</th><th>Pago inicial</th></tr>${REF.grupos.map(g => `<tr class="${e.grupo_orientativo && e.grupo_orientativo.grupo === g.grupo ? 'hit' : ''}"><td>${g.grupo}</td><td>${mx(g.adeudo_hasta)}</td><td>${mx(g.aporte_inicial)}</td></tr>`).join('')}</table>` : ''}
    <p class="hint">${esc(e.nota)}</p></div>`;
   h += graficas(r, [{y: Number(caso.datos.monto_original), label: 'Lo que te prestaron'}]);
+  h += `<div class="panel block"><h3>Cuánto pagarías en total con tu saldo de hoy</h3><p class="hint">Si sigues en UMA, tu pago sube cada febrero; si pasaras a pesos, sería fijo. Escenarios de la UMA: aumento anual mínimo, promedio y máximo observado entre 2017 y 2026.</p>${tablaTotales(r, false)}</div>`;
   h += explicacion(r);
   h += `<div class="panel block"><h3>Tu siguiente paso</h3><ol class="steps">
    <li>Entra a tu estado de cuenta en el portal oficial de FOVISSSTE: ahí se confirma si calificas.</li>
@@ -109,6 +115,8 @@ function renderSolicitar(r) {
   let h = `<div class="kpis two-up"><div class="panel kpi"><small>Con tu sueldo, en UMA te prestarían hasta</small><strong>${mx(r.monto_uma)}</strong><span>pago inicial ${mx(r.pago_max_inicial)}${r.limitado_por_tope_uma ? ' · limitado por el tope de 520 UMA' : ''}</span></div>
    <div class="panel kpi"><small>Con tu sueldo, en pesos te prestarían hasta</small><strong>${mx(r.monto_pesos)}</strong><span>pago fijo ${mx(r.pago_max_inicial)}${r.limitado_por_tope_pesos ? ' · limitado por el tope de $1,405,090' : ''}</span></div></div>`;
   h += `<p class="hint" style="margin:-8px 0 14px">No incluye tu Subcuenta de Vivienda, que se suma al monto. Cada gráfica usa el monto de su propia vía.</p>`;
+  h += `<div class="panel block"><h3>¿Por qué en UMA te prestan más?</h3><p>${esc(r.por_que_uma)}</p>${tablaTotales(r, true)}
+   <p class="hint">Las dos cifras de arriba están en pesos y son dos créditos distintos, no el mismo préstamo convertido. Escenarios de la UMA: el aumento anual mínimo, promedio y máximo observado entre 2017 y 2026.</p></div>`;
   h += graficas(r, [{y: r.monto_uma, label: 'Lo que pedirías en UMA'}]);
   h += explicacion(r);
   h += `<div class="panel block"><h3>Tu siguiente paso</h3><ol class="steps">

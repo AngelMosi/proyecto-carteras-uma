@@ -22,3 +22,6 @@
 
 .tabla-scroll{overflow-x:auto;margin:10px 0}.tabla-scroll.alta{max-height:380px;overflow-y:auto}.mini-table tr.proy td{opacity:.7}
 .explica{background:#0d1b29;border:1px solid #1b2a3a;border-radius:10px;padding:4px 16px;margin:12px 0}.explica h4{margin:12px 0 4px;color:var(--yellow)}.explica p{margin:8px 0;line-height:1.5}
+/* Tabla de totales: en celular se desplaza dentro de su caja en lugar de ensanchar la página */
+.tabla-scroll { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tabla-scroll .mini-table { min-width: 560px; }

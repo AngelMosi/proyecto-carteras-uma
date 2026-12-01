@@ -59,7 +59,7 @@ Atajos para la demostración: `/#tengo-activo`, `/#tengo-pensionado`, `/#solicit
 
 ## Evaluación (banco de preguntas)
 
-`asistente/evaluacion/banco_preguntas.csv` tiene 37 preguntas con lo que se espera de cada una: temas del corpus,
+`asistente/evaluacion/banco_preguntas.csv` tiene 39 preguntas con lo que se espera de cada una: temas del corpus,
 razonadas, cálculos, charla, conceptos generales, preguntas ajenas, intentos de manipulación y datos personales. Se
 puede abrir y ampliar en Excel.
 

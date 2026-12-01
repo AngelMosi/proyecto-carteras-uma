@@ -138,3 +138,41 @@ def test_resumen_del_caso_deja_claro_que_son_dos_opciones_en_pesos():
 def test_etiqueta_caso_del_usuario_se_quita():
     t = rag._citas_legibles('Te prestarían $1,705,072 pesos [CASO DEL USUARIO]. El plazo es de 25 años.', [])
     assert '[' not in t and t == 'Te prestarían $1,705,072 pesos. El plazo es de 25 años.'
+
+
+# 11. «¿Por qué en UMA me prestan más?»: la página y el chat lo explican con el total que se paga
+def test_solicitar_explica_por_que_uma_presta_mas():
+    r = C.solicitar(30_000, 25, 0.04, 0.09, C.crecimiento_sueldo_publico())
+    t = {f['clave']: f for f in r['totales']}
+    assert t['pesos']['monto'] == pytest.approx(r['monto_pesos']) and t['medio']['monto'] == pytest.approx(r['monto_uma'])
+    assert t['pesos']['total_pagado'] == pytest.approx(2_700_000, rel=1e-6)
+    assert t['bajo']['total_pagado'] < t['medio']['total_pagado'] < t['alto']['total_pagado']
+    assert t['pesos']['total_pagado'] < t['bajo']['total_pagado']        # en UMA se paga más en total
+    assert 'No es una conversión' in r['por_que_uma'] and '478 UMA' in r['por_que_uma'] and '$2,700,000' in r['por_que_uma']
+    assert 'en total pagaría $2,700,000 pesos' in C.resumen_para_chat(r)
+
+
+def test_tengo_trae_totales_con_el_mismo_saldo():
+    r = C.tengo_credito(600_000, 500_000, 0.04, 240, 4_000, 0, 20_000, 'activo', 10, True, 0.064, 0.09)
+    assert len(r['totales']) == 4 and all(f['monto'] == 600_000 for f in r['totales'])
+
+
+def test_corpus_responde_por_que_uma_presta_mas():
+    hits = rag.get_index().search('¿Por qué en UMA me prestan más que en pesos?')
+    assert hits[0][1]['section'] == '¿Por qué en UMA me prestan más que en pesos?'
+
+
+# 12. Quien da año y monto (sin sueldo) recibe su tabla; si falta algo, no se le vuelve a pedir lo que ya dijo
+def test_tabla_con_anio_y_monto_sin_sueldo():
+    q = ('Tengo un crédito FOVISSSTE desde 2010, me prestaron 600,000 porque era para lo que calificaba '
+         'y llevo pagándolo desde entonces, ¿qué ha pasado con mi crédito?')
+    r = T.responder(q)
+    assert r and 'desde 2010' in r and 'Monto original: $600,000' in r and 'supuse que te prestaron lo máximo' in r
+
+
+def test_pide_solo_lo_que_falta_y_recuerda_lo_anterior():
+    q1 = 'Mi crédito es de 2010 y no ha bajado mi deuda'
+    r1 = T.responder(q1)
+    assert 'Ya tengo: tu crédito empezó en 2010' in r1 and 'Me falta: tu sueldo' in r1
+    r2 = T.responder('gano 22,000', [{'rol': 'user', 'texto': q1}, {'rol': 'bot', 'texto': r1}])
+    assert r2 and 'desde 2010' in r2 and 'Hacia adelante' in r2
