@@ -124,3 +124,17 @@ def test_rechazo_del_modelo_en_concepto_basico_pasa_a_explicacion_general():
     cfg = {'configured': True, 'provider': 'ollama', 'label': 'Ollama (local)', 'url': 'http://x', 'model': 'm', 'key': ''}
     t, refs, modo = rag.answer('¿Qué es el interés compuesto?', cfg, transport=tr)
     assert t.startswith(rag.ETIQUETA_GENERAL) and 'Explicación general' in modo
+
+
+# 10. El caso del usuario no se presta a leer «UMA» como unidad ni deja ver etiquetas internas
+def test_resumen_del_caso_deja_claro_que_son_dos_opciones_en_pesos():
+    t = C.resumen_para_chat(C.solicitar(30_000, 25, 0.04, 0.09, C.crecimiento_sueldo_publico()))
+    assert 'DOS opciones distintas' in t and 'no es una conversión' in t
+    assert 'le prestarían hasta $1,705,072 pesos' in t and 'hasta $1,072,455 pesos' in t
+    t2 = C.resumen_para_chat(C.tengo_credito(600_000, 500_000, 0.04, 240, 4_000, 0, 20_000, 'activo', 10, True, 0.064, 0.09))
+    assert 'SIGUE EN UMA' in t2 and 'PASARA A PESOS' in t2
+
+
+def test_etiqueta_caso_del_usuario_se_quita():
+    t = rag._citas_legibles('Te prestarían $1,705,072 pesos [CASO DEL USUARIO]. El plazo es de 25 años.', [])
+    assert '[' not in t and t == 'Te prestarían $1,705,072 pesos. El plazo es de 25 años.'
