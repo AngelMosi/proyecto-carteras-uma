@@ -109,7 +109,7 @@ def test_paralelo_es_mas_rapido():
         assert (tabla["errores"] == 0).all()
         assert tabla["registros"].nunique() == 1, "todas las corridas bajan lo mismo"
         assert tabla.loc[tabla["hilos"] == 8, "aceleracion"].iloc[0] > 3
-        return tabla
+        assert len(tabla) == 3
     finally:
         s.shutdown()
 

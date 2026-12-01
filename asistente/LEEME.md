@@ -1,0 +1,98 @@
+# Asistente «Mi crédito FOVISSSTE» (`asistente/`)
+
+Página web y asistente para personas con un crédito FOVISSSTE indexado a UMA, o que van a solicitar uno.
+Es el componente de **Cómputo Cognitivo** del proyecto (PLN). Vive fuera de `dashboard/`, que es el Producto 4 y lo
+desarrolla otra integrante.
+
+Usa el motor del repositorio (`src/simulador.py`, `src/microsim.py`, `src/programas.py`) y sus datos
+(`data/external`, `data/processed`, `data/chatbot/corpus`).
+
+## Cómo funciona
+
+```
+Tu computadora
+├── Ollama (programa)  ──  Nemotron 3.5 Bolt q4_k_xl (modelo, ~5 GB, lo guarda Ollama)
+└── Repositorio
+      └── asistente/  ──pregunta──▶  Ollama  ──respuesta──▶  página
+```
+
+Cada pregunta pasa por estos filtros, en orden:
+1. **Charla** (hola, gracias): respuesta fija, sin modelo.
+2. **Cálculo** (`chat/calculo_texto.py`): si la pregunta trae números (saldo, pago, sueldo, año, plazo), los **extrae del
+   texto** y calcula con el motor del proyecto. Sin modelo: el resultado es exacto y repetible.
+3. **Fuentes** (`chat/rag.py`): busca en el corpus (`data/chatbot/corpus/*.md`) con BM25. Si encuentra fragmentos
+   relevantes, el modelo redacta la respuesta **solo con ellos** y cita la sección.
+4. **Razonado**: la pregunta es del tema pero no está escrita tal cual; el modelo combina fragmentos relacionados.
+   Solo entra si los fragmentos cubren al menos 30 % de la pregunta.
+5. **Explicación general**: conceptos básicos de finanzas que no están en el corpus, marcados como tales. Nunca para
+   cifras o reglas de FOVISSSTE, UMA, bancos o programas.
+6. **Rechazo**: lo demás. No se llama al modelo.
+
+## Instalación (una sola vez, en Windows)
+
+1. Instala Ollama desde https://ollama.com y ábrelo (queda un ícono junto al reloj).
+2. Descarga el modelo en la terminal de VS Code:
+   ```
+   ollama pull turintech/nemotron-3.5-bolt-e4b-artemis:q4_k_xl
+   ```
+3. Comprueba que responde:
+   ```
+   ollama run turintech/nemotron-3.5-bolt-e4b-artemis:q4_k_xl "Hola, ¿qué es una hipoteca?"
+   ```
+4. Instala las dependencias del proyecto (desde la raíz del repositorio):
+   ```
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1        # si PowerShell lo bloquea: Set-ExecutionPolicy -Scope Process Bypass
+   pip install -r requirements.txt
+   ```
+
+No hace falta un `.env`: sin él, el asistente usa Ollama con el modelo q4_k_xl. Para cambiar algo, copia
+`asistente\.env.example` como `asistente\.env`.
+
+## Uso
+
+```
+python -m asistente.probar                       # prueba rápida: una pregunta del tema y una ajena
+python -m uvicorn asistente.app:app --port 8001  # abre http://127.0.0.1:8001
+```
+Atajos para la demostración: `/#tengo-activo`, `/#tengo-pensionado`, `/#solicitar`, `/#asistente`.
+
+## Evaluación (banco de preguntas)
+
+`asistente/evaluacion/banco_preguntas.csv` tiene 37 preguntas con lo que se espera de cada una: temas del corpus,
+razonadas, cálculos, charla, conceptos generales, preguntas ajenas, intentos de manipulación y datos personales. Se
+puede abrir y ampliar en Excel.
+
+```
+python -m asistente.evaluar                      # evalúa el modelo del .env (por defecto q4_k_xl)
+python -m asistente.evaluar --modelos turintech/nemotron-3.5-bolt-e4b-artemis:q4_k_xl,turintech/nemotron-3.5-bolt-e4b-artemis:q3_k_xl
+python -m asistente.evaluar --hilos 1,4          # concurrencia (Cómputo de Alto Rendimiento)
+python -m asistente.evaluar --sin-modelo         # solo revisa las rutas, sin Ollama
+```
+
+Cada corrida deja en `asistente/evaluacion/resultados/` un `.csv` (pregunta por pregunta, con la respuesta) y un `.md`
+(resumen): ruta correcta, contenido correcto, rechazos, **cifras que no vienen de las fuentes**, errores, segundos por
+respuesta, preguntas por minuto y memoria del modelo (GPU y total).
+
+Para la prueba de concurrencia, Ollama debe abrirse con `OLLAMA_NUM_PARALLEL` (por ejemplo 4): cierra Ollama, en
+PowerShell ejecuta `$env:OLLAMA_NUM_PARALLEL=4; ollama serve` y deja esa ventana abierta.
+
+## Privacidad
+
+- Con Ollama, las preguntas escritas no salen de la computadora.
+- La voz (🎤) usa el reconocimiento del navegador (Chrome/Edge), que **sí** envía el audio a su servicio. Para
+  privacidad total, escribe.
+- La herramienta no guarda nada en una base de datos. Aun así, no escribas nombre, RFC, CURP ni número de crédito.
+- El modelo es un empaquetado de terceros (TurinTech) del Nemotron 3.5 Bolt E4B de NVIDIA: revisar su licencia y
+  procedencia antes de la entrega (pendiente para Ciberseguridad).
+
+## Pruebas
+`python -m pytest -q` (todas las del repositorio; las del asistente son `tests/test_asistente_*.py` y no usan ningún modelo).
+
+## Supuestos y datos por confirmar
+- Tabla de amortización: unidad = salario mínimo 2007-2015 y UMA 2016-2026; sueldo +6.4 % al año desde 2017 (índice del
+  sector público) y, antes, con la unidad más el crecimiento real calibrado; tasa real 4 % si no se da; el excedente se
+  abona a capital (confirmar con FOVISSSTE).
+- Por verificar en fuentes oficiales: texto del DOF del Acuerdo 16.1394.2026, programa 2027, tasa del crédito en UMA
+  (2-6 % frente a 4-6 %), datos de pensionados, tasa de 8-11 % en pesos (solo prensa), requisitos de liquidación
+  anticipada, cómo aplica FOVISSSTE el excedente de pago.

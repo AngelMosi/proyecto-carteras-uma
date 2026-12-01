@@ -38,6 +38,10 @@
 | 2026-11-22 | Los 76 mil activos deteriorados se presentan como calibración, no como validación; la comprobación independiente es el total de créditos vigentes | Esa cifra se usó para ajustar la dispersión del sueldo | Angel (por confirmar con el equipo) |
 | 2026-11-22 | El perfil del SNIIV se describe como "por año de origen, nacional", no "por entidad" | `_perfil_sniiv()` suma las entidades; usar `cve_ent` queda como mejora | Angel (por confirmar con el equipo) |
 | 2026-11-22 | Las cifras de la ciudad se citan redondeadas y con su rango entre semillas (deteriorados de 41 a 44 %) | Con unos 3 mil créditos simulados el ruido es de 1 a 2 puntos | Angel (por confirmar con el equipo) |
+| 2026-11-30 | El asistente (chatbot) se integra al repositorio en `asistente/`, fuera de `dashboard/` | `dashboard/` es el Producto 4 y lo desarrolla otra integrante; el asistente es el componente de Cómputo Cognitivo | Angel |
+| 2026-11-30 | Modelo del asistente: Nemotron 3.5 Bolt E4B q4_k_xl, 100 % local con Ollama; NVIDIA en la nube solo para comparar | Privacidad de los acreditados (LFPDPPP): las preguntas no salen de la computadora. q4 en lugar de q3 porque en un modelo de unos 4B la cuantización a 3 bits pierde calidad en español | Angel |
+| 2026-11-30 | El asistente toma tasas y reglas de `src/` (programas y microsim) en lugar de copiarlas | Una sola fuente: si se corrige una regla, el asistente y los notebooks no se contradicen | Angel |
+| 2026-11-30 | Banco de 37 preguntas y `python -m asistente.evaluar` como evaluación del asistente | Métricas reproducibles de rutas, contenido, cifras sin fuente, tiempos y memoria; base para comparar q3 contra q4 y para la prueba de concurrencia de HPC | Angel |
 
 ## Decisiones pendientes
 
@@ -47,6 +51,6 @@
 | Conectar el perfil del SNIIV a la microsimulación | Hecho el 22 de noviembre: notebooks 05 a 07 regenerados con el perfil nacional por año de origen. Opcional: usar el perfil por entidad (`cve_ent`) | Daniel | Cerrada |
 | Confirmar en el DOF las reglas de 2026 no publicadas en notas | Definición de los grupos de pago inicial, cálculo de la quita y cómo se cobra el pago por encima de 30 % del sueldo | Daniela | 20 de noviembre |
 | Monto real de las pensiones | Anuario estadístico del ISSSTE; es el supuesto con más efecto en el deterioro de pensionados | Daniela | 20 de noviembre |
-| Modelo de lenguaje del chatbot | API de pago o modelo abierto en la infraestructura de la UCA | Diego, con el profesor de Cómputo Cognitivo | 16 de noviembre |
+| Modelo de lenguaje del chatbot | Decidido el 30 de noviembre: Nemotron 3.5 Bolt q4_k_xl local con Ollama. Pendiente: confirmar con Diego y el profesor de Cómputo Cognitivo, y revisar licencia y procedencia del empaquetado de TurinTech | Diego, con el profesor de Cómputo Cognitivo | Por confirmar |
 | Cómo acotar la mora a CDMX | Decidido el 22 de noviembre: la ciudad es un segmento de la cartera simulada y la limitación se declara. Opcional: pedir por transparencia los beneficiarios por entidad para una primera comprobación local | Daniela | 18 de noviembre |
 | Referencias exigidas por la rúbrica (Allen et al., 1998; Chandola et al., 2009; Brown et al., 2020) | Pedir la cita completa al profesor | Angel | 13 de noviembre |
