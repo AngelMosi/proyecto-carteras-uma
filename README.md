@@ -34,6 +34,7 @@ proyecto_carteras_uma/
 ├── models/           # Modelo entrenado (joblib)
 ├── dashboard/        # Dashboard «La Baticuenta» (HTML autónomo; Producto 4)
 ├── asistente/        # Página «Mi crédito» y asistente con PLN (Cómputo Cognitivo)
+├── presentacion/     # Presentación ejecutiva de 10 minutos (HTML autónomo)
 ├── docs/             # Documentación del proyecto
 ├── reports/          # Informe final (Word) y tabla comparativa SM-UMA
 └── figures/          # Gráficos exportados
@@ -77,7 +78,7 @@ Ver `docs/primeros_pasos.md`. Documentación de datos: `docs/diccionario_datos.m
 - Producto 1: Diagnóstico basado en datos
 - Producto 2: Modelo analítico y escenarios
 - Producto 3: Propuesta de intervención
-- Producto 4: Dashboard (`dashboard/index.html`, se abre en el navegador sin instalar nada); la presentación ejecutiva se expone en el coloquio
+- Producto 4: Dashboard (`dashboard/index.html`, se abre en el navegador sin instalar nada); la presentación ejecutiva de 10 minutos está en `presentacion/index.html` (ver `presentacion/LEEME.md`) y se expone en el coloquio
 - Componente de Cómputo Cognitivo: página «Mi crédito» y asistente (`asistente/`)
 - Informe final: `reports/Reporte_PP801_final.docx` (al abrirlo, aceptar la actualización de campos para generar el índice)
 - Repositorio completo como evidencia transversal
