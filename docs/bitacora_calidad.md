@@ -84,5 +84,5 @@ Registro cronológico de revisiones y hallazgos. La memoria técnica 2.0 del 5 d
 
 - **H07 Unidades monetarias** de los archivos 51 a 54: siguen sin verificar; no se usan importes.
 - **H08 Catálogo de categorías**: homologación parcial (solo estado civil).
-- **H09 Validación del panel HTML**: pendiente; el panel no está en el repositorio.
+- **H09 Validación del panel HTML**: resuelto el 1 de diciembre. El dashboard (`dashboard/`) se regeneró desde `data/processed/` en un directorio aparte y sus datos son idénticos a los de `dashboard/index.html`; las cifras coinciden con el informe salvo tres indicadores que solo calcula el informe (ver `docs/decisiones.md`).
 - **H06 Ilusión de pago**: resuelto con el notebook 03.
