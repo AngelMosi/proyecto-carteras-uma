@@ -181,7 +181,8 @@ Los valores observados vienen de dos consultas manuales del 13 de noviembre; la 
 
 | Archivo | Origen | Contenido |
 |---|---|---|
-| `hpc_cpu_benchmark.csv` | `src/hpc_cpu.py` | Tiempo, aceleración y eficiencia de la evaluación de programas por número de procesos |
+| `hpc_cpu_benchmark.csv` | `src/hpc_cpu.py` | Tiempo, aceleración y eficiencia de la evaluación de programas por número de procesos (máquina de 2 núcleos, 17 de noviembre) |
+| `hpc_cpu_benchmark_laptop_12nucleos.csv` | `src/hpc_cpu.py` en la laptop del equipo | Las mismas columnas con 1, 2, 4 y 8 procesos (12 núcleos lógicos, 1 de diciembre) |
 | `hpc_descarga_benchmark.csv` | `src/descarga_sniiv.py --benchmark` | Tiempo, aceleración y eficiencia de la descarga por número de hilos (medido con el servidor real, ver docs/hpc.md) |
 
 ## Archivos agregados entre el 24 de noviembre y el 1 de diciembre de 2026
