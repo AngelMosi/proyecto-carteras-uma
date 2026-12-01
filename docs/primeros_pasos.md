@@ -15,12 +15,13 @@
    - `05_microsimulacion_fovissste.ipynb` (genera la cartera; menos de un minuto)
    - `06_modelos_incumplimiento.ipynb` (tarda unos tres minutos)
    - `07_programas_oficiales.ipynb` (menos de un minuto)
+   - `08_informe_crisis_modelo.ipynb` (informe de crisis de Analítica; unos dos minutos)
 
 Los datos necesarios ya están en `data/raw/` y `data/processed/`. El único archivo que no se versiona es `historico_estado_municipio.csv` (355 MB); quien lo necesite lo copia a `data/raw/` desde el Drive del equipo.
 
 `archivo/` guarda versiones anteriores: la exploración inicial de Colab (00) y la versión 1 de la cartera sintética y los modelos (05 y 06). Se conservan como evidencia; no se citan.
 
-Los notebooks 05, 06 y 07 se generan con `scripts/construir_notebook_0X.py`. Para cambiar su texto o su código, se edita el script y se vuelve a generar; así la fuente queda versionada.
+Los notebooks 05 a 08 se generan con `scripts/construir_notebook_0X.py`. Para cambiar su texto o su código, se edita el script y se vuelve a generar; así la fuente queda versionada.
 
 ## Descarga del SNIIV y pruebas de rendimiento
 
@@ -33,9 +34,14 @@ Los notebooks 05, 06 y 07 se generan con `scripts/construir_notebook_0X.py`. Par
    ```bash
    python -m src.hpc_cpu
    ```
-6. Pruebas automáticas: `python tests/test_microsim.py` y `python tests/test_descarga_sniiv.py`
+6. Pruebas automáticas (159, no necesitan internet ni el modelo de lenguaje): `python -m pytest -q`
+
+## Dashboard y asistente
+
+7. Dashboard: abrir `dashboard/index.html` en el navegador. Para actualizarlo después de correr los notebooks: `python dashboard/generar_dashboard.py` (ver `dashboard/README.md`).
+8. Página «Mi crédito» y asistente: instalar Ollama y el modelo como indica `asistente/LEEME.md`, y luego `python -m uvicorn asistente.app:app --port 8001` (abrir http://127.0.0.1:8001). Evaluación: `python -m asistente.evaluar`; prueba de alto rendimiento: `docs/hpc.md`, prueba 3.
 
 ## Reglas del equipo
-- Las cifras del documento y del dashboard salen solo de los notebooks 01 a 07 y de `data/processed/`.
+- Las cifras del documento y del dashboard salen solo de los notebooks 01 a 08 y de `data/processed/`.
 - En los archivos 51 a 54 siempre se suma `numero_creditos`; no se cuentan filas.
 - Todo hallazgo de calidad se anota en `docs/bitacora_calidad.md` y toda decisión en `docs/decisiones.md`.

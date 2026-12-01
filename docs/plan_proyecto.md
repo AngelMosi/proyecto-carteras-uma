@@ -1,10 +1,10 @@
 # Plan de Proyecto
 
-Actualizado el 17 de noviembre de 2026. Entrega: finales de noviembre de 2026.
+Actualizado el 1 de diciembre de 2026. Entrega: 1 de enero de 2027.
 
 ## 1. Información general
 - **Nombre**: Ciencia de datos para la gestión del riesgo en carteras hipotecarias indexadas a UMAs
-- **Equipo**: Angel (líder e integración), Daniela (datos y diagnóstico), Diego (modelado y cómputo cognitivo), Daniel (dashboard, HPC y documentación técnica)
+- **Equipo**: Angel (líder e integración), Daniela (datos, diagnóstico y dashboard), Diego (modelado y cómputo cognitivo), Daniel (asistente, HPC y documentación técnica)
 
 ## 2. Objetivos
 1. Diagnosticar con evidencia el comportamiento de carteras indexadas a UMA.
@@ -25,17 +25,19 @@ Actualizado el 17 de noviembre de 2026. Entrega: finales de noviembre de 2026.
 - HPC de producción; se hace una prueba comparativa secuencial contra paralela.
 - Modelos de lenguaje entrenados desde cero.
 
-## 5. Estado al 17 de noviembre
+## 5. Estado al 1 de diciembre
 | Entregable | Estado |
 |---|---|
-| Producto 1 · Diagnóstico | Notebooks 01 a 03 terminados; notebook 05 agrega los tres grupos y el mecanismo del deterioro; falta redactarlo |
-| Producto 2 · Modelo y escenarios | Microsimulación calibrada (05) y modelos de alerta temprana (06) terminados y regenerados con el perfil del SNIIV (22 de noviembre); falta redactarlo |
-| Producto 3 · Propuesta | Base de evidencia lista (07): cobertura, huecos y costo de los programas oficiales; falta definir la propuesta del equipo |
-| Producto 4 · Dashboard y presentación | Dashboard terminado (Daniela, `dashboard/`, 1 de diciembre); falta la presentación |
-| Incidente HPC | Dos pruebas programadas; la de procesador corre sobre la evaluación de programas; descarga real ya medida (hasta 16 hilos); falta repetir la de procesos con más núcleos (`docs/hpc.md`) |
-| Incidente Cómputo Cognitivo (PLN y chatbot) | Asistente en `asistente/` con Nemotron 3.5 Bolt local (Ollama) y banco de 42 preguntas (`python -m asistente.evaluar`); falta redactarlo |
-| Incidente Analítica (informe de crisis) | Hecho el 1 de diciembre: `notebooks/08_informe_crisis_modelo.ipynb` (degradación, grupos, monitoreo, corrección, decisión A/B/C, viabilidad, informe ejecutivo); falta redactarlo |
-| Incidentes Ciberseguridad y Gestión | Sin iniciar |
+| Producto 1 · Diagnóstico | Terminado: notebooks 01 a 03 y 05; capítulo 3 del informe |
+| Producto 2 · Modelo y escenarios | Terminado: notebooks 04 a 06; capítulo 4 del informe |
+| Producto 3 · Propuesta | Terminado: notebook 07; capítulo 5 del informe |
+| Producto 4 · Dashboard | Terminado (Daniela, `dashboard/`) y verificado contra el informe; capítulo 8. La presentación ejecutiva se expone en el coloquio y no va en el informe |
+| Incidente Analítica (informe de crisis) | Terminado: notebook 08; sección 6.5 del informe |
+| Incidente Cómputo Cognitivo (PLN y asistente) | Terminado: `asistente/`, banco de 42 preguntas evaluado con el modelo real; sección 6.2 |
+| Incidente Alto Rendimiento | Tres pruebas medidas (descarga, procesos y asistente con GPU); sección 6.4 y `docs/hpc.md`. Mejora opcional: repetir la de procesos con más de 2 núcleos |
+| Incidente Ciberseguridad | Estrategia redactada (sección 6.3 del informe) |
+| Incidente Gestión de Proyectos | Plan de recuperación redactado (capítulo 7 del informe) |
+| Informe final | `reports/Reporte_PP801_final.docx` |
 
 ## 6. Calendario
 | Fechas | Entregables | Responsables |

@@ -8,9 +8,9 @@ Problema Prototípico
 | Integrante | Rol principal |
 |------------|---------------|
 | **Angel**     | Líder de Proyecto + Integración |
-| **Daniela**   | Datos y Diagnóstico |
+| **Daniela**   | Datos, Diagnóstico y Dashboard |
 | **Diego**     | Modelado y Cómputo Cognitivo |
-| **Daniel**    | Dashboard, HPC y Documentación técnica |
+| **Daniel**    | Asistente, HPC y Documentación técnica |
 
 ## Objetivo
 Diseñar un sistema predictivo de riesgo crediticio que permita:
@@ -29,12 +29,13 @@ proyecto_carteras_uma/
 │   └── synthetic/    # Cartera microsimulada (notebook 05)
 ├── notebooks/        # Jupyter notebooks por fase
 ├── src/              # Código: microsim, programas, simulador, descarga_sniiv, hpc_cpu, utils
-├── scripts/          # Generadores de los notebooks 05 a 08 (fuente versionada)
+├── scripts/          # Generadores de los notebooks 05 a 08, gráfica de HPC del asistente y capturas
 ├── tests/            # Pruebas automáticas
 ├── models/           # Modelo entrenado (joblib)
-├── dashboard/        # Código del dashboard (Streamlit/Dash)
+├── dashboard/        # Dashboard «La Baticuenta» (HTML autónomo; Producto 4)
+├── asistente/        # Página «Mi crédito» y asistente con PLN (Cómputo Cognitivo)
 ├── docs/             # Documentación del proyecto
-├── reports/          # Informes y entregables
+├── reports/          # Informe final (Word) y tabla comparativa SM-UMA
 └── figures/          # Gráficos exportados
 ```
 
@@ -59,9 +60,15 @@ proyecto_carteras_uma/
 | `src/programas.py` | Reglas de elegibilidad y condiciones de los programas oficiales; proyección y costo | Lo usa el notebook 07 |
 | `src/hpc_cpu.py` | Evalúa los programas sobre la cartera en bloques y mide secuencial contra paralelo | `python -m src.hpc_cpu` |
 | `scripts/construir_notebook_0X.py` | Regenera los notebooks 05 a 08 desde su fuente | `python scripts/construir_notebook_05.py` |
-| `tests/` | Pruebas de la microsimulación, los programas y la descarga | `python tests/test_microsim.py` y `python tests/test_descarga_sniiv.py` |
+| `scripts/hpc_asistente.py` | Tabla y gráfica de la prueba 3 de alto rendimiento (asistente con GPU y en paralelo) | `python scripts/hpc_asistente.py` |
+| `scripts/construir_corpus_chatbot.py` | Arma el corpus del asistente en `data/chatbot/corpus/` | `python scripts/construir_corpus_chatbot.py` |
+| `scripts/capturas_interfaz.js` | Capturas del dashboard y de «Mi crédito» en `figures/capturas/` | `node scripts/capturas_interfaz.js` (con el asistente corriendo) |
+| `asistente/` | Página «Mi crédito» y asistente (Nemotron 3.5 Bolt local con Ollama); ver `asistente/LEEME.md` | `python -m uvicorn asistente.app:app --port 8001` |
+| `asistente/evaluar.py` | Banco de 42 preguntas: calidad, tiempos y memoria del asistente | `python -m asistente.evaluar` |
+| `dashboard/generar_dashboard.py` | Regenera `dashboard/index.html` desde `data/processed/` | `python dashboard/generar_dashboard.py` |
+| `tests/` | Pruebas de la microsimulación, la descarga y el asistente (159) | `python -m pytest -q` |
 
-Estado, alcance y pendientes: `docs/plan_proyecto.md`. Sustento de cada parámetro: `docs/sustento_parametros.md`. Reglas y programas de FOVISSSTE: `docs/investigacion_fovissste.md`. Evidencia de alto rendimiento: `docs/hpc.md`.
+Estado, alcance y pendientes: `docs/plan_proyecto.md`. Sustento de cada parámetro: `docs/sustento_parametros.md`. Reglas y programas de FOVISSSTE: `docs/investigacion_fovissste.md`. Evidencia de alto rendimiento: `docs/hpc.md`. Matriz de riesgos: `docs/matriz_riesgos.md`.
 
 ## Cómo empezar
 Ver `docs/primeros_pasos.md`. Documentación de datos: `docs/diccionario_datos.md`, `docs/bitacora_calidad.md` y `docs/decisiones.md`.
@@ -70,5 +77,7 @@ Ver `docs/primeros_pasos.md`. Documentación de datos: `docs/diccionario_datos.m
 - Producto 1: Diagnóstico basado en datos
 - Producto 2: Modelo analítico y escenarios
 - Producto 3: Propuesta de intervención
-- Producto 4: Dashboard + presentación ejecutiva
+- Producto 4: Dashboard (`dashboard/index.html`, se abre en el navegador sin instalar nada); la presentación ejecutiva se expone en el coloquio
+- Componente de Cómputo Cognitivo: página «Mi crédito» y asistente (`asistente/`)
+- Informe final: `reports/Reporte_PP801_final.docx` (al abrirlo, aceptar la actualización de campos para generar el índice)
 - Repositorio completo como evidencia transversal

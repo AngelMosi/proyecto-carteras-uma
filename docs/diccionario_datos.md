@@ -183,3 +183,40 @@ Los valores observados vienen de dos consultas manuales del 13 de noviembre; la 
 |---|---|---|
 | `hpc_cpu_benchmark.csv` | `src/hpc_cpu.py` | Tiempo, aceleración y eficiencia de la evaluación de programas por número de procesos |
 | `hpc_descarga_benchmark.csv` | `src/descarga_sniiv.py --benchmark` | Tiempo, aceleración y eficiencia de la descarga por número de hilos (medido con el servidor real, ver docs/hpc.md) |
+
+## Archivos agregados entre el 24 de noviembre y el 1 de diciembre de 2026
+
+### Salidas de los notebooks 02 y 03 (`data/processed/`)
+
+| Archivo | Notebook | Contenido |
+|---|---|---|
+| `cnsf_53_atraso_por_anio.csv` | 02 | Por año (2015-2024): `creditos`, créditos `con_pendientes` y `con_12_o_mas` mensualidades pendientes, y sus porcentajes (`pct_pendientes`, `pct_12_o_mas`). Suma de `numero_creditos` del archivo 53 |
+| `tfovis_14U_resumen_anual.csv` | 03 | Por año: `meses` reportados, `principal_mdp`, `revaluacion_mdp`, `intereses_mdp` y `saldo_fin_mdp` (millones de pesos), `var_unidad_pct`, `revaluacion_sobre_principal_pct` (lo que la actualización devolvió a la deuda por cada peso de principal) e `intereses_sobre_pago_pct` |
+| `tfovis_14U_valor_unidad.csv` | 03 | Por año (índice): valor de la unidad en el reporte, salario mínimo y UMA mensuales, sus variaciones (%) y `sigue_a` (qué referencia sigue la unidad: salario mínimo o UMA) |
+
+### Informe de crisis de Analítica (notebook 08, `data/processed/crisis_*`)
+
+Todas las métricas se miden en el conjunto de prueba del notebook 06 (7,929 créditos, 290 casos). Las columnas `*_pais` expanden la prueba a la cartera nacional con el factor de expansión de la microsimulación. Las fallas aleatorias se promedian en cinco repeticiones (`*_de` es la desviación estándar).
+
+| Archivo | Una fila por | Columnas |
+|---|---|---|
+| `crisis_escenarios.csv` | Escenario de falla (línea base, faltantes al azar, faltantes concentrados, atípicos, atraso de 6 meses, tres fallas) | `auc_roc`, `auc_pr`, `recall_pct`, `recall_de`, `precision_pct`, `no_detectados`, `falsas_alertas`, `senalados_pct`, `no_detectados_pais`, `falsas_alertas_pais` |
+| `crisis_sensibilidad.csv` | Falla y nivel (porcentaje de faltantes o meses de atraso) | `recall_pct`, `auc_pr` |
+| `crisis_grupos.csv` | Grupo (situación laboral, sexo, edad, ingreso) | `creditos`, `casos`, recall y falsas alertas con datos al día (`*_base_pct`) y con las tres fallas (`*_falla_pct`) |
+| `crisis_monitoreo.csv` | Escenario | `dias_sin_actualizar`, `faltantes_ingreso_pct`, `psi_puntaje` (índice de estabilidad del puntaje), `alertas_pct` y el semáforo sin y con indicador de frescura |
+| `crisis_correcciones.csv` | Estrategia de corrección | `recall_pct`, `precision_pct`, `auc_pr`, `no_detectados`, `falsas_alertas`, `alertas_pct` y su expansión al país |
+| `crisis_decision.csv` | Opción ética (A continuar, B suspender, C continuar con salvaguardas, C+ con la regla mecánica) | `casos_detectados_pct`, `no_detectados_pais`, `falsas_alertas_pais`, `alertas_a_revisar_pais` |
+| `crisis_costos.csv` | Tarea del plan de viabilidad | `rubro`, `tarea`, `horas`, `costo_pesos` (supuesto de 350 pesos por hora) |
+| `crisis_resumen.json` | — | `linea_base` y `tres_fallas` (métricas principales) y `resumen` (cifras del informe ejecutivo) |
+
+### Prueba 3 de alto rendimiento (`data/processed/hpc_asistente.csv`)
+
+Se genera con `python scripts/hpc_asistente.py` a partir de `asistente/evaluacion/resultados/` (ver `docs/hpc.md`, prueba 3). Una fila por configuración (solo procesador o con GPU; 1 o 4 preguntas a la vez): `preguntas`, `ruta_correcta_pct`, `contenido_correcto_pct`, `cifras_sin_fuente`, `errores`, `segundos_total`, `preguntas_por_minuto`, `mediana_s_con_modelo` (espera típica de las preguntas que usan el modelo), `memoria_total_gb`, `memoria_gpu_gb`, `archivo` (resumen de origen), `aceleracion_vs_cpu_1`, `aceleracion_paralelo` y `eficiencia_paralelo`.
+
+### Asistente
+
+| Ruta | Contenido |
+|---|---|
+| `data/chatbot/corpus/*.md` | Corpus cerrado del asistente (reglas, programas y conceptos con su fuente); lo arma `scripts/construir_corpus_chatbot.py` |
+| `asistente/evaluacion/banco_preguntas.csv` | 42 preguntas con la ruta y el contenido esperados (`id`, `categoria`, `pregunta`, `ruta_esperada`, `debe_contener`, `no_debe_contener`) |
+| `asistente/evaluacion/resultados/*.csv` y `*.md` | Una corrida de `python -m asistente.evaluar`: respuesta, ruta, tiempos y resumen. Las corridas `*_gpu-sin-control` están descartadas (ver `docs/hpc.md`) |

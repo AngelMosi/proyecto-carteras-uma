@@ -13,3 +13,13 @@ Escala 1 (bajo) a 3 (alto). Prioridad = probabilidad × impacto. Actualizada el 
 | R7 | Un TFOVIS no representa a toda la cartera | 3 | 2 | 6 | Declararlo; si hay tiempo, agregar otras emisiones | Daniela |
 | R8 | Integrante sin disponibilidad en la última semana | 2 | 2 | 4 | Todo en GitHub; ninguna tarea con un solo conocedor | Angel |
 | R9 | Las tres referencias de la rúbrica no se localizan | 2 | 1 | 2 | Preguntar al profesor esta semana | Angel |
+
+## Estado al 1 de diciembre de 2026
+
+| # | Estado | Nota |
+|---|---|---|
+| R1, R3, R4, R7 | Mitigados y declarados | Limitaciones explicadas en el informe (capítulos 3, 4 y 9) |
+| R2, R8 | Cerrados | Los cuatro productos y los cinco incidentes están en el informe final |
+| R5 | Cerrado | Cifras del informe tomadas de los notebooks y de `data/processed/` |
+| R6 | Cerrado | El dashboard se genera desde `data/processed/` y se cotejó con el informe (`docs/decisiones.md`, 1 de diciembre) |
+| R9 | Cerrado | Se citan Chandola et al. (2009) y Brown et al. (2020); Allen et al. (1998) no se localizó y se omite |

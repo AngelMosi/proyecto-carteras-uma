@@ -57,11 +57,11 @@
 
 | Decisión | Opciones | Responsable | Fecha límite |
 |---|---|---|---|
-| Visto bueno del profesorado a la microsimulación | Presentar qué es oficial, qué es dato, qué se calibró y qué es supuesto (`docs/sustento_parametros.md`); las métricas miden el método, no el desempeño con acreditados reales | Angel | 19 de noviembre |
+| Visto bueno del profesorado a la microsimulación | Presentar qué es oficial, qué es dato, qué se calibró y qué es supuesto (`docs/sustento_parametros.md`); las métricas miden el método, no el desempeño con acreditados reales | Angel | Sin respuesta registrada; el informe presenta las métricas como medición del método |
 | Conectar el perfil del SNIIV a la microsimulación | Hecho el 22 de noviembre: notebooks 05 a 07 regenerados con el perfil nacional por año de origen. Opcional: usar el perfil por entidad (`cve_ent`) | Daniel | Cerrada |
-| Confirmar en el DOF las reglas de 2026 no publicadas en notas | Definición de los grupos de pago inicial, cálculo de la quita y cómo se cobra el pago por encima de 30 % del sueldo | Daniela | 20 de noviembre |
-| Cómo aplica FOVISSSTE el excedente cuando el 30 % del sueldo supera la obligación (¿a capital?) | Contrato o consulta directa; no se encontró en fuentes oficiales (1-dic-2026). El asistente lo trata como abono a capital y lo avisa | Daniela | Por confirmar |
-| Monto real de las pensiones | Anuario estadístico del ISSSTE; es el supuesto con más efecto en el deterioro de pensionados | Daniela | 20 de noviembre |
+| Confirmar en el DOF las reglas de 2026 no publicadas en notas | Definición de los grupos de pago inicial, cálculo de la quita y cómo se cobra el pago por encima de 30 % del sueldo | Daniela | Declarada como limitación en el informe |
+| Cómo aplica FOVISSSTE el excedente cuando el 30 % del sueldo supera la obligación (¿a capital?) | Contrato o consulta directa; no se encontró en fuentes oficiales (1-dic-2026). El asistente lo trata como abono a capital y lo avisa | Daniela | Declarada como supuesto en el asistente y en el informe |
+| Monto real de las pensiones | Anuario estadístico del ISSSTE; es el supuesto con más efecto en el deterioro de pensionados | Daniela | Declarada como limitación (análisis de sensibilidad del notebook 05) |
 | Modelo de lenguaje del chatbot | Decidido el 30 de noviembre: Nemotron 3.5 Bolt q4_k_xl local con Ollama. Pendiente: confirmar con Diego y el profesor de Cómputo Cognitivo, y revisar licencia y procedencia del empaquetado de TurinTech | Diego, con el profesor de Cómputo Cognitivo | Por confirmar |
 | Cómo acotar la mora a CDMX | Decidido el 22 de noviembre: la ciudad es un segmento de la cartera simulada y la limitación se declara. Opcional: pedir por transparencia los beneficiarios por entidad para una primera comprobación local | Daniela | 18 de noviembre |
 | Referencias exigidas por la rúbrica (Allen et al., 1998; Chandola et al., 2009; Brown et al., 2020) | Cerrada el 1 de diciembre: se citan Chandola et al. (2009) y Brown et al. (2020); Allen et al. (1998) no se localizó y se omite. Las notas de El Imparcial y La Izquierda Diario quedan citadas como están | Angel | Cerrada |
