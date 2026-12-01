@@ -1,0 +1,7 @@
+escenario,dias_sin_actualizar,faltantes_ingreso_pct,psi_puntaje,alertas_pct,semaforo_sin_frescura,semaforo_con_frescura
+Datos limpios (línea base),0,0.0,0.0,3.4935048555933914,Estable,Estable
+Faltantes 30 % al azar,0,29.991171648379368,0.020730626343215472,3.5691764409131035,Revisar,Revisar
+Faltantes 30 % concentrados en ingresos bajos y no activos,0,29.991171648379368,0.017229258127633512,3.5061167864800105,Revisar,Revisar
+Atípicos sin validar,0,0.0,0.001455396607303927,3.5565645100264853,Estable,Estable
+Datos con 6 meses de atraso,180,0.0,0.008016405637533813,2.0179089418589986,Estable,Revisar
+Las tres fallas juntas,180,29.03266490099634,0.04919931837812192,1.9674612183125235,Revisar,Revisar

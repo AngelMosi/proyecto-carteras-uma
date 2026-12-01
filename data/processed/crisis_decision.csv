@@ -1,0 +1,6 @@
+,casos_detectados_pct,no_detectados_pais,falsas_alertas_pais,alertas_a_revisar_pais
+A. Continuar sin cambios,45.51724137931035,11108.305866666667,2052.9274133333333,0.0
+B. Suspender todo,0.0,20388.662666666667,0.0,0.0
+C. Continuar con salvaguardas (modelo ajustado al atraso),52.34482758620691,9716.252346666666,3009.0853866666666,13681.495706666667
+C+. Lo mismo más la regla mecánica (si alcanza la revisión),59.17241379310345,8324.198826666667,19896.522533333333,31960.986373333337
+Meta: datos actualizados,74.13793103448276,5272.93,3501.22552,0.0

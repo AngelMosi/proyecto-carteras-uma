@@ -1,0 +1,10 @@
+rubro,tarea,horas,costo_pesos
+Corrección,Reglas de validación en la carga de datos,16.0,5600.0
+Corrección,Imputación documentada y pruebas,12.0,4200.0
+Corrección,"Modelo de transición (reentrenar con atraso, umbral, pruebas)",16.0,5600.0
+Corrección,Actualización de datos con FOVISSSTE (proceso mensual de carga),40.0,14000.0
+Mantenimiento,"Tablero de monitoreo: frescura, faltantes, PSI, alertas",24.0,8400.0
+Mantenimiento,Reentrenamiento y validación trimestral (por trimestre),12.0,4200.0
+Seguridad,"Control de acceso, bitácora de cambios del modelo y de los datos",16.0,5600.0
+Seguridad,Procedimiento de corrección de datos a petición de la persona (ARCO),8.0,2800.0
+Operación,Revisión humana de alertas durante la transición (por mes),285.0311605555556,99760.90619444445

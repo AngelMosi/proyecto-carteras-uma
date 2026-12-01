@@ -1,0 +1,32 @@
+{
+ "linea_base": {
+  "auc_roc": 0.9212320171894678,
+  "auc_pr": 0.7984410073012617,
+  "recall": 0.7586206896551724,
+  "precision": 0.7942238267148014,
+  "senalados_pct": 3.4935048555933914,
+  "tp": 220.0,
+  "fp": 57.0,
+  "fn": 70.0,
+  "tn": 7582.0
+ },
+ "tres_fallas": {
+  "auc_roc": 0.8785,
+  "auc_pr": 0.5769,
+  "recall_pct": 44.8966,
+  "recall_de": 0.7476,
+  "precision_pct": 81.3902,
+  "no_detectados": 159.8,
+  "falsas_alertas": 29.8,
+  "senalados_pct": 2.0179,
+  "no_detectados_pais": 11234.8562,
+  "falsas_alertas_pais": 2095.1109
+ },
+ "resumen": {
+  "que_paso": "El modelo de alerta temprana dejó de detectar a más de la mitad de las familias que van a llegar a 6 mensualidades vencidas: su recall bajó de 76% a 45%. La causa principal no son los faltantes ni los atípicos, sino que los datos llevaban seis meses sin actualizarse: el sistema no veía bajas del servicio, pensiones nuevas ni adeudos recientes.",
+  "a_quien_afecta": "Más a quien cambió de situación: en la prueba, los casos detectados entre pensionados bajaron de 98% a 56% y entre quienes salieron del servicio, de 100% a 0%. Las familias de ingresos bajos también reciben falsas alertas que con datos al día no existían.",
+  "que_se_hace": "Opción C: seguir emitiendo alertas solo para ofrecer apoyo, con un modelo ajustado al atraso (y la regla mecánica si alcanza la revisión), revisión humana de cada alerta, sin decisiones automáticas sobre registros incompletos, y actualización urgente de los datos. Al tener datos al día se regresa al modelo original.",
+  "impacto": "Con la opción C se detecta 52% de los casos (C+: 59%), frente a 45% sin hacer nada y 0% si se suspende. Con datos actualizados se vuelve a 74% (línea base: 76%).",
+  "costo_y_quien_paga": "Unos $50,400 de corrección, mantenimiento y seguridad, más $99,761 al mes de revisión humana mientras dura la transición (supuesto de costo por hora). Lo asume la institución que opera la herramienta: es un costo del proceso de datos, no de las personas acreditadas."
+ }
+}

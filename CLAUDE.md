@@ -87,5 +87,5 @@ institucional, conflictos legales, presión mediática, escalabilidad (917 mil c
   Nemotron 3.5 Bolt q4_k_xl local con Ollama. Toma tasas y reglas de `src/`; no copiarlas. Evaluación: `python -m asistente.evaluar`.
 - Escribir en español. Cada parámetro de `src/microsim.py` declara tipo y fuente; mantener esa disciplina.
 - Las decisiones van en `docs/decisiones.md`; la calidad de datos en `docs/bitacora_calidad.md`.
-- Los notebooks 05 a 07 se regeneran desde `scripts/construir_notebook_0X.py`: editar el script, no el notebook.
+- Los notebooks 05 a 08 se regeneran desde `scripts/construir_notebook_0X.py`: editar el script, no el notebook.
 - Pruebas: `python -m pytest -q`.
