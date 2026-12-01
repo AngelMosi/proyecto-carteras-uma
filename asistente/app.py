@@ -60,7 +60,10 @@ class Tengo(Supuestos):
 
 class Amort(BaseModel):
     model_config = ConfigDict(extra='forbid')
-    sueldo: float = Field(..., ge=3_000, le=500_000)
+    sueldo: float | None = Field(None, ge=3_000, le=500_000, description='sueldo básico de hoy')
+    sueldo_inicial: float | None = Field(None, ge=1_000, le=500_000, description='sueldo básico cuando empezó el crédito')
+    pensionado_desde: int | None = Field(None, ge=2007, le=2026)
+    pension_hoy: float | None = Field(None, ge=1_000, le=500_000)
     anio_inicio: int = Field(..., ge=2007, le=2026)
     plazo_anios: int = Field(30, ge=5, le=30)
     tasa_real: float = Field(4, ge=0, le=10, description='% anual real')
@@ -146,7 +149,10 @@ def api_tengo(b: Tengo, request: Request):
 def api_amortizacion(b: Amort, request: Request):
     _guardia(request)
     from . import amortizacion as A
-    r = A.simular(b.sueldo, b.anio_inicio, b.plazo_anios, b.tasa_real / 100, b.monto, b.sueldo_es_inicial, b.escenario)
+    if not (b.sueldo or b.sueldo_inicial or b.monto or (b.pension_hoy and b.pensionado_desde)):
+        raise HTTPException(422, 'Escribe al menos cuánto te prestaron, tu sueldo de cuando empezó el crédito o tu sueldo (o pensión) de hoy.')
+    r = A.simular(b.sueldo, b.anio_inicio, b.plazo_anios, b.tasa_real / 100, b.monto, b.sueldo_es_inicial, b.escenario,
+                  sueldo_inicial=b.sueldo_inicial, pensionado_desde=b.pensionado_desde, pension_hoy=b.pension_hoy)
     r['explicacion'] = A.explicar(r)
     r['filas'] = [{k: (round(v, 2) if isinstance(v, float) else v) for k, v in f.items()} for f in r['filas']]
     return JSONResponse(r)

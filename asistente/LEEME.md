@@ -59,7 +59,7 @@ Atajos para la demostración: `/#tengo-activo`, `/#tengo-pensionado`, `/#solicit
 
 ## Evaluación (banco de preguntas)
 
-`asistente/evaluacion/banco_preguntas.csv` tiene 39 preguntas con lo que se espera de cada una: temas del corpus,
+`asistente/evaluacion/banco_preguntas.csv` tiene 42 preguntas con lo que se espera de cada una: temas del corpus,
 razonadas, cálculos, charla, conceptos generales, preguntas ajenas, intentos de manipulación y datos personales. Se
 puede abrir y ampliar en Excel.
 
@@ -90,9 +90,12 @@ PowerShell ejecuta `$env:OLLAMA_NUM_PARALLEL=4; ollama serve` y deja esa ventana
 `python -m pytest -q` (todas las del repositorio; las del asistente son `tests/test_asistente_*.py` y no usan ningún modelo).
 
 ## Supuestos y datos por confirmar
-- Tabla de amortización: unidad = salario mínimo 2007-2015 y UMA 2016-2026; sueldo +6.4 % al año desde 2017 (índice del
-  sector público) y, antes, con la unidad más el crecimiento real calibrado; tasa real 4 % si no se da; el excedente se
-  abona a capital (confirmar con FOVISSSTE).
+- Tabla de amortización (regla de FOVISSSTE: descuento = 30 % del sueldo o pensión de cada momento; obligación fija en UMA
+  desde el origen). Antes de calcular, el chat pregunta: año de inicio, monto o sueldo de entonces (mejor los dos), y sueldo
+  de hoy o pensión y año de pensión. Lo que falte se estima y se declara: monto ↔ sueldo de entonces con la regla del 30 %
+  (supone que prestaron el máximo); sueldo +6.4 % al año desde 2017 (o el crecimiento real si se dan sueldo de entonces y
+  de hoy); pensión = 80 % del último sueldo y sube con la UMA; aportación de la dependencia de 3.2 % del sueldo mientras
+  trabaja; unidad = salario mínimo 2007-2015 y UMA 2016-2026; tasa real 4 %; el excedente se abona a capital (sin confirmar).
 - Por verificar en fuentes oficiales: texto del DOF del Acuerdo 16.1394.2026, programa 2027, tasa del crédito en UMA
   (2-6 % frente a 4-6 %), datos de pensionados, tasa de 8-11 % en pesos (solo prensa), requisitos de liquidación
   anticipada, cómo aplica FOVISSSTE el excedente de pago.

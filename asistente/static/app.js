@@ -255,7 +255,7 @@ function leerEnVoz(texto) {
 
 
 // ---------------------------------------------------------------- Tabla de amortización
-function renderAmort(r) {
+function renderAmort(r, f0 = {}) {
   const hoy = r.hoy, sobre = r.saldo_hoy - r.monto;
   const exc = hoy.pago - hoy.pago_requerido;
   const veredicto = sobre > 0
@@ -265,16 +265,17 @@ function renderAmort(r) {
     ? `Hoy te retienen ${mx(hoy.pago)} y la mensualidad necesaria para terminar en ${r.plazo_anios} años es ${mx(hoy.pago_requerido)}: pagas ${mx(exc)} de más al mes, y ese excedente (si se abona a capital) adelanta tu liquidación.`
     : `Hoy te retienen ${mx(hoy.pago)} y se necesitarían ${mx(hoy.pago_requerido)}: faltan ${mx(-exc)} al mes y esa diferencia se suma a tu deuda.`;
   const fin = r.liquida_en_meses ? `Con este ritmo terminarías de pagar en ${r.anio_inicio + Math.floor((r.liquida_en_meses - 1) / 12)}.` : `Al terminar el plazo todavía deberías ${mx(r.saldo_final)}.`;
-  const anual = r.anual.map(a => `<tr class="${a.anio === 2026 ? 'hit' : ''}"><td>${a.anio}${a.anio > 2026 ? ' (proy.)' : ''}</td><td>${mx(a.pago_mensual_fin)}</td><td>${mx(a.requerido_fin)}</td><td>${mx(a.intereses)}</td><td>${mx(a.actualizacion_uma)}</td><td>${mx(a.saldo_fin)}</td></tr>`).join('');
+  const anual = r.anual.map(a => `<tr class="${a.anio === 2026 ? 'hit' : ''}"><td>${a.anio}${a.anio > 2026 ? ' (proy.)' : ''}</td><td>${mx(a.pago_mensual_fin)}</td><td>${mx(a.requerido_fin)}</td><td>${mx(a.intereses)}</td><td>${mx(a.actualizacion_uma)}</td><td>${mx(a.saldo_fin)}</td><td>${a.meses_vencidos_fin >= 0.05 ? a.meses_vencidos_fin.toFixed(1) : '—'}</td></tr>`).join('');
   const meses = r.filas.map(f => `<tr class="${f.proyectado ? 'proy' : ''}"><td>${f.mes}</td><td>${f.anio}</td><td>${mx(f.sueldo)}</td><td>${mx(f.pago)}</td><td>${mx(f.interes)}</td><td>${mx(f.actualizacion_uma)}</td><td>${mx(f.capital)}</td><td>${mx(f.saldo)}</td></tr>`).join('');
   $('#out-amort').innerHTML = `<div class="panel block"><h3>Tu tabla de amortización</h3>
-   <p>${r.monto_estimado ? 'Estimé que te prestaron ' + mx(r.monto) + ' (lo que el 30 % de tu sueldo de aquel año alcanza a pagar en ' + r.plazo_anios + ' años).' : 'Monto original: ' + mx(r.monto) + '.'} Sueldo estimado al inicio: ${mx(r.sueldo_inicial)}.</p>
+   <p>Te prestaron ${mx(r.monto)}${r.monto_estimado ? ' (estimado)' : ''}; tu sueldo de ${r.anio_inicio} era ≈${mx(r.sueldo_inicial)}${r.sueldo_inicial_estimado || !f0.sueldo_inicial ? ' (estimado)' : ''}${r.pensionado_desde ? '; te pensionaste en ' + r.pensionado_desde + ' y hoy recibes ≈' + mx(r.pension_hoy) : '; hoy ganas ≈' + mx(r.sueldo_hoy)}.</p>
+   ${r.estado_hoy === 'Deteriorado' ? `<p><strong>Según este cálculo tu crédito está deteriorado: hoy tendrías unas ${r.meses_vencidos_hoy.toFixed(1)} mensualidades vencidas (pasaste de 6 en ${r.anio_deterioro}).</strong></p>` : ''}
    <p><strong>${esc(veredicto)}</strong></p><p>${esc(lineaExc)} ${esc(fin)}</p>
    <div class="explica"><h4>Qué está pasando en esta tabla</h4>${r.explicacion.map(t => `<p>${esc(t)}</p>`).join('')}</div>
-   <div class="tabla-scroll"><table class="mini-table"><tr><th>Año</th><th>Te retienen al mes</th><th>Se necesita al mes</th><th>Intereses del año</th><th>Sube por UMA</th><th>Saldo a fin de año</th></tr>${anual}</table></div>
+   <div class="tabla-scroll"><table class="mini-table"><tr><th>Año</th><th>Te retienen al mes</th><th>Se necesita al mes</th><th>Intereses del año</th><th>Sube por UMA</th><th>Saldo a fin de año</th><th>Mensualidades vencidas</th></tr>${anual}</table></div>
    <details><summary>Ver mes por mes (${r.filas.length} meses)</summary><div class="tabla-scroll alta"><table class="mini-table"><tr><th>Mes</th><th>Año</th><th>Sueldo</th><th>Pago</th><th>Interés</th><th>Actualiz. UMA</th><th>Capital</th><th>Saldo</th></tr>${meses}</table></div></details>
    <button type="button" class="btn" id="csv-amort">Descargar tabla (CSV)</button>
-   <p class="hint">Supuestos: UMA real hasta 2026 y después el escenario elegido; el sueldo sube ≈${(r.crec_sueldo * 100).toFixed(1)} % al año; retención de 30 %; el excedente se abona a capital (confírmalo con FOVISSSTE). Es una estimación: tu estado de cuenta manda.</p></div>`;
+   <div class="hint"><strong>Supuestos:</strong><ul>${r.supuestos.map(t => `<li>${esc(t)}</li>`).join('')}<li>UMA real hasta 2026 y después el escenario elegido. Es una estimación: tu estado de cuenta manda.</li></ul></div></div>`;
   $('#csv-amort').onclick = () => {
     const cab = 'mes,anio,sueldo,pago,pago_requerido,interes,actualizacion_uma,capital,saldo\n';
     const cuerpo = r.filas.map(f => [f.mes, f.anio, f.sueldo, f.pago, f.pago_requerido, f.interes, f.actualizacion_uma, f.capital, f.saldo].join(',')).join('\n');
@@ -283,15 +284,23 @@ function renderAmort(r) {
     a.download = 'tabla_amortizacion.csv'; a.click(); URL.revokeObjectURL(a.href);
   };
 }
+$('#a-sit').addEventListener('change', ev => {
+  const pens = ev.target.value === 'pensionado';
+  document.querySelectorAll('#form-amort .si-pens').forEach(e => { e.hidden = !pens; });
+  document.querySelectorAll('#form-amort .si-activo').forEach(e => { e.hidden = pens; });
+});
 $('#form-amort').addEventListener('submit', async ev => {
   ev.preventDefault();
   const f = ev.target, err = $('#err-amort'), btn = f.querySelector('button[type=submit]');
   err.textContent = ''; btn.disabled = true;
   try {
     const v = n => f.elements[n].value;
-    const cuerpo = {sueldo: Number(v('sueldo')), anio_inicio: Number(v('anio_inicio')), plazo_anios: Number(v('plazo_anios')),
-      tasa_real: Number(v('tasa_real')), escenario: v('escenario'), monto: v('monto') ? Number(v('monto')) : null};
-    renderAmort(await api('/api/amortizacion', cuerpo));
+    const num = n => v(n) ? Number(v(n)) : null;
+    const pens = v('situacion') === 'pensionado';
+    const cuerpo = {anio_inicio: Number(v('anio_inicio')), plazo_anios: Number(v('plazo_anios')), tasa_real: Number(v('tasa_real')),
+      escenario: v('escenario'), monto: num('monto'), sueldo_inicial: num('sueldo_inicial'),
+      sueldo: pens ? null : num('sueldo'), pensionado_desde: pens ? num('pensionado_desde') : null, pension_hoy: pens ? num('pension_hoy') : null};
+    renderAmort(await api('/api/amortizacion', cuerpo), cuerpo);
   } catch (e) { err.textContent = e.message; }
   finally { btn.disabled = false; }
 });
