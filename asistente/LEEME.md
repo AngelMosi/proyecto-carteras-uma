@@ -89,15 +89,20 @@ etiqueta (va en el nombre del archivo de resultados):
    python -m asistente.evaluar --hilos 1,4 --etiqueta gpu
    ```
    Mientras corre, en otra terminal `ollama ps` muestra cuánto del modelo está en la GPU (columna PROCESSOR).
-2. **Solo procesador, para comparar.** Cierra la ventana de `ollama serve` (Ctrl + C) y vuelve a abrirlo sin GPU:
+2. **Solo procesador, para comparar.** Apagar la GPU con `CUDA_VISIBLE_DEVICES` **no funciona en Windows** (el modelo
+   sigue en la GPU). Lo que sí funciona es crear una copia del modelo que no use la GPU (`num_gpu 0`). Con
+   `ollama serve` todavía abierto, en la terminal de VS Code:
    ```
-   $env:OLLAMA_NUM_PARALLEL=4; $env:CUDA_VISIBLE_DEVICES="-1"; ollama serve
+   Set-Content -Path Modelfile-cpu -Value "FROM turintech/nemotron-3.5-bolt-e4b-artemis:q4_k_xl`nPARAMETER num_gpu 0"
+   ollama create nemotron-cpu -f Modelfile-cpu
+   python -m asistente.evaluar --hilos 1,4 --etiqueta solo-cpu --modelos nemotron-cpu
    ```
-   ```
-   python -m asistente.evaluar --hilos 1,4 --etiqueta solo-cpu
-   ```
-3. Al terminar, vuelve a abrir Ollama normal. Los cuatro resultados quedan en `asistente/evaluacion/resultados/`
-   (`..._1h_gpu.md`, `..._4h_gpu.md`, `..._1h_solo-cpu.md`, `..._4h_solo-cpu.md`).
+   Mientras corre, `ollama ps` debe decir **100% CPU**. Es lenta (unos 17 minutos en total).
+3. Al terminar: `ollama rm nemotron-cpu`, borra `Modelfile-cpu`, cierra `ollama serve` (Ctrl + C) y vuelve a abrir
+   Ollama normal. Los cuatro resultados quedan en `asistente/evaluacion/resultados/` (`..._1h_gpu.md`, `..._4h_gpu.md`,
+   `..._1h_solo-cpu.md`, `..._4h_solo-cpu.md`).
+4. `python scripts/hpc_asistente.py` arma la tabla y la gráfica de la comparación. Resultados e interpretación:
+   `docs/hpc.md`, prueba 3 (con GPU y cuatro a la vez, 9.5 veces más rápido que solo con procesador).
 
 ## Privacidad
 
