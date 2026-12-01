@@ -206,11 +206,12 @@ def _por_categoria(filas: list[dict]) -> list[str]:
     return out
 
 
-def guardar(filas, res, cfg, hilos, carga_s, memoria, sin_modelo) -> Path:
+def guardar(filas, res, cfg, hilos, carga_s, memoria, sin_modelo, etiqueta: str = '') -> Path:
     SALIDA.mkdir(parents=True, exist_ok=True)
     modelo = 'sin-modelo' if sin_modelo else re.sub(r'[^A-Za-z0-9.-]+', '-', cfg['model'].split('/')[-1])
     # Sin with_suffix: el punto de «3.5» en el nombre del modelo se confundía con la extensión y cortaba el nombre.
-    base = SALIDA / f"{datetime.now():%Y-%m-%d_%H%M}_{modelo}_{hilos}h"
+    marca = ('_' + re.sub(r'[^A-Za-z0-9.-]+', '-', etiqueta)) if etiqueta else ''
+    base = SALIDA / f"{datetime.now():%Y-%m-%d_%H%M}_{modelo}_{hilos}h{marca}"
     csv_ruta, md_ruta = Path(f'{base}.csv'), Path(f'{base}.md')
     with open(csv_ruta, 'w', encoding='utf-8-sig', newline='') as f:     # utf-8-sig: Excel lo abre con acentos
         w = csv.DictWriter(f, fieldnames=list(filas[0]))
@@ -218,7 +219,7 @@ def guardar(filas, res, cfg, hilos, carga_s, memoria, sin_modelo) -> Path:
         w.writerows(filas)
     lineas = [f"# Evaluación del asistente · {datetime.now():%Y-%m-%d %H:%M}", '',
               f"- Modelo: {'ninguno (solo rutas)' if sin_modelo else cfg['label'] + ' · ' + cfg['model']}",
-              f"- Hilos: {hilos} · OLLAMA_NUM_PARALLEL={os.environ.get('OLLAMA_NUM_PARALLEL', 'no definido')}",
+              f"- Hilos: {hilos} · Corrida: {etiqueta or 'sin etiqueta'}",
               f"- Equipo: {platform.platform()} · {os.cpu_count()} núcleos lógicos",
               f"- Carga inicial del modelo: {carga_s:.1f} s" if carga_s else '- Carga inicial del modelo: no medida',
               '- Memoria del modelo en Ollama: ' + ('; '.join(f"{m['modelo']}: {m['total_gb']} GB en total, {m['gpu_gb']} GB en GPU" for m in memoria) or 'no disponible'),
@@ -243,6 +244,7 @@ def main(argv=None) -> int:
     ap.add_argument('--hilos', default='1', help='niveles de concurrencia separados por coma, por ejemplo 1,4')
     ap.add_argument('--sin-modelo', action='store_true', help='solo revisa las rutas; no llama a ningún modelo')
     ap.add_argument('--banco', default=str(BANCO))
+    ap.add_argument('--etiqueta', default='', help='nombre de la corrida, por ejemplo gpu-paralelo4 o solo-cpu (va en el archivo y el resumen)')
     a = ap.parse_args(argv)
 
     banco = cargar_banco(Path(a.banco))
@@ -262,7 +264,7 @@ def main(argv=None) -> int:
         for h in hilos:
             filas, total = correr(banco, cfg, h, transport, a.sin_modelo)
             res = resumir(filas, total)
-            base = guardar(filas, res, cfg, h, carga, memoria_ollama(cfg) if not a.sin_modelo else [], a.sin_modelo)
+            base = guardar(filas, res, cfg, h, carga, memoria_ollama(cfg) if not a.sin_modelo else [], a.sin_modelo, a.etiqueta)
             print(json.dumps(res, ensure_ascii=False, indent=1))
             print('Resultados en', base)
     return 0

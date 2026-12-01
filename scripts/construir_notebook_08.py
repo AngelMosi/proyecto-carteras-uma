@@ -446,9 +446,72 @@ with open(PROCESSED / 'crisis_resumen.json', 'w', encoding='utf-8') as fh:
               fh, ensure_ascii=False, indent=1, default=float)
 for k, v in resumen.items():
     print(f"{k.replace('_', ' ').upper()}: {v}\\n")"""),
+md("""### 9.1 Versión visual (dashboard simplificado)
+
+El PP pide el informe ejecutivo como una versión resumida y visual. La figura responde en una página las cuatro preguntas: qué pasó, qué se está haciendo, qué impacto tendrá en los deudores y cuánto costará."""),
+code("""fig = plt.figure(figsize=(16, 9))
+gs = fig.add_gridspec(2, 2, hspace=0.55, wspace=0.28, top=0.84, bottom=0.07, left=0.06, right=0.97)
+fig.text(0.06, 0.95, 'Informe de crisis · modelo de alerta temprana', fontsize=22, fontweight='bold', color=TINTA2)
+fig.text(0.06, 0.905, f"Con datos de hace seis meses el modelo detecta {f['recall_pct']:.0f}% de las familias que se van a deteriorar, en lugar de {100 * b['recall']:.0f}%. "
+                      'La causa es el atraso de los datos, no el modelo.', fontsize=13, color=TINTA2)
+
+# 1. ¿Qué pasó?
+ax = fig.add_subplot(gs[0, 0])
+d = sens[sens['falla'] == 'atraso']
+ax.plot(d['nivel'], d['recall_pct'], marker='o', color=NARANJA, lw=2.5, label='Datos sin actualizar')
+dfal = sens[sens['falla'] == 'faltantes'].set_index('nivel')['recall_pct']
+for xv, yv in zip(d['nivel'], d['recall_pct']):
+    ax.annotate(f'{yv:.0f}%', (xv, yv), xytext=(0, 8), textcoords='offset points', ha='center', fontsize=10, color=TINTA2)
+ax.set_xticks(RETRASOS, [f'{r} m' for r in RETRASOS]); ax.set_ylim(0, 100); ax.yaxis.set_major_formatter(pct)
+ax.set_title('¿Qué pasó? Cada mes sin actualizar, el modelo detecta menos', fontsize=13)
+ax.set_xlabel('meses de atraso de los datos'); ax.set_ylabel('familias detectadas')
+ax.text(0.02, 0.06, f"En cambio, con 70 % de faltantes en ingreso y antigüedad detecta {dfal.loc[70]:.0f}%\\ny los atípicos casi no mueven el resultado.",
+        transform=ax.transAxes, fontsize=10, color=AZUL)
+
+# 2. ¿A quién afecta?
+ax = fig.add_subplot(gs[0, 1])
+filas_g = [('situacion_t0: Fuera del servicio', 'Salieron del servicio'), ('situacion_t0: Pensionado', 'Pensionados'),
+           ('ingreso: Hasta 2.6 UMA', 'Ingresos de hasta 2.6 UMA'), ('situacion_t0: Activo', 'Trabajadores en activo')]
+yy = np.arange(len(filas_g))
+ax.barh(yy - 0.2, [grupos.loc[k, 'recall_base_pct'] for k, _ in filas_g], height=0.38, color=AQUA, label='Datos al día')
+ax.barh(yy + 0.2, [grupos.loc[k, 'recall_falla_pct'] for k, _ in filas_g], height=0.38, color=NARANJA, label='Con las fallas')
+for i, (k, _) in enumerate(filas_g):
+    ax.text(grupos.loc[k, 'recall_base_pct'] + 1, i - 0.2, f"{grupos.loc[k, 'recall_base_pct']:.0f}%", va='center', fontsize=9, color=TINTA2)
+    ax.text(grupos.loc[k, 'recall_falla_pct'] + 1, i + 0.2, f"{grupos.loc[k, 'recall_falla_pct']:.0f}%", va='center', fontsize=9, color=TINTA2)
+ax.set_yticks(yy, [n for _, n in filas_g]); ax.invert_yaxis(); ax.set_xlim(0, 112); ax.set_xticks([0, 25, 50, 75, 100]); ax.xaxis.set_major_formatter(pct)
+ax.set_title('¿A quién afecta? A quien cambió de situación y a ingresos bajos', fontsize=13); ax.set_xlabel('familias detectadas')
+ax.legend(loc='lower right', fontsize=9); ax.grid(axis='y', visible=False)
+
+# 3. ¿Qué se está haciendo? Opciones
+ax = fig.add_subplot(gs[1, 0])
+opc = ['A. Continuar sin cambios', 'B. Suspender todo', 'C. Continuar con salvaguardas (modelo ajustado al atraso)', 'Meta: datos actualizados']
+etq = ['A. Continuar sin cambios', 'B. Suspender todo', 'C. Con salvaguardas (recomendada)', 'Meta: datos al día']
+col = [MUTED, MUTED, AMARILLO, AQUA]
+vals = [decision.loc[o, 'casos_detectados_pct'] for o in opc]
+ax.barh(range(4), vals, color=col)
+for i, o in enumerate(opc):
+    ax.text(vals[i] + 1, i, f"{vals[i]:.0f}% · {decision.loc[o, 'no_detectados_pais']:,.0f} familias sin alerta", va='center', fontsize=9.5, color=TINTA2)
+ax.set_yticks(range(4), etq); ax.invert_yaxis(); ax.set_xlim(0, 125); ax.set_xticks([0, 25, 50, 75, 100]); ax.xaxis.set_major_formatter(pct)
+ax.set_title('¿Qué se está haciendo? Seguir, con salvaguardas, mientras se actualizan los datos', fontsize=13)
+ax.set_xlabel('familias detectadas (estimación nacional de familias en riesgo sin alerta)'); ax.grid(axis='y', visible=False)
+
+# 4. ¿Cuánto cuesta y quién paga?
+ax = fig.add_subplot(gs[1, 1]); ax.axis('off')
+ax.set_title('¿Cuánto cuesta y quién paga?', fontsize=13, loc='left')
+lineas = [(f"${tareas['costo_pesos'].sum():,.0f}", f"corrección, mantenimiento y seguridad ({tareas['horas'].sum():,.0f} horas, una vez)"),
+          (f"${revision['costo_pesos'].iloc[0]:,.0f} al mes", f"revisión humana de unas {alertas_mes:,.0f} alertas mientras dura la transición"),
+          ('La institución', 'paga: es un costo del proceso de datos, no de las personas acreditadas')]
+for i, (grande, chico) in enumerate(lineas):
+    ax.text(0.0, 0.86 - i * 0.2, grande, fontsize=17, fontweight='bold', color=NARANJA if i < 2 else TINTA2, transform=ax.transAxes)
+    ax.text(0.0, 0.79 - i * 0.2, chico, fontsize=10.5, color=TINTA2, transform=ax.transAxes)
+ax.text(0.0, 0.12, 'Salvaguardas: revisión humana de cada alerta · la alerta nunca se usa para negar un apoyo ·\\n'
+                   'registros incompletos sin decisión automática · al actualizar los datos se vuelve al modelo original',
+        fontsize=9.5, color=MUTED, transform=ax.transAxes)
+ax.text(0.0, -0.02, f'Costos con un supuesto de ${COSTO_HORA} por hora. Datos microsimulados (notebook 05).', fontsize=8.5, color=MUTED, transform=ax.transAxes)
+guardar(fig, '08_informe_ejecutivo.png'); plt.show()"""),
 md("""**Limitaciones.** Los datos son microsimulados (notebook 05) y la prueba tiene unos 290 casos: las cifras por grupo pequeño (bajas del servicio, ingresos bajos) son inestables y sirven para mostrar la dirección del efecto. Los faltantes y atípicos se generaron con supuestos declarados (proporciones y a quién afectan); con datos reales la proporción y el patrón deben medirse. Los costos son estimaciones en horas-persona con un costo por hora supuesto. No se modela la volatilidad económica que el incidente menciona más allá de lo que ya incluye la historia real de la UMA; el monitoreo de la sección 5 es la defensa ante ella.
 
-**Archivos que genera:** `data/processed/crisis_escenarios.csv`, `crisis_sensibilidad.csv`, `crisis_grupos.csv`, `crisis_monitoreo.csv`, `crisis_correcciones.csv`, `crisis_decision.csv`, `crisis_costos.csv`, `crisis_resumen.json`; figuras `figures/08_matrices_confusion.png` y `08_sensibilidad.png`."""),
+**Archivos que genera:** `data/processed/crisis_escenarios.csv`, `crisis_sensibilidad.csv`, `crisis_grupos.csv`, `crisis_monitoreo.csv`, `crisis_correcciones.csv`, `crisis_decision.csv`, `crisis_costos.csv`, `crisis_resumen.json`; figuras `figures/08_matrices_confusion.png`, `08_sensibilidad.png` y `08_informe_ejecutivo.png`."""),
 ]
 nb = nbf.v4.new_notebook(cells=celdas, metadata={"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
                                                  "language_info": {"name": "python"}})
