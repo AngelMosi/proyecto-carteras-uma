@@ -191,7 +191,7 @@ def costo_total(pregunta: str) -> str | None:
 
 
 # ---------------------------------------------------------------- «tengo un crédito desde 2015 y no baja mi deuda»
-_INT_AMORT = re.compile(r'(tabla de amortizacion|amortizacion|he pagado|llevo pagando|me han retenido|me retienen|ilusion de pago.{0,80}(sueldo|gano)|(sueldo|gano).{0,120}(desde|en) (el )?((?<!\d)20[0-2]\d(?!\d))|desde (el )?(?<!\d)20[0-2]\d(?!\d).{0,200}(sueldo|gano|retenido|retienen)|no (ha )?baj(a|ado) (mi )?deuda)')
+_INT_AMORT = re.compile(r'(tabla de amortizacion|amortizacion|he pagado|llevo pagando|me han retenido|me retienen|ilusion de pago.{0,80}(sueldo|gano)|(sueldo|gano).{0,120}(desde|en) (el )?((?<!\d)20[0-2]\d(?!\d))|desde (el )?(?<!\d)20[0-2]\d(?!\d).{0,200}(sueldo|gano|retenido|retienen)|no (ha )?baj(a|ado) (mi )?deuda|que (ha )?pasado con (mi )?credito|como va (mi )?credito|me prestaron.{0,80}(?<!\d)20[0-2]\d(?!\d)|(?<!\d)20[0-2]\d(?!\d).{0,120}me prestaron)')
 _ANIO = re.compile(r'(?:desde|en|del|de)\s+(?:el\s+)?((?<!\d)20[0-2]\d(?!\d))')
 _MONTO_ORIG = re.compile(r'(?:me prestaron|me dieron|monto (?:de|original)|credito de|prestamo de|solicite)\D{0,20}?' + _NUM)
 PIDE_AMORT = 'año en que empezó tu crédito'
@@ -233,9 +233,13 @@ def amortizacion_texto(pregunta: str, historial=None) -> str | None:
     previo = ''
     if historial:
         previo = _sin_acentos(' '.join(h.get('texto', '') for h in historial[-2:] if h.get('rol') == 'bot'))
-    pidio = _sin_acentos(PIDE_AMORT) in previo
+    pidio = _sin_acentos(PIDE_AMORT) in previo or 'te armo la tabla de amortizacion' in previo
     if not (_INT_AMORT.search(q) or (pidio and re.search(r'\d', q))):
         return None
+    if pidio:
+        # La persona contesta lo que le faltaba: se junta con lo que ya había dicho (año, monto) para no volver a pedirlo.
+        antes = _palabras_a_numeros(_sin_acentos(' '.join(h.get('texto', '') for h in (historial or [])[-4:] if h.get('rol') == 'user')))
+        q = antes + ' ' + q
     # «¿por qué mi deuda es mayor si siempre he pagado?» sin ningún dato es una pregunta general: la contestan las
     # fuentes. Solo se piden datos si la persona pidió la tabla o ya dio un año o un sueldo.
     if not (pidio or re.search(r'amortizacion', q) or re.search(r'\d', q)):
@@ -248,10 +252,6 @@ def amortizacion_texto(pregunta: str, historial=None) -> str | None:
         sin = re.sub(r'(?<!\d)20[0-2]\d(?!\d)|\d{1,2}\s*anos|\d+\s*%', ' ', q)
         c = [_a_numero(x.group(1), x.group(2)) for x in re.finditer(_NUM, sin)]
         sueldo = c[0] if c else None
-    if not sueldo or not (3000 <= sueldo <= 500_000) or not anio:
-        return ('Con gusto te armo la tabla de amortización de tu crédito. Necesito: tu sueldo básico mensual, el ' + PIDE_AMORT +
-                ' y el plazo en años (si no lo sabes, uso 30). Si lo recuerdas, también cuánto te prestaron. '
-                'Ejemplo: «mi sueldo es 20,000, mi crédito empezó en 2016 a 30 años». Si el sueldo que me dices era el de cuando lo pediste, agrega «sueldo inicial».')
     mp = _PLAZO.search(q)
     plazo = min(max(int(mp.group(1)), 5), 30) if mp else 30
     mo = _MONTO_ORIG.search(q)
@@ -259,6 +259,23 @@ def amortizacion_texto(pregunta: str, historial=None) -> str | None:
     mt = _TASA.search(q)
     tasa = float(mt.group(1)) / 100 if mt else 0.04
     inicial = bool(re.search(r'sueldo inicial|cuando (lo )?(pedi|solicite)|al pedirlo|al inicio', q))
+    if sueldo is not None and not (3000 <= sueldo <= 500_000):
+        sueldo = None
+    nota_sueldo = ''
+    if not sueldo and monto and anio:
+        # Sin sueldo, pero con lo que le prestaron: FOVISSSTE presta lo que alcanza a pagar el 30 % del sueldo, así que
+        # el sueldo de aquel año se estima al revés, a partir de la mensualidad que pide ese monto.
+        sueldo = pago_fijo(monto, tasa, plazo) / C.DESCUENTO_NOMINA
+        inicial = True
+        nota_sueldo = (f" Como no me dijiste tu sueldo, supuse que te prestaron lo máximo para tu sueldo de entonces: ${monto:,.0f} a {plazo} años "
+                       f"piden ${pago_fijo(monto, tasa, plazo):,.0f} al mes, el 30 % de un sueldo básico de unos ${sueldo:,.0f}. "
+                       "Si me dices tu sueldo de hoy, lo afino.")
+    if not sueldo or not anio:
+        tengo = '; '.join(filter(None, [f'tu crédito empezó en {anio}' if anio else '', f'te prestaron ${monto:,.0f}' if monto else '']))
+        falta = ' y '.join(filter(None, ['tu sueldo básico mensual o cuánto te prestaron' if not sueldo else '', 'el ' + PIDE_AMORT if not anio else '']))
+        return ('Con gusto te armo la tabla de amortización de tu crédito. ' + (f'Ya tengo: {tengo}. ' if tengo else '') + f'Me falta: {falta}. '
+                'El plazo, si no lo sabes, lo tomo de 30 años. '
+                'Ejemplo: «mi crédito empezó en 2010, me prestaron 600,000» o «mi sueldo es 20,000, mi crédito empezó en 2016 a 30 años».')
     esc = A.tres_escenarios(sueldo=sueldo, anio_inicio=anio, plazo_anios=plazo, tasa_real=tasa, monto=monto, sueldo_es_inicial=inicial)
     r = esc['medio']
     nota_anio = (f' (la serie del proyecto empieza en {A.ANIO_MIN}, así que tomé {A.ANIO_MIN} como primer año)' if anio < A.ANIO_MIN else
@@ -285,7 +302,7 @@ def amortizacion_texto(pregunta: str, historial=None) -> str | None:
         fin.append(f"– {nombre}: " + (f"terminas de pagar en {e['anio_inicio'] + (e['liquida_en_meses'] - 1) // 12} (a los {e['liquida_en_meses'] // 12} años y {e['liquida_en_meses'] % 12} meses)"
                                       if e['liquida_en_meses'] else f"a los {len(e['filas']) // 12} años aún debes ${e['saldo_final']:,.0f}"))
     return (f"Armé la tabla de tu crédito en veces la unidad desde {r['anio_inicio']}{nota_anio}, con sueldo hoy de ${r['sueldo_hoy']:,.0f} (en {r['anio_inicio']} serían ≈${r['sueldo_inicial']:,.0f}), "
-            f"retención del 30 %, plazo de {plazo} años y tasa real de {tasa * 100:.0f} %. {nota_monto}\n\n" + '\n'.join(lin) + veredicto + exceso +
+            f"retención del 30 %, plazo de {plazo} años y tasa real de {tasa * 100:.0f} %. {nota_monto}{nota_sueldo}\n\n" + '\n'.join(lin) + veredicto + exceso +
             "\n\nHacia adelante:\n" + '\n'.join(fin) +
             "\n\nSupuestos: tu sueldo sube cada año como el del sector público (≈" f"{r['crec_sueldo'] * 100:.1f} %), la UMA hasta 2026 es la real y después sigue cada escenario, y el excedente se abona a capital "
             "(confírmalo con FOVISSSTE). Para exactitud, compara con tu estado de cuenta: si me dices tu saldo real de hoy, lo uso para recalcular. "

@@ -160,3 +160,19 @@ def test_tengo_trae_totales_con_el_mismo_saldo():
 def test_corpus_responde_por_que_uma_presta_mas():
     hits = rag.get_index().search('¿Por qué en UMA me prestan más que en pesos?')
     assert hits[0][1]['section'] == '¿Por qué en UMA me prestan más que en pesos?'
+
+
+# 12. Quien da año y monto (sin sueldo) recibe su tabla; si falta algo, no se le vuelve a pedir lo que ya dijo
+def test_tabla_con_anio_y_monto_sin_sueldo():
+    q = ('Tengo un crédito FOVISSSTE desde 2010, me prestaron 600,000 porque era para lo que calificaba '
+         'y llevo pagándolo desde entonces, ¿qué ha pasado con mi crédito?')
+    r = T.responder(q)
+    assert r and 'desde 2010' in r and 'Monto original: $600,000' in r and 'supuse que te prestaron lo máximo' in r
+
+
+def test_pide_solo_lo_que_falta_y_recuerda_lo_anterior():
+    q1 = 'Mi crédito es de 2010 y no ha bajado mi deuda'
+    r1 = T.responder(q1)
+    assert 'Ya tengo: tu crédito empezó en 2010' in r1 and 'Me falta: tu sueldo' in r1
+    r2 = T.responder('gano 22,000', [{'rol': 'user', 'texto': q1}, {'rol': 'bot', 'texto': r1}])
+    assert r2 and 'desde 2010' in r2 and 'Hacia adelante' in r2
