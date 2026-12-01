@@ -42,6 +42,8 @@
 | 2026-11-30 | Modelo del asistente: Nemotron 3.5 Bolt E4B q4_k_xl, 100 % local con Ollama; NVIDIA en la nube solo para comparar | Privacidad de los acreditados (LFPDPPP): las preguntas no salen de la computadora. q4 en lugar de q3 porque en un modelo de unos 4B la cuantización a 3 bits pierde calidad en español | Angel |
 | 2026-11-30 | El asistente toma tasas y reglas de `src/` (programas y microsim) en lugar de copiarlas | Una sola fuente: si se corrige una regla, el asistente y los notebooks no se contradicen | Angel |
 | 2026-11-30 | Banco de 37 preguntas y `python -m asistente.evaluar` como evaluación del asistente | Métricas reproducibles de rutas, contenido, cifras sin fuente, tiempos y memoria; base para comparar q3 contra q4 y para la prueba de concurrencia de HPC | Angel |
+| 2026-12-01 | La tabla del asistente pregunta antes de calcular: año, monto o sueldo de entonces, y sueldo o pensión de hoy | Según FOVISSSTE (programa de reestructura), el descuento es el 30 % del sueldo básico vigente y la obligación se fija en UMA con el sueldo al originar; el resultado depende de cómo cambió el ingreso, sobre todo al pensionarse. Si falta un dato, se calcula con supuestos declarados | Angel |
+| 2026-12-01 | La tabla del asistente cuenta la aportación de la dependencia (10.7 % del descuento, dato de TFOVIS 14U) mientras la persona trabaja | Así lo hace la microsimulación (`src/microsim.py`) y lo indican las fuentes sobre la Subcuenta de Vivienda | Angel |
 
 ## Decisiones pendientes
 
@@ -50,6 +52,7 @@
 | Visto bueno del profesorado a la microsimulación | Presentar qué es oficial, qué es dato, qué se calibró y qué es supuesto (`docs/sustento_parametros.md`); las métricas miden el método, no el desempeño con acreditados reales | Angel | 19 de noviembre |
 | Conectar el perfil del SNIIV a la microsimulación | Hecho el 22 de noviembre: notebooks 05 a 07 regenerados con el perfil nacional por año de origen. Opcional: usar el perfil por entidad (`cve_ent`) | Daniel | Cerrada |
 | Confirmar en el DOF las reglas de 2026 no publicadas en notas | Definición de los grupos de pago inicial, cálculo de la quita y cómo se cobra el pago por encima de 30 % del sueldo | Daniela | 20 de noviembre |
+| Cómo aplica FOVISSSTE el excedente cuando el 30 % del sueldo supera la obligación (¿a capital?) | Contrato o consulta directa; no se encontró en fuentes oficiales (1-dic-2026). El asistente lo trata como abono a capital y lo avisa | Daniela | Por confirmar |
 | Monto real de las pensiones | Anuario estadístico del ISSSTE; es el supuesto con más efecto en el deterioro de pensionados | Daniela | 20 de noviembre |
 | Modelo de lenguaje del chatbot | Decidido el 30 de noviembre: Nemotron 3.5 Bolt q4_k_xl local con Ollama. Pendiente: confirmar con Diego y el profesor de Cómputo Cognitivo, y revisar licencia y procedencia del empaquetado de TurinTech | Diego, con el profesor de Cómputo Cognitivo | Por confirmar |
 | Cómo acotar la mora a CDMX | Decidido el 22 de noviembre: la ciudad es un segmento de la cartera simulada y la limitación se declara. Opcional: pedir por transparencia los beneficiarios por entidad para una primera comprobación local | Daniela | 18 de noviembre |

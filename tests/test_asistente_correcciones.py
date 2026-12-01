@@ -10,8 +10,11 @@ from src import microsim as M, programas as P
 
 # 1. Créditos anteriores a 2016: se reconocen y la tabla usa el salario mínimo como unidad hasta 2015
 def test_credito_de_2009_se_reconoce():
-    r = T.responder('tengo un crédito desde 2009 y gano 20000, no baja mi deuda')
-    assert r and 'Hacia adelante' in r and 'desde 2009' in r and 'salario mínimo' in r
+    q = 'tengo un crédito desde 2009 y gano 20000, no baja mi deuda'
+    r = T.responder(q)
+    assert 'Ya tengo: tu crédito empezó en 2009; hoy ganas $20,000' in r
+    r2 = T.responder('no sé', [{'rol': 'user', 'texto': q}, {'rol': 'bot', 'texto': r}])
+    assert r2 and 'Hacia adelante' in r2 and 'desde 2009' in r2 and 'salario mínimo' in r2
 
 
 def test_tabla_desde_2007_usa_salario_minimo():
@@ -23,12 +26,14 @@ def test_tabla_desde_2007_usa_salario_minimo():
 
 
 def test_anio_anterior_a_la_serie_se_ajusta_con_aviso():
-    r = T.responder('mi credito empezo en 2003, mi sueldo es de 15,000 a 30 años, no ha bajado mi deuda')
+    q = 'mi credito empezo en 2003, me prestaron 300,000, mi sueldo es de 15,000 a 30 años, no ha bajado mi deuda'
+    r = T.responder(q)
     assert r and 'empieza en 2007' in r
 
 
 def test_sueldo_no_se_confunde_con_anio():
-    assert T._datos_tabla('mi sueldo es de 20000 y empece en 2016') == (2016, 20000.0)
+    d = T._datos_credito('mi sueldo es de 20000 y empece en 2016')
+    assert d['anio'] == 2016 and d['sueldo_hoy'] == 20000.0
 
 
 # 2. Varios plazos en una sola frase
@@ -109,7 +114,7 @@ def test_reglas_vienen_de_src():
 # 8. Una pregunta general sin datos la contestan las fuentes, no la calculadora
 def test_pregunta_general_no_la_intercepta_la_calculadora():
     assert T.responder('¿Por qué mi deuda es mayor que lo que me prestaron si siempre he pagado?') is None
-    assert 'año en que empezó tu crédito' in T.responder('quiero mi tabla de amortizacion')
+    assert '¿En qué año empezó tu crédito?' in T.responder('quiero mi tabla de amortizacion')
 
 
 # 9. Ajustes tras la primera evaluación con Nemotron q4 (30-nov-2026)
@@ -167,12 +172,62 @@ def test_tabla_con_anio_y_monto_sin_sueldo():
     q = ('Tengo un crédito FOVISSSTE desde 2010, me prestaron 600,000 porque era para lo que calificaba '
          'y llevo pagándolo desde entonces, ¿qué ha pasado con mi crédito?')
     r = T.responder(q)
-    assert r and 'desde 2010' in r and 'Monto original: $600,000' in r and 'supuse que te prestaron lo máximo' in r
+    assert 'Ya tengo: tu crédito empezó en 2010; te prestaron $600,000' in r and '¿Sigues trabajando o ya te pensionaste?' in r
+    r2 = T.responder('no sé', [{'rol': 'user', 'texto': q}, {'rol': 'bot', 'texto': r}])
+    assert 'desde 2010' in r2 and 'te prestaron $600,000' in r2 and 'suponiendo que era el máximo para tu sueldo' in r2
 
 
 def test_pide_solo_lo_que_falta_y_recuerda_lo_anterior():
     q1 = 'Mi crédito es de 2010 y no ha bajado mi deuda'
     r1 = T.responder(q1)
-    assert 'Ya tengo: tu crédito empezó en 2010' in r1 and 'Me falta: tu sueldo' in r1
+    assert 'Ya tengo: tu crédito empezó en 2010' in r1 and '¿Cuánto te prestaron' in r1
     r2 = T.responder('gano 22,000', [{'rol': 'user', 'texto': q1}, {'rol': 'bot', 'texto': r1}])
-    assert r2 and 'desde 2010' in r2 and 'Hacia adelante' in r2
+    assert r2 and 'desde 2010' in r2 and 'Hacia adelante' in r2 and 'hoy ganas ≈$22,000' in r2
+
+
+# 13. Datos del crédito (1-dic-2026): descuento = 30 % del sueldo o pensión de cada momento; obligación fija en UMA desde el origen
+def test_con_todos_los_datos_calcula_sin_preguntar():
+    q = ('Tengo un crédito desde 2012, me prestaron 500,000, mi sueldo era 10,000 cuando lo pedí y hoy gano 21,000, sigo trabajando. '
+         '¿Qué ha pasado con mi crédito?')
+    r = T.responder(q)
+    assert 'Me falta' not in r and 'Hacia adelante' in r and 'te prestaron $500,000;' in r and 'era ≈$10,000;' in r
+    assert 'tu sueldo creció' in r                                       # usa el crecimiento real, no el promedio
+
+
+def test_pensionado_paga_con_su_pension_y_acumula_adeudo():
+    q = 'Me prestaron 450,000 en 2011, me pensioné en 2021 y recibo 8,000 de pensión. ¿Qué ha pasado con mi crédito?'
+    d = T._datos_credito(T._palabras_a_numeros(T._sin_acentos(q)))
+    assert (d['anio'], d['monto'], d['pensionado_desde'], d['pension'], d['situacion']) == (2011, 450_000, 2021, 8_000, 'pensionado')
+    r = T.responder(q)
+    assert '(30 % de tu pensión)' in r and 'DETERIORADO' in r and 'te pensionaste en 2021' in r
+
+
+def test_compara_con_el_estado_de_cuenta():
+    q = ('Mi crédito empezó en 2014, me prestaron 400,000, hoy gano 18,000, sigo trabajando y mi estado de cuenta dice 390,000. '
+         '¿Qué ha pasado con mi crédito?')
+    r = T.responder(q)
+    assert 'Tu estado de cuenta dice $390,000' in r
+
+
+def test_simular_obligacion_real_con_monto_y_sueldo():
+    # Pidió menos del máximo: su obligación es menor que el 30 % de su sueldo de entonces
+    r = A.simular(monto=300_000, sueldo_inicial=12_000, sueldo=24_000, anio_inicio=2015)
+    assert r['filas'][0]['pago_requerido'] < 0.30 * 12_000 and r['crec_sueldo_real'] == pytest.approx((24_000 / 12_000) ** (1 / 11) - 1)
+    assert not r['monto_estimado'] and not r['sueldo_inicial_estimado']
+
+
+def test_simular_pension_sube_con_la_uma_y_cambia_el_descuento():
+    r = A.simular(monto=450_000, anio_inicio=2011, pensionado_desde=2021, pension_hoy=8_000)
+    f20 = next(f for f in r['filas'] if f['anio'] == 2020)
+    f22 = next(f for f in r['filas'] if f['anio'] == 2022)
+    assert f20['situacion'] == 'Activo' and f22['situacion'] == 'Pensionado'
+    assert r['pension_hoy'] == pytest.approx(8_000) and r['sueldo_hoy'] is None
+    assert r['estado_hoy'] == 'Deteriorado' and r['anio_deterioro'] >= 2021
+
+
+def test_api_amortizacion_acepta_pension():
+    from fastapi.testclient import TestClient
+    from asistente.app import app
+    b = {'anio_inicio': 2011, 'plazo_anios': 30, 'tasa_real': 4, 'monto': 450_000, 'pensionado_desde': 2021, 'pension_hoy': 8_000}
+    d = TestClient(app).post('/api/amortizacion', json=b, headers={'X-PP801': '1'}).json()
+    assert d['estado_hoy'] == 'Deteriorado' and d['supuestos'] and d['filas'][-1]['situacion'] == 'Pensionado'

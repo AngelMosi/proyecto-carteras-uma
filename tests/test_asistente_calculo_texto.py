@@ -65,12 +65,14 @@ def test_amortizacion_texto_ilusion_de_pago():
     q = ('tengo un credito desde el 2015, mi sueldo mensual es de 20,000 pesos y lo pago a 30 años, '
          'me han retenido mensualmente 30% de mi sueldo pero no ha bajado mi deuda')
     r = T.responder(q)
-    assert 'ilusión de pago' in r and 'Hacia adelante' in r and 'tasa real de 4 %' in r
+    assert 'Me falta' not in r or '¿Cuánto te prestaron' in r          # primero pregunta lo que falta
+    r2 = T.responder('no sé', [{'rol': 'user', 'texto': q}, {'rol': 'bot', 'texto': r}])
+    assert 'Hacia adelante' in r2 and 'Tasa real de 4 %' in r2 and '(estimado)' in r2
 
 
 def test_amortizacion_pide_datos():
     r = T.responder('quiero mi tabla de amortizacion')
-    assert r and 'año en que empezó tu crédito' in r
+    assert r and '¿En qué año empezó tu crédito?' in r
     hist = [{'rol': 'bot', 'texto': r}]
     r2 = T.responder('20000, 2016, 30 años', hist)
     assert r2 and 'Hacia adelante' in r2

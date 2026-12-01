@@ -54,16 +54,20 @@
    <button class="btn primary" type="submit">Ver mi crédito</button><p class="error" id="err-tengo" role="alert"></p></form>
   <div id="out-tengo"></div>
   <form id="form-amort" class="panel parameters"><h3>Tabla de amortización: mi crédito desde que empezó</h3>
-   <p class="hint">Si llevas años pagando y tu deuda casi no baja, aquí ves mes a mes por qué: intereses, actualización por UMA y lo que te retienen. Funciona sin saber tu saldo exacto.</p>
+   <p class="hint">Si llevas años pagando y tu deuda casi no baja, aquí ves mes a mes por qué: intereses, actualización por UMA y lo que te retienen. Te descuentan el 30 % de tu sueldo (o pensión) de cada momento, y lo que pide el crédito sube con la UMA: por eso importa cómo cambió tu ingreso.</p>
    <div class="parameter-grid">
-    <div><label for="a-sueldo">Sueldo básico mensual hoy ($)</label><input id="a-sueldo" name="sueldo" type="number" min="3000" step="any" required></div>
-    <div><label for="a-anio">Año en que empezó tu crédito</label><input id="a-anio" name="anio_inicio" type="number" min="2016" max="2026" step="1" value="2016" required></div>
+    <div><label for="a-anio">Año en que empezó tu crédito</label><input id="a-anio" name="anio_inicio" type="number" min="2007" max="2026" step="1" value="2016" required></div>
+    <div><label for="a-monto">Cuánto te prestaron ($)</label><input id="a-monto" name="monto" type="number" min="50000" step="any" placeholder="Si no lo sabes, déjalo vacío"></div>
+    <div><label for="a-sini">Tu sueldo básico cuando lo pediste ($)</label><input id="a-sini" name="sueldo_inicial" type="number" min="1000" step="any" placeholder="Opcional; mejor si sabes los dos"></div>
+    <div><label for="a-sit">Hoy</label><select id="a-sit" name="situacion"><option value="activo" selected>Sigo trabajando</option><option value="pensionado">Ya me pensioné</option></select></div>
+    <div class="si-activo"><label for="a-sueldo">Sueldo básico mensual hoy ($)</label><input id="a-sueldo" name="sueldo" type="number" min="3000" step="any" placeholder="El de tu talón, sin compensaciones"></div>
+    <div class="si-pens" hidden><label for="a-pdesde">Año en que te pensionaste</label><input id="a-pdesde" name="pensionado_desde" type="number" min="2007" max="2026" step="1"></div>
+    <div class="si-pens" hidden><label for="a-pension">Pensión mensual hoy ($)</label><input id="a-pension" name="pension_hoy" type="number" min="1000" step="any"></div>
     <div><label for="a-plazo">Plazo (años)</label><input id="a-plazo" name="plazo_anios" type="number" min="5" max="30" step="1" value="30" required></div>
     <div><label for="a-tasa">Tasa real (% anual)</label><input id="a-tasa" name="tasa_real" type="number" min="0" max="10" step="any" value="4" required></div>
-    <div><label for="a-monto">Monto que te prestaron ($, opcional)</label><input id="a-monto" name="monto" type="number" min="50000" step="any" placeholder="Si no lo sabes, lo estimo"></div>
     <div><label for="a-esc">Si la UMA sube en el futuro...</label><select id="a-esc" name="escenario"><option value="bajo">lo mínimo que ha subido</option><option value="medio" selected>como en promedio</option><option value="alto">lo máximo que ha subido</option></select></div>
    </div>
-   <p class="hint">Antes de 2016 no existía la UMA: si tu crédito es de 2015, usa 2016. El sueldo de años anteriores se calcula hacia atrás con el aumento promedio del sector público.</p>
+   <p class="hint">Desde 2007. Antes de 2016 tu crédito se actualizaba con el salario mínimo y desde 2016 con la UMA. Con cuánto te prestaron o tu sueldo de entonces se calcula el otro (suponiendo que te prestaron el máximo); con tu sueldo de entonces y el de hoy se usa lo que de verdad creció tu sueldo.</p>
    <button class="btn primary" type="submit">Ver mi tabla</button><p class="error" id="err-amort" role="alert"></p></form>
   <div id="out-amort"></div>
  </section>
@@ -108,4 +112,4 @@
   <div class="panel block article"><h3>Cifras de la CDMX</h3><p>Salen de una microsimulación calibrada con datos oficiales: son estimaciones, no créditos reales.</p></div>
  </section>
 </main></div>
-<script src="/static/app.js?v=8"></script></body></html>
+<script src="/static/app.js?v=9"></script></body></html>

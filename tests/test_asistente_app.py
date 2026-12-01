@@ -121,7 +121,7 @@ def test_api_amortizacion(client=None):
     r = c.post('/api/amortizacion', json=b, headers={'X-PP801': '1'})
     assert r.status_code == 200
     d = r.json()
-    assert len(d['explicacion']) >= 4 and d['saldo_hoy'] > d['monto'] and len(d['anual']) >= 10 and d['filas'][0]['mes'] == 1
+    assert len(d['explicacion']) >= 4 and d['saldo_hoy'] > 0.95 * d['monto'] and len(d['anual']) >= 10 and d['filas'][0]['mes'] == 1
     assert c.post('/api/amortizacion', json={**b, 'anio_inicio': 2005}, headers={'X-PP801': '1'}).status_code == 422
 
 
