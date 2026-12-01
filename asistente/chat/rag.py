@@ -449,7 +449,7 @@ def _respuesta_razonada(question, hits, cfg, transport, historial, caso):
 def _citas_legibles(texto, hits):
     """Cambia las citas numéricas [2] por el nombre de la sección («(fuente: Cómo funciona la UMA)»), que sí dice algo al usuario."""
     def nombre(i):
-        return hits[i - 1][1]['section'].strip().rstrip('?¿:.') if 1 <= i <= len(hits) else None
+        return hits[i - 1][1]['section'].strip().rstrip(':.') if 1 <= i <= len(hits) else None
 
     def sub(m):
         nombres = []

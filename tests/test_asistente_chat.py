@@ -128,7 +128,7 @@ def test_modo_razonado_usa_fragmentos_y_modelo():
 def test_citas_numericas_se_vuelven_nombres():
     hits = [(5, {'section': '¿Qué es la UMA?', 'source': 'a.md', 'text': ''}), (4, {'section': 'Tasas y plazos', 'source': 'b.md', 'text': ''})]
     t = rag._citas_legibles('La UMA sube cada año [1]. La tasa es real [1, 2] y [9].', hits)
-    assert '[' not in t and '(fuente: ¿Qué es la UMA)' in t and 'Tasas y plazos' in t
+    assert '[' not in t and '(fuente: ¿Qué es la UMA?)' in t and 'Tasas y plazos' in t
 
 
 def test_ollama_apaga_el_razonamiento():

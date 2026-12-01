@@ -209,8 +209,10 @@ def _por_categoria(filas: list[dict]) -> list[str]:
 def guardar(filas, res, cfg, hilos, carga_s, memoria, sin_modelo) -> Path:
     SALIDA.mkdir(parents=True, exist_ok=True)
     modelo = 'sin-modelo' if sin_modelo else re.sub(r'[^A-Za-z0-9.-]+', '-', cfg['model'].split('/')[-1])
+    # Sin with_suffix: el punto de «3.5» en el nombre del modelo se confundía con la extensión y cortaba el nombre.
     base = SALIDA / f"{datetime.now():%Y-%m-%d_%H%M}_{modelo}_{hilos}h"
-    with open(base.with_suffix('.csv'), 'w', encoding='utf-8-sig', newline='') as f:     # utf-8-sig: Excel lo abre con acentos
+    csv_ruta, md_ruta = Path(f'{base}.csv'), Path(f'{base}.md')
+    with open(csv_ruta, 'w', encoding='utf-8-sig', newline='') as f:     # utf-8-sig: Excel lo abre con acentos
         w = csv.DictWriter(f, fieldnames=list(filas[0]))
         w.writeheader()
         w.writerows(filas)
@@ -231,8 +233,8 @@ def guardar(filas, res, cfg, hilos, carga_s, memoria, sin_modelo) -> Path:
                 '' if f['ruta_ok'] else f"ruta {f['ruta']} (se esperaba {f['ruta_esperada']})", f['fallas'],
                 f"cifras sin fuente: {f['cifras_sin_fuente']}" if f['cifras_sin_fuente'] else '', f['error']]))
             lineas.append(f"- **{f['id']}. {f['pregunta']}** → {motivo}")
-    base.with_suffix('.md').write_text('\n'.join(lineas) + '\n', encoding='utf-8')
-    return base
+    md_ruta.write_text('\n'.join(lineas) + '\n', encoding='utf-8')
+    return md_ruta
 
 
 def main(argv=None) -> int:
@@ -262,7 +264,7 @@ def main(argv=None) -> int:
             res = resumir(filas, total)
             base = guardar(filas, res, cfg, h, carga, memoria_ollama(cfg) if not a.sin_modelo else [], a.sin_modelo)
             print(json.dumps(res, ensure_ascii=False, indent=1))
-            print('Resultados en', base.with_suffix('.md'))
+            print('Resultados en', base)
     return 0
 
 
