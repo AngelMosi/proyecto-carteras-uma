@@ -84,11 +84,16 @@ def _norm(text):
     return ''.join(c for c in unicodedata.normalize('NFKD', text.lower()) if not unicodedata.combining(c))
 
 
+# Sinónimos que la raíz de 6 letras no une: «me jubilé» debe encontrar las secciones de pensionados.
+_SINONIMOS = (('jubil', 'pensio'), ('retire', 'pensio'), ('retirad', 'pensio'))
+
+
 def tokens(text):
     out = []
     for w in re.findall(r'[a-z0-9]+', _norm(text)):
         if w in _STOP or len(w) < 2:
             continue
+        w = next((destino for origen, destino in _SINONIMOS if w.startswith(origen)), w)
         out.append(w if w.isdigit() else w[:6])  # raíz aproximada: crédito/créditos -> credit
     return out
 
@@ -334,6 +339,12 @@ def answer(question, cfg, transport=None, index=None, caso=None, historial=None)
         return REFUSAL + ' ' + SUGERENCIAS, [], 'Sin fragmentos relevantes · no se consultó el modelo'
     messages = build_messages(question, hits, caso, historial)
     text, used = _llamar(messages, cfg, transport)
+    # Los fragmentos se parecían pero no tenían la respuesta («¿qué es el interés compuesto?»): si es un concepto
+    # básico de finanzas, se da la explicación general marcada en lugar de solo rechazar.
+    if text.strip().startswith(REFUSAL[:30]) and not caso and _modo_general_permitido(question):
+        general, usado = _respuesta_general(question, cfg, transport, historial)
+        if general:
+            return general, [], f"Explicación general · {usado['label']} · {usado['model']}"
     refs = [{'title': f"[{i}] {c['source']}", 'detail': f"{c['section']} (relevancia {s:.1f})"}
             for i, (s, c) in enumerate(hits, 1)]
     return _citas_legibles(text, hits), refs, f"{used['label']} · {used['model']}"

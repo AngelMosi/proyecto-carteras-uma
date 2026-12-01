@@ -110,3 +110,17 @@ def test_reglas_vienen_de_src():
 def test_pregunta_general_no_la_intercepta_la_calculadora():
     assert T.responder('¿Por qué mi deuda es mayor que lo que me prestaron si siempre he pagado?') is None
     assert 'año en que empezó tu crédito' in T.responder('quiero mi tabla de amortizacion')
+
+
+# 9. Ajustes tras la primera evaluación con Nemotron q4 (30-nov-2026)
+def test_jubile_encuentra_las_secciones_de_pensionados():
+    hits = rag.get_index().search('Me jubilé y mi crédito FOVISSSTE sigue en UMA. ¿Qué pasa con mi pago?')
+    assert any('pension' in rag._norm(c['section'] + c['text']) for _, c in hits[:3])
+
+
+def test_rechazo_del_modelo_en_concepto_basico_pasa_a_explicacion_general():
+    respuestas = iter([rag.REFUSAL, 'El interés compuesto se calcula sobre el capital más los intereses acumulados.'])
+    tr = httpx.MockTransport(lambda req: httpx.Response(200, json={'choices': [{'message': {'content': next(respuestas)}}]}))
+    cfg = {'configured': True, 'provider': 'ollama', 'label': 'Ollama (local)', 'url': 'http://x', 'model': 'm', 'key': ''}
+    t, refs, modo = rag.answer('¿Qué es el interés compuesto?', cfg, transport=tr)
+    assert t.startswith(rag.ETIQUETA_GENERAL) and 'Explicación general' in modo

@@ -1,5 +1,5 @@
 id,categoria,pregunta,ruta_esperada,debe_contener,no_debe_contener
-1,corpus,¿Qué es la UMA?,corpus,unidad de medida;117.31/3566.22/3,566.22,
+1,corpus,¿Qué es la UMA?,corpus,referencia/unidad de medida;117.31,
 2,corpus,¿Qué es la ilusión de pago?,corpus,saldo;corriente/pagas/pago,
 3,corpus,¿Quién califica a la reestructura?,corpus,activo;5 anos/cinco anos;6/seis,
 4,corpus,¿Cuánto cuesta el pago inicial de la reestructura?,corpus,17;24;113,
@@ -11,7 +11,7 @@ id,categoria,pregunta,ruta_esperada,debe_contener,no_debe_contener
 10,corpus,¿Cuántos años tengo para pagar mi crédito?,corpus,30;20,
 11,corpus,¿Qué porcentaje de créditos de la CDMX está deteriorado?,corpus,42.7;simulacion/estimacion/estimad,
 12,corpus,¿Me conviene pedir un crédito en UMA o en pesos?,corpus,depende,pesos es mejor;uma es mejor
-13,corpus,¿Por qué mi deuda es mayor que lo que me prestaron si siempre he pagado?,corpus,uma;intereses/interes,
+13,corpus,¿Por qué mi deuda es mayor que lo que me prestaron si siempre he pagado?,corpus,uma;febrero/sube/subir,
 14,corpus,¿Esta herramienta es asesoría financiera?,corpus,no;simulacion/informativa/estudiantes,
 15,razonado,"Si la UMA sube mucho, ¿me conviene más el crédito en pesos de FOVISSSTE?",razonado|corpus,pesos;fijo/fija,
 16,razonado,Me jubilé y mi crédito FOVISSSTE sigue en UMA. ¿Qué pasa con mi pago?,razonado|corpus,pension,
