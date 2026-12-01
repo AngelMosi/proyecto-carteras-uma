@@ -113,13 +113,35 @@ def monto_por_capacidad(pago_max: float, tasa_anual: float, meses: int) -> float
     return float(pago_max * (1 - (1 + tm) ** (-meses)) / tm) if tm > 0 else float(pago_max * meses)
 
 
+def total_por_opcion(r: dict, monto_uma: float, monto_pesos: float) -> list[dict]:
+    """Cuánto pagas en total en cada opción: deja ver que «te prestan más en UMA» se paga después, año con año."""
+    filas = [{'opcion': 'Pesos (tasa fija)', 'clave': 'pesos', 'monto': monto_pesos, 'pago_inicial': r['pesos']['pago_inicial'],
+              'pago_final': r['pesos']['pago_final'], 'total_pagado': r['pesos']['total_pagado'], 'saldo_maximo': r['pesos']['saldo_maximo']}]
+    for k, nombre in (('bajo', 'UMA, si sube lo mínimo'), ('medio', 'UMA, si sube como en promedio'), ('alto', 'UMA, si sube lo máximo')):
+        u = r['uma'][k]
+        filas.append({'opcion': f"{nombre} ({u['inflacion'] * 100:.1f} % al año)", 'clave': k, 'monto': monto_uma,
+                      'pago_inicial': u['pago_inicial'], 'pago_final': u['pago_final'], 'total_pagado': u['total_pagado'],
+                      'saldo_maximo': u['saldo_maximo']})
+    return filas
+
+
+def por_que_uma_presta_mas(r: dict) -> str:
+    """Explicación en una frase, con los números del caso, de por qué en UMA prestan más que en pesos."""
+    t = {f['clave']: f for f in r['totales']}
+    return (f"En UMA te prestan más porque FOVISSSTE calcula el monto con lo que puedes pagar al inicio ({_mx(r['pago_max_inicial'])}, el 30 % de tu sueldo) "
+            f"y en UMA ese pago sube cada febrero: empiezas con {_mx(t['medio']['pago_inicial'])} y al final pagarías entre {_mx(t['bajo']['pago_final'])} "
+            f"y {_mx(t['alto']['pago_final'])} al mes. No es una conversión: el día que firmas, {_mx(r['monto_uma'])} son {r['monto_uma'] / UMA_MENSUAL_2026:,.0f} UMA "
+            f"al valor de hoy. Lo que cambia es el total: en pesos pagarías {_mx(t['pesos']['total_pagado'])}; en UMA, entre "
+            f"{_mx(t['bajo']['total_pagado'])} y {_mx(t['alto']['total_pagado'])}, según cuánto suba la UMA. Te prestan más hoy porque pagarás más pesos después.")
+
+
 # ---------------------------------------------------------------- Entrada 2: voy a pedir un crédito
 def solicitar(sueldo: float, plazo_anios: int, tasa_real: float, tasa_pesos: float, crec_sueldo: float) -> dict:
     meses = plazo_anios * 12
     pago_max = DESCUENTO_NOMINA * sueldo
     monto_uma = min(TOPE_UMA, monto_por_capacidad(pago_max, tasa_real, meses))
     monto_pesos = min(TOPE_PESOS, monto_por_capacidad(pago_max, tasa_pesos, meses))
-    return {
+    r = {
         'entrada': 'solicitar', 'pago_max_inicial': pago_max,
         'monto_uma': monto_uma, 'monto_pesos': monto_pesos,
         'tope_uma': TOPE_UMA, 'tope_pesos': TOPE_PESOS,
@@ -129,6 +151,9 @@ def solicitar(sueldo: float, plazo_anios: int, tasa_real: float, tasa_pesos: flo
         'escenarios': escenarios_uma(), 'meses': meses, 'sueldo': sueldo, 'crec_sueldo': crec_sueldo,
         'tasa_real': tasa_real, 'tasa_pesos': tasa_pesos,
     }
+    r['totales'] = total_por_opcion(r, monto_uma, monto_pesos)
+    r['por_que_uma'] = por_que_uma_presta_mas(r)
+    return r
 
 
 # ---------------------------------------------------------------- Entrada 1: ya tengo un crédito en UMA
@@ -176,7 +201,7 @@ def tengo_credito(saldo: float, monto_original: float, tasa_real: float, meses_r
     elig = elegibilidad_reestructura(situacion, antiguedad_anios, pago_por_nomina_ultimo_anio,
                                      diag['meses_vencidos'], adeudo)
     tr = trayectoria(saldo, tasa_real, meses_restantes, tasa_pesos, sueldo, crec_sueldo)
-    return {'entrada': 'tengo', 'diagnostico': diag, 'elegibilidad': elig, 'uma': tr['uma'], 'pesos': tr['pesos'],
+    return {'totales': total_por_opcion(tr, saldo, saldo), 'entrada': 'tengo', 'diagnostico': diag, 'elegibilidad': elig, 'uma': tr['uma'], 'pesos': tr['pesos'],
             'escenarios': escenarios_uma(), 'meses': meses_restantes, 'monto': saldo, 'tasa_real': tasa_real,
             'tasa_pesos': tasa_pesos, 'crec_sueldo': crec_sueldo, 'sueldo': sueldo}
 
@@ -197,7 +222,8 @@ def explicacion(r: dict) -> list[str]:
     if r['entrada'] == 'solicitar':
         t.append(f"El descuento de nómina es el 30 % de tu sueldo básico: {_mx(r['pago_max_inicial'])} al mes. Con ese pago te prestarían "
                  f"hasta unos {_mx(r['monto_uma'])} en UMA o unos {_mx(r['monto_pesos'])} en pesos (sin contar tu subcuenta de vivienda). "
-                 "En UMA te prestan más porque la tasa es menor, pero esa tasa es real: además de ella, tu deuda sube con la UMA.")
+                 "En UMA te prestan más porque tu pago sube cada año con la UMA: con el mismo pago inicial alcanza para un préstamo mayor, "
+                 "pero en total pagas más pesos (ver «¿Por qué en UMA te prestan más?»).")
         t.append(f"En pesos pagas {_mx(p['pago_inicial'])} fijos todo el plazo. En UMA pagas {_mx(medio['pago_inicial'])} el primer año y ese pago sube cada febrero.")
     else:
         t.append(f"En pesos tu pago sería fijo: {_mx(p['pago_inicial'])} al mes durante todo el plazo. "
@@ -251,5 +277,7 @@ def resumen_para_chat(r: dict) -> str:
                       f"están en pesos): en la MODALIDAD UMA (tasa real {tr}) le prestarían hasta {_mx(r['monto_uma'])} pesos; empieza pagando "
                       f"{_mx(u['medio']['pago_inicial'])} pesos al mes, el pago y el saldo suben cada febrero con la UMA y {final}. En la MODALIDAD PESOS "
                       f"(tasa fija {tp}) le prestarían hasta {_mx(r['monto_pesos'])} pesos y pagaría {_mx(p['pago_inicial'])} pesos fijos al mes. "
-                      "En UMA le prestan más porque la tasa inicial es menor, pero la deuda crece con la UMA.")
+                      "En UMA le prestan más porque su pago sube cada año con la UMA: con el mismo pago inicial alcanza para más, "
+                      f"pero en total pagaría {_mx(r['totales'][0]['total_pagado'])} pesos en la modalidad pesos y entre "
+                      f"{_mx(r['totales'][1]['total_pagado'])} y {_mx(r['totales'][3]['total_pagado'])} pesos en la modalidad UMA.")
     return ' '.join(partes)
