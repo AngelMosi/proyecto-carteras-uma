@@ -31,7 +31,7 @@ Actualizado el 1 de diciembre de 2026. Entrega: 1 de enero de 2027.
 | Producto 1 · Diagnóstico | Terminado: notebooks 01 a 03 y 05; capítulo 3 del informe |
 | Producto 2 · Modelo y escenarios | Terminado: notebooks 04 a 06; capítulo 4 del informe |
 | Producto 3 · Propuesta | Terminado: notebook 07; capítulo 5 del informe |
-| Producto 4 · Dashboard | Terminado (Daniela, `dashboard/`) y verificado contra el informe; capítulo 8. La presentación ejecutiva se expone en el coloquio y no va en el informe |
+| Producto 4 · Dashboard | Terminado (Daniela, `dashboard/`) y verificado contra el informe; capítulo 8. La presentación ejecutiva (`presentacion/`) se expone en el coloquio y no va en el informe |
 | Incidente Analítica (informe de crisis) | Terminado: notebook 08; sección 6.5 del informe |
 | Incidente Cómputo Cognitivo (PLN y asistente) | Terminado: `asistente/`, banco de 42 preguntas evaluado con el modelo real; sección 6.2 |
 | Incidente Alto Rendimiento | Tres pruebas medidas (descarga, procesos y asistente con GPU); sección 6.4 y `docs/hpc.md`. La de procesos se repitió en la laptop (12 núcleos): 6.8 veces más rápido con 8 procesos |

@@ -53,6 +53,7 @@
 | 2026-12-01 | La presentación ejecutiva (10 minutos) se expone en el coloquio como resumen y no se documenta en el informe; tampoco se hará la prueba de utilidad del asistente con personas ajenas al equipo | El tiempo del coloquio solo alcanza para un resumen; la prueba con usuarios no es requisito del problema prototípico | Angel |
 | 2026-12-01 | Dashboard verificado contra el informe: coinciden las cifras que muestra; el deterioro laboral de la CDMX, el costo por crédito que deja de estar deteriorado y el costo del paquete solo están en el informe; el hueco de cobertura de la CDMX aparece como N/D | Se regeneró el dashboard desde `data/processed` en un directorio temporal y sus datos son idénticos a los de `dashboard/index.html`; no se modificó `dashboard/` | Angel |
 | 2026-12-01 | Prueba 2 de HPC repetida en la laptop (12 núcleos) y agregada al informe con la advertencia de la base secuencial penalizada; capturas de «Mi crédito» reducidas para que quepan dos por página | Cierra el pendiente de medir con más núcleos; las eficiencias mayores que 1 se explican en lugar de ocultarse | Angel |
+| 2026-12-01 | La presentación ejecutiva (página HTML autónoma) se integra en `presentacion/`, separada de `dashboard/` y `asistente/`; se actualiza la diapositiva 5 con las mediciones de alto rendimiento vigentes (6.8× con 8 procesos y 9.5× del asistente con GPU) | La diapositiva citaba la medición de 2 núcleos (1.83×); la presentación y el informe deben dar las mismas cifras | Angel |
 
 ## Decisiones pendientes
 
