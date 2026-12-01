@@ -25,3 +25,21 @@
 /* Tabla de totales: en celular se desplaza dentro de su caja en lugar de ensanchar la página */
 .tabla-scroll { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .tabla-scroll .mini-table { min-width: 560px; }
+
+/* --- Interfaz más clara (dic-2026): modos, resumen primero, detalle desplegable y ayudas --- */
+.modos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:0 0 14px}
+.modo{display:flex;flex-direction:column;gap:4px;text-align:left;padding:14px 16px;border-radius:10px;border:1px solid var(--border);background:var(--panel);color:var(--text);font:inherit;cursor:pointer}
+.modo span{color:var(--muted);font-size:13px}
+.modo[aria-pressed="true"]{border-color:var(--yellow);box-shadow:inset 0 0 0 1px var(--yellow)}
+.modo[aria-pressed="true"] strong{color:var(--yellow)}
+.resumen{border-left:3px solid var(--yellow)}.resumen p{font-size:15.5px;line-height:1.6;margin:6px 0}
+.alerta{background:rgba(255,165,158,.1);border:1px solid rgba(255,165,158,.45);border-radius:8px;padding:10px 12px;color:#ffd2ce}
+.detalle>summary{cursor:pointer;color:var(--yellow);font-weight:600;font-size:14.5px;list-style:none}
+.detalle>summary::before{content:'▸';margin-right:8px;display:inline-block;transition:transform .15s}.detalle[open]>summary::before{transform:rotate(90deg)}
+.detalle>summary::-webkit-details-marker{display:none}.detalle[open]>summary{margin-bottom:10px}
+.lg i.punteada{background:none;border-top:2px dashed #9fb0c0;height:0;border-radius:0;vertical-align:3px}
+button.link{background:none;border:0;padding:0;color:var(--yellow);font:inherit;text-decoration:underline;cursor:pointer}
+.ayuda{display:inline-grid;place-items:center;width:17px;height:17px;margin-left:5px;border-radius:50%;border:1px solid var(--muted);color:var(--muted);font-size:11px;font-weight:700;line-height:1;cursor:help;position:relative;vertical-align:1px}
+.ayuda:hover,.ayuda:focus{color:var(--yellow);border-color:var(--yellow);outline:none}
+.ayuda:hover::after,.ayuda:focus::after{content:attr(data-tip);position:absolute;z-index:20;top:calc(100% + 8px);left:50%;transform:translateX(-50%);width:max-content;max-width:min(280px,75vw);padding:9px 11px;border-radius:8px;background:#0b141d;border:1px solid var(--yellow);color:var(--text);font-size:12.5px;font-weight:400;line-height:1.45;text-align:left;white-space:normal;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+@media(max-width:700px){.ayuda:hover::after,.ayuda:focus::after{position:fixed;top:auto;bottom:16px;left:16px;right:16px;width:auto;max-width:none;transform:none;font-size:14px}}

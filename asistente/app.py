@@ -52,8 +52,9 @@ class Tengo(Supuestos):
     meses_restantes: int = Field(..., ge=12, le=360)
     obligacion: float = Field(..., ge=500, le=500_000)
     adeudo: float = Field(0, ge=0, le=20_000_000)
-    sueldo: float = Field(..., ge=3_000, le=500_000)
+    sueldo: float = Field(..., ge=1_000, le=500_000, description='sueldo básico o pensión')
     situacion: Literal['activo', 'pensionado', 'fuera']
+    pensionado_desde: int | None = Field(None, ge=2007, le=2026, description='solo para la tabla de amortización')
     antiguedad_anios: float = Field(..., ge=0, le=30)
     pago_por_nomina_ultimo_anio: bool
 

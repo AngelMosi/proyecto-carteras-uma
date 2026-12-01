@@ -231,3 +231,34 @@ def test_api_amortizacion_acepta_pension():
     b = {'anio_inicio': 2011, 'plazo_anios': 30, 'tasa_real': 4, 'monto': 450_000, 'pensionado_desde': 2021, 'pension_hoy': 8_000}
     d = TestClient(app).post('/api/amortizacion', json=b, headers={'X-PP801': '1'}).json()
     assert d['estado_hoy'] == 'Deteriorado' and d['supuestos'] and d['filas'][-1]['situacion'] == 'Pensionado'
+
+
+# 14. Interfaz más clara (dic-2026): pensión que sigue a la UMA, aviso del pago en pesos y resumen corto
+def test_pension_crece_con_la_uma_y_no_como_el_sueldo():
+    r = C.tengo_credito(780_000, 620_000, 0.04, 150, 6_200, 45_000, 14_000, 'pensionado', 14, True, 0.064, 0.09)
+    assert r['crec_sueldo'] == pytest.approx(C.escenarios_uma()['medio']['tasa'])
+    texto = ' '.join(C.explicacion(r))
+    assert 'Si tu pensión crece 4.9 %' in texto and 'sector público' not in texto
+
+
+def test_alerta_si_el_pago_en_pesos_no_cabe_en_el_30():
+    r = C.tengo_credito(780_000, 620_000, 0.04, 150, 6_200, 45_000, 14_000, 'pensionado', 14, True, 0.064, 0.09)
+    assert r['alerta_pesos'] and '62 % de tu pensión' in r['alerta_pesos'] and '$4,200' in r['alerta_pesos']
+    activo = C.tengo_credito(300_000, 400_000, 0.04, 200, 3_000, 0, 30_000, 'activo', 8, True, 0.064, 0.09)
+    assert activo['alerta_pesos'] is None
+
+
+def test_resumen_corto_en_las_dos_entradas():
+    s = C.solicitar(30_000, 25, 0.04, 0.09, C.crecimiento_sueldo_publico())
+    assert s['resumen'].startswith('Con tu sueldo, el descuento de nómina es de $9,000') and '$2,700,000 en total' in s['resumen']
+    t = C.tengo_credito(780_000, 620_000, 0.04, 150, 6_200, 45_000, 14_000, 'pensionado', 14, True, 0.064, 0.09)
+    assert t['resumen'].startswith('Tu crédito está «Deteriorado»')
+
+
+def test_api_tengo_acepta_pension_chica_y_anio_de_pension():
+    from fastapi.testclient import TestClient
+    from asistente.app import app
+    b = {'saldo': 300_000, 'monto_original': 250_000, 'tasa_real': 4, 'meses_restantes': 120, 'obligacion': 2_500, 'adeudo': 0,
+         'sueldo': 2_500, 'situacion': 'pensionado', 'antiguedad_anios': 12, 'pago_por_nomina_ultimo_anio': True, 'pensionado_desde': 2019}
+    r = TestClient(app).post('/api/tengo', json=b, headers={'X-PP801': '1'})
+    assert r.status_code == 200 and r.json()['resumen']
