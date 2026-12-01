@@ -100,8 +100,9 @@ Lectura:
 - **Combinado (GPU y cuatro a la vez): 9.5 veces más rápido** que la versión secuencial en procesador: de 3.6 a 33.7
   preguntas por minuto.
 - Por qué la eficiencia no llega a 1: las cuatro solicitudes comparten la misma GPU y el mismo ancho de banda de
-  memoria, y una parte de cada pregunta no se paraleliza (búsqueda en las fuentes, armado del texto). Las 16 preguntas
-  que se resuelven sin modelo (cálculo, charla, rechazo) tardan milisegundos en cualquier configuración.
+  memoria, y una parte de cada pregunta no se paraleliza (búsqueda en las fuentes, armado del texto). De las 42 preguntas, 18
+  se resuelven sin modelo (9 cálculos, 2 de charla y 7 rechazos) y tardan milisegundos en cualquier configuración;
+  la aceleración viene de las 24 que sí usan el modelo.
 
 Proyección de escala (supuesto, no medido): con 33.7 preguntas por minuto, una laptop atendería unas 2 mil preguntas
 por hora. Para un servicio público con cientos de usuarios a la vez haría falta un servidor con GPU de más memoria
