@@ -74,8 +74,30 @@ Cada corrida deja en `asistente/evaluacion/resultados/` un `.csv` (pregunta por 
 (resumen): ruta correcta, contenido correcto, rechazos, **cifras que no vienen de las fuentes**, errores, segundos por
 respuesta, preguntas por minuto y memoria del modelo (GPU y total).
 
-Para la prueba de concurrencia, Ollama debe abrirse con `OLLAMA_NUM_PARALLEL` (por ejemplo 4): cierra Ollama, en
-PowerShell ejecuta `$env:OLLAMA_NUM_PARALLEL=4; ollama serve` y deja esa ventana abierta.
+### Prueba de Cómputo de Alto Rendimiento (componente cognitivo)
+
+Mide cuánto acelera el asistente con la GPU y con varias preguntas a la vez. Se hacen dos corridas, cada una con su
+etiqueta (va en el nombre del archivo de resultados):
+
+1. **GPU, 1 y 4 preguntas simultáneas.** Cierra Ollama (clic derecho en la llamita junto al reloj → *Quit Ollama*).
+   En una ventana de PowerShell, déjalo corriendo con cuatro solicitudes en paralelo:
+   ```
+   $env:OLLAMA_NUM_PARALLEL=4; ollama serve
+   ```
+   En la terminal de VS Code:
+   ```
+   python -m asistente.evaluar --hilos 1,4 --etiqueta gpu
+   ```
+   Mientras corre, en otra terminal `ollama ps` muestra cuánto del modelo está en la GPU (columna PROCESSOR).
+2. **Solo procesador, para comparar.** Cierra la ventana de `ollama serve` (Ctrl + C) y vuelve a abrirlo sin GPU:
+   ```
+   $env:OLLAMA_NUM_PARALLEL=4; $env:CUDA_VISIBLE_DEVICES="-1"; ollama serve
+   ```
+   ```
+   python -m asistente.evaluar --hilos 1,4 --etiqueta solo-cpu
+   ```
+3. Al terminar, vuelve a abrir Ollama normal. Los cuatro resultados quedan en `asistente/evaluacion/resultados/`
+   (`..._1h_gpu.md`, `..._4h_gpu.md`, `..._1h_solo-cpu.md`, `..._4h_solo-cpu.md`).
 
 ## Privacidad
 
