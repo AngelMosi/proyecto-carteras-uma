@@ -48,6 +48,7 @@
 | 2026-12-01 | En «Ya tengo un crédito», la pensión crece con la UMA (no con el sueldo del sector público) y se avisa si el pago fijo en pesos supera el 30 % del ingreso | Una pensión se actualiza con la inflación (como en `src/microsim.py`); con 6.4 % el resultado de los pensionados salía demasiado optimista | Angel |
 | 2026-12-01 | Informe de crisis (incidente de Analítica): se simula la falla sobre el modelo guardado del notebook 06 y su prueba; el atraso de 6 meses se obtiene repitiendo la microsimulación con la foto de abril de 2025 | Medir la degradación del modelo real, no de uno de juguete; la corrida repetida reproduce exactamente la cartera del notebook 05 | Angel |
 | 2026-12-01 | Decisión del incidente: opción C (continuar con salvaguardas: modelo reentrenado para datos atrasados, revisión humana, nunca usar la alerta para negar, actualizar datos); C+ con la regla mecánica solo si alcanza la revisión | La causa es el atraso de los datos, no los faltantes ni los atípicos; A deja sin detectar a más de la mitad de los casos y B a todos; C+ multiplica las falsas alertas | Angel (por confirmar con el equipo) |
+| 2026-12-01 | Prueba de HPC del componente cognitivo: banco de 42 preguntas en cuatro configuraciones (solo procesador o GPU, 1 o 4 preguntas a la vez); la de procesador usa una copia del modelo con `num_gpu 0` | Es la comparación secuencial contra paralelo que pide el incidente de Alto Rendimiento; `CUDA_VISIBLE_DEVICES=-1` no apagó la GPU en Windows y esas corridas se marcaron como descartadas | Angel |
 
 ## Decisiones pendientes
 

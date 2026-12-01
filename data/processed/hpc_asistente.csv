@@ -1,0 +1,5 @@
+configuracion,preguntas_a_la_vez,preguntas,ruta_correcta_pct,contenido_correcto_pct,cifras_sin_fuente,errores,segundos_total,preguntas_por_minuto,mediana_s_con_modelo,memoria_total_gb,memoria_gpu_gb,archivo,aceleracion_vs_cpu_1,aceleracion_paralelo,eficiencia_paralelo
+Solo procesador,1,42,100.0,100.0,0,0,707.5,3.6,30.07,5.55,0.0,2026-12-01_0203_nemotron-cpu_1h_solo-cpu.md,1.0,1.0,1.0
+Solo procesador,4,42,100.0,100.0,0,0,296.3,8.5,48.06,5.55,0.0,2026-12-01_0208_nemotron-cpu_4h_solo-cpu.md,2.39,2.39,0.6
+Con GPU,1,42,100.0,100.0,0,0,219.8,11.5,9.2,5.86,3.71,2026-12-01_0128_nemotron-3.5-bolt-e4b-artemis-q4-k-xl_1h_gpu.md,3.22,1.0,1.0
+Con GPU,4,42,100.0,100.0,0,0,74.7,33.7,11.08,5.86,3.71,2026-12-01_0129_nemotron-3.5-bolt-e4b-artemis-q4-k-xl_4h_gpu.md,9.47,2.94,0.74
