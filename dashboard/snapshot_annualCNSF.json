@@ -1,0 +1,408 @@
+{
+  "2015": {
+    "total": 3288,
+    "causas": [
+      [
+        "Reduccion del ingreso por naturaleza del empleo (trabajo estacional)",
+        29.44038929440389
+      ],
+      [
+        "Perdida de empleo del acreditado",
+        13.80778588807786
+      ],
+      [
+        "Carencia de voluntad de pago",
+        13.746958637469586
+      ],
+      [
+        "Insolvencia",
+        11.344282238442823
+      ],
+      [
+        "Negacion de pago",
+        8.819951338199514
+      ]
+    ],
+    "plazo": [
+      [
+        "UDI",
+        25.878500940455027
+      ],
+      [
+        "Salarios Minimos",
+        23.855851828638844
+      ],
+      [
+        "Pesos",
+        19.37682911833422
+      ]
+    ]
+  },
+  "2016": {
+    "total": 2649,
+    "causas": [
+      [
+        "Reduccion del ingreso por naturaleza del empleo (trabajo estacional)",
+        24.87731219328048
+      ],
+      [
+        "Insolvencia",
+        14.798036995092486
+      ],
+      [
+        "Perdida de empleo del acreditado",
+        13.439033597583993
+      ],
+      [
+        "Carencia de voluntad de pago",
+        12.646281615704039
+      ],
+      [
+        "Negacion de pago",
+        9.060022650056625
+      ]
+    ],
+    "plazo": [
+      [
+        "UDI",
+        26.080816098036056
+      ],
+      [
+        "Salarios Minimos",
+        24.023116998164983
+      ],
+      [
+        "Pesos",
+        19.872621055075438
+      ]
+    ]
+  },
+  "2017": {
+    "total": 2242,
+    "causas": [
+      [
+        "Reduccion del ingreso por naturaleza del empleo (trabajo estacional)",
+        45.27207850133809
+      ],
+      [
+        "Perdida de empleo del acreditado",
+        13.603925066904548
+      ],
+      [
+        "Negacion de pago",
+        10.972346119536128
+      ],
+      [
+        "Carencia de voluntad de pago",
+        8.96520963425513
+      ],
+      [
+        "Insolvencia",
+        6.913470115967886
+      ]
+    ],
+    "plazo": [
+      [
+        "UDI",
+        26.236349817110824
+      ],
+      [
+        "Salarios Minimos",
+        24.127456756181783
+      ],
+      [
+        "Pesos",
+        19.975629331006292
+      ]
+    ]
+  },
+  "2018": {
+    "total": 2054,
+    "causas": [
+      [
+        "Reduccion del ingreso por naturaleza del empleo (trabajo estacional)",
+        49.026290165530675
+      ],
+      [
+        "Carencia de voluntad de pago",
+        11.148977604673806
+      ],
+      [
+        "Negacion de pago",
+        10.370009737098345
+      ],
+      [
+        "Perdida de empleo del acreditado",
+        9.104186952288218
+      ],
+      [
+        "Insolvencia",
+        7.6923076923076925
+      ]
+    ],
+    "plazo": [
+      [
+        "UDI",
+        26.387221851552713
+      ],
+      [
+        "Salarios Minimos",
+        24.252042286286933
+      ],
+      [
+        "Pesos",
+        20.028713651717986
+      ]
+    ]
+  },
+  "2019": {
+    "total": 1630,
+    "causas": [
+      [
+        "Reduccion del ingreso por naturaleza del empleo (trabajo estacional)",
+        57.36196319018405
+      ],
+      [
+        "Perdida de empleo del acreditado",
+        13.987730061349692
+      ],
+      [
+        "Negacion de pago",
+        8.404907975460123
+      ],
+      [
+        "Carencia de voluntad de pago",
+        6.5030674846625764
+      ],
+      [
+        "Insolvencia",
+        4.539877300613497
+      ]
+    ],
+    "plazo": [
+      [
+        "UDI",
+        26.314884587601785
+      ],
+      [
+        "Salarios Minimos",
+        24.587910901027968
+      ],
+      [
+        "Pesos",
+        20.379102894724795
+      ]
+    ]
+  },
+  "2020": {
+    "total": 827,
+    "causas": [
+      [
+        "Reduccion del ingreso por naturaleza del empleo (trabajo estacional)",
+        53.5671100362757
+      ],
+      [
+        "Perdida de empleo del acreditado",
+        11.24546553808948
+      ],
+      [
+        "Carencia de voluntad de pago",
+        9.189842805320435
+      ],
+      [
+        "Insolvencia",
+        6.892382103990327
+      ],
+      [
+        "Preferencia por el pago hacia otras deudas",
+        6.408706166868199
+      ]
+    ],
+    "plazo": [
+      [
+        "UDI",
+        26.3713878603064
+      ],
+      [
+        "Salarios Minimos",
+        24.70403666119275
+      ],
+      [
+        "Pesos",
+        20.435243506657635
+      ]
+    ]
+  },
+  "2021": {
+    "total": 769,
+    "causas": [
+      [
+        "Reduccion del ingreso por naturaleza del empleo (trabajo estacional)",
+        48.634590377113135
+      ],
+      [
+        "Insolvencia",
+        13.52405721716515
+      ],
+      [
+        "Perdida de empleo del acreditado",
+        11.703511053315994
+      ],
+      [
+        "Carencia de voluntad de pago",
+        11.31339401820546
+      ],
+      [
+        "Preferencia por el pago hacia otras deudas",
+        5.721716514954486
+      ]
+    ],
+    "plazo": [
+      [
+        "Salarios Minimos",
+        27.821851134774658
+      ],
+      [
+        "UDI",
+        26.411896085576586
+      ],
+      [
+        "UMA",
+        23.66845629648738
+      ],
+      [
+        "Pesos",
+        20.410995306281922
+      ]
+    ]
+  },
+  "2022": {
+    "total": 879,
+    "causas": [
+      [
+        "Reduccion del ingreso por naturaleza del empleo (trabajo estacional)",
+        45.50625711035267
+      ],
+      [
+        "Carencia de voluntad de pago",
+        13.651877133105803
+      ],
+      [
+        "Insolvencia",
+        13.196814562002276
+      ],
+      [
+        "Perdida de empleo del acreditado",
+        9.897610921501707
+      ],
+      [
+        "Negacion de pago",
+        8.987485779294653
+      ]
+    ],
+    "plazo": [
+      [
+        "Salarios Minimos",
+        28.060828025477708
+      ],
+      [
+        "UDI",
+        26.443562994767206
+      ],
+      [
+        "UMA",
+        23.748709722415956
+      ],
+      [
+        "Pesos",
+        20.30186328533212
+      ]
+    ]
+  },
+  "2023": {
+    "total": 693,
+    "causas": [
+      [
+        "Reduccion del ingreso por naturaleza del empleo (trabajo estacional)",
+        34.77633477633478
+      ],
+      [
+        "Carencia de voluntad de pago",
+        19.336219336219337
+      ],
+      [
+        "Insolvencia",
+        14.14141414141414
+      ],
+      [
+        "Negacion de pago",
+        11.976911976911978
+      ],
+      [
+        "Perdida de empleo del acreditado",
+        11.3997113997114
+      ]
+    ],
+    "plazo": [
+      [
+        "Salarios Minimos",
+        28.981910082468744
+      ],
+      [
+        "UDI",
+        26.538055408371815
+      ],
+      [
+        "UMA",
+        23.939691407289175
+      ],
+      [
+        "Pesos",
+        20.038506137166078
+      ]
+    ]
+  },
+  "2024": {
+    "total": 883,
+    "causas": [
+      [
+        "Reduccion del ingreso por naturaleza del empleo (trabajo estacional)",
+        42.12910532276331
+      ],
+      [
+        "Perdida de empleo del acreditado",
+        15.51528878822197
+      ],
+      [
+        "Insolvencia",
+        15.288788221970556
+      ],
+      [
+        "Carencia de voluntad de pago",
+        8.493771234428086
+      ],
+      [
+        "Preferencia por el pago hacia otras deudas",
+        6.5685164212910525
+      ]
+    ],
+    "plazo": [
+      [
+        "Salarios Minimos",
+        29.594653812445227
+      ],
+      [
+        "UDI",
+        26.66041410414104
+      ],
+      [
+        "UMA",
+        24.11236372278169
+      ],
+      [
+        "Pesos",
+        19.620059548680114
+      ]
+    ]
+  }
+}
