@@ -9,6 +9,9 @@ Revisa en tu estado de cuenta tu saldo, tu pago y tu adeudo. Si no tienes adeudo
 ## ¿Qué hago si estoy deteriorado y soy trabajador en activo?
 Entra a tu estado de cuenta en el portal de FOVISSSTE y revisa si eres elegible a la reestructura de UMA a pesos. Si cumples, el pago inicial es de 17 mil, 24 mil o 113 mil pesos según tu grupo, la tasa fija es de 9 % y el pago será fijo.
 
+## ¿Qué pasa con mi crédito si me jubilo o me pensiono?
+Al pensionarte, el descuento ya no sale de tu sueldo: pasa a ser el 30 % de tu pensión (folleto de créditos FOVISSSTE; Acuerdo 10.02.E.2025). Como la pensión suele ser menor que el último sueldo, ese 30 % es menos dinero, mientras tu obligación en UMA sigue subiendo cada febrero. Si el descuento no alcanza la obligación, la diferencia se acumula como adeudo vencido. Por eso, en la simulación del proyecto, 64.5 % de los pensionados de la CDMX está deteriorado, frente a 22.4 % de los trabajadores en activo (estimaciones, no créditos reales). La reestructura 2026 pide ser trabajador en activo; en 2025 hubo un apoyo distinto para jubilados y pensionados. Revisa tu estado de cuenta y pregunta a FOVISSSTE si hay un programa vigente para tu caso.
+
 ## ¿Qué hago si soy pensionado y estoy deteriorado?
 La reestructura 2026 habla de trabajadores en activo, así que probablemente no aplica. En 2025 hubo un apoyo para jubilados y pensionados (seis meses sin intereses y obligación ajustada al 30 % de la pensión). Pregunta a FOVISSSTE si hay un programa vigente para tu caso.
 

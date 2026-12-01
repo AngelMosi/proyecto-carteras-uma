@@ -226,16 +226,30 @@ def explicacion(r: dict) -> list[str]:
 
 
 def resumen_para_chat(r: dict) -> str:
-    """Texto breve del caso que se le da al asistente como contexto (sin datos personales)."""
+    """Texto breve del caso que se le da al asistente como contexto (sin datos personales).
+
+    Todas las cifras van en pesos y se dice explícitamente que UMA y pesos son dos opciones distintas: con la
+    redacción anterior («monto en UMA $X; en pesos $Y») el modelo lo leía como una conversión de unidades."""
     u, p = r['uma'], r['pesos']
+    tp = f"{r['tasa_pesos'] * 100:.0f} %"
+    tr = f"{r['tasa_real'] * 100:.0f} %"
+    final = (f"al final del plazo pagaría entre {_mx(u['bajo']['pago_final'])} y {_mx(u['alto']['pago_final'])} pesos al mes, "
+             f"según si la UMA sube lo mínimo o lo máximo que ha subido")
     partes = []
     if r['entrada'] == 'tengo':
         d, e = r['diagnostico'], r['elegibilidad']
-        partes.append(f"Entrada: ya tiene un crédito en UMA. Estado: {d['estado']} ({d['meses_vencidos']:.1f} mensualidades vencidas). "
+        partes.append(f"La persona ya tiene un crédito en UMA. Estado: {d['estado']} ({d['meses_vencidos']:.1f} mensualidades vencidas). "
                       f"Califica a la reestructura 2026: {'sí' if e['cumple'] else 'no'}"
                       + ('' if e['cumple'] else ' (falla: ' + '; '.join(c['texto'] for c in e['criterios'] if not c['ok']) + ')') + '.')
+        partes.append(f"Su saldo es de {_mx(r['monto'])} pesos y le faltan {r['meses'] // 12} años. Se comparan DOS opciones para ese mismo saldo "
+                      f"(no es una conversión de unidades): si SIGUE EN UMA (tasa real {tr}), empieza pagando {_mx(u['medio']['pago_inicial'])} pesos al mes, "
+                      f"el pago y el saldo suben cada febrero con la UMA y {final}. Si PASARA A PESOS (tasa fija {tp}), pagaría "
+                      f"{_mx(p['pago_inicial'])} pesos fijos al mes todo el plazo.")
     else:
-        partes.append(f"Entrada: va a pedir un crédito. Monto estimado en UMA {_mx(r['monto_uma'])}; en pesos {_mx(r['monto_pesos'])}.")
-    partes.append(f"Plazo {r['meses'] // 12} años. Pago inicial en UMA {_mx(u['medio']['pago_inicial'])}; en pesos fijo {_mx(p['pago_inicial'])}. "
-                  f"Pago final en UMA: {_mx(u['bajo']['pago_final'])} (UMA mínima) a {_mx(u['alto']['pago_final'])} (UMA máxima).")
+        partes.append(f"La persona va a pedir un crédito a {r['meses'] // 12} años; el descuento de nómina (30 % del sueldo) es de "
+                      f"{_mx(r['pago_max_inicial'])} pesos al mes. Son DOS opciones distintas (no es una conversión de unidades; todas las cifras "
+                      f"están en pesos): en la MODALIDAD UMA (tasa real {tr}) le prestarían hasta {_mx(r['monto_uma'])} pesos; empieza pagando "
+                      f"{_mx(u['medio']['pago_inicial'])} pesos al mes, el pago y el saldo suben cada febrero con la UMA y {final}. En la MODALIDAD PESOS "
+                      f"(tasa fija {tp}) le prestarían hasta {_mx(r['monto_pesos'])} pesos y pagaría {_mx(p['pago_inicial'])} pesos fijos al mes. "
+                      "En UMA le prestan más porque la tasa inicial es menor, pero la deuda crece con la UMA.")
     return ' '.join(partes)

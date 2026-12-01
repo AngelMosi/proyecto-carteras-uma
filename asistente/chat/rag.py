@@ -63,7 +63,7 @@ SYSTEM = f'''Eres el asistente de una herramienta para personas con crédito FOV
 con palabras sencillas y un tono amable, como a alguien que apenas conoce el tema.
 Reglas:
 1. Usa SOLO la información de los FRAGMENTOS y, si existe, la sección CASO DEL USUARIO (resultado de la calculadora de la página). No uses conocimiento externo.
-2. Cita la fuente de cada dato de los FRAGMENTOS con su número entre corchetes, por ejemplo [1]. Los datos del CASO DEL USUARIO no llevan cita: preséntalos como «según tu simulación».
+2. Cita la fuente de cada dato de los FRAGMENTOS con su número entre corchetes, por ejemplo [1]. Los datos del CASO DEL USUARIO no llevan cita ni etiqueta entre corchetes: preséntalos como «según tu simulación». Todas sus cifras están en pesos; si compara UMA y pesos, son dos opciones de crédito distintas, no una conversión.
 3. Si los fragmentos no bastan para responder, di exactamente: "{REFUSAL}"
 4. Si usas un término técnico (UMA, ilusión de pago, quita, CAT...), defínelo en una frase, pero solo si su definición aparece en los fragmentos.
 5. No hagas cálculos nuevos ni inventes cifras: usa solo los números de los fragmentos o del caso. Para calcular otro caso, indica que use la calculadora «Mi crédito» de la página.
@@ -84,11 +84,16 @@ def _norm(text):
     return ''.join(c for c in unicodedata.normalize('NFKD', text.lower()) if not unicodedata.combining(c))
 
 
+# Sinónimos que la raíz de 6 letras no une: «me jubilé» debe encontrar las secciones de pensionados.
+_SINONIMOS = (('jubil', 'pensio'), ('retire', 'pensio'), ('retirad', 'pensio'))
+
+
 def tokens(text):
     out = []
     for w in re.findall(r'[a-z0-9]+', _norm(text)):
         if w in _STOP or len(w) < 2:
             continue
+        w = next((destino for origen, destino in _SINONIMOS if w.startswith(origen)), w)
         out.append(w if w.isdigit() else w[:6])  # raíz aproximada: crédito/créditos -> credit
     return out
 
@@ -334,6 +339,12 @@ def answer(question, cfg, transport=None, index=None, caso=None, historial=None)
         return REFUSAL + ' ' + SUGERENCIAS, [], 'Sin fragmentos relevantes · no se consultó el modelo'
     messages = build_messages(question, hits, caso, historial)
     text, used = _llamar(messages, cfg, transport)
+    # Los fragmentos se parecían pero no tenían la respuesta («¿qué es el interés compuesto?»): si es un concepto
+    # básico de finanzas, se da la explicación general marcada en lugar de solo rechazar.
+    if text.strip().startswith(REFUSAL[:30]) and not caso and _modo_general_permitido(question):
+        general, usado = _respuesta_general(question, cfg, transport, historial)
+        if general:
+            return general, [], f"Explicación general · {usado['label']} · {usado['model']}"
     refs = [{'title': f"[{i}] {c['source']}", 'detail': f"{c['section']} (relevancia {s:.1f})"}
             for i, (s, c) in enumerate(hits, 1)]
     return _citas_legibles(text, hits), refs, f"{used['label']} · {used['model']}"
@@ -458,4 +469,6 @@ def _citas_legibles(texto, hits):
             if nm and nm not in nombres:
                 nombres.append(nm)
         return f"(fuente: {'; '.join(nombres)})" if nombres else ''
+    # Etiquetas internas que el modelo a veces copia («[CASO DEL USUARIO]»): no significan nada para la persona.
+    texto = re.sub(r'\s*\[(?:caso del usuario|fragmentos?)\]', '', texto, flags=re.IGNORECASE)
     return re.sub(r'\[(\d+(?:\s*[,;]\s*\d+)*)\]', sub, texto)
