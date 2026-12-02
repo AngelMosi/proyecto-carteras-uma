@@ -221,3 +221,14 @@ Se genera con `python scripts/hpc_asistente.py` a partir de `asistente/evaluacio
 | `data/chatbot/corpus/*.md` | Corpus cerrado del asistente (reglas, programas y conceptos con su fuente); lo arma `scripts/construir_corpus_chatbot.py` |
 | `asistente/evaluacion/banco_preguntas.csv` | 42 preguntas con la ruta y el contenido esperados (`id`, `categoria`, `pregunta`, `ruta_esperada`, `debe_contener`, `no_debe_contener`) |
 | `asistente/evaluacion/resultados/*.csv` y `*.md` | Una corrida de `python -m asistente.evaluar`: respuesta, ruta, tiempos y resumen. Las corridas `*_gpu-sin-control` están descartadas (ver `docs/hpc.md`) |
+
+### Cálculos del capítulo 5 (`scripts/calculos_capitulo5.py`, `data/processed/capitulo5_*`)
+
+Misma corrida de referencia que los notebooks 05 a 07 (semilla 801, corte en octubre de 2026). Montos en millones de pesos en valor presente; créditos expandidos con el factor de la microsimulación.
+
+| Archivo | Una fila por | Columnas |
+|---|---|---|
+| `capitulo5_focalizada.csv` | Escenario de inflación (3, 4 y 7 %) | Créditos, costo (mdp, % del saldo, por crédito y % del costo universal), deterioro a 5 años sin y con programa, créditos que dejan de estar deteriorados y costo por cada uno, de la alternativa B focalizada con la regla de alerta; costo de B universal y de pensionados; `paquete_inicial_mdp` (B focalizada + pensionados) |
+| `capitulo5_costo_por_deterioro_evitado.csv` | Programa o alternativa (inflación de 4 %) | `costo_mdp`, `deterioro_evitado` (créditos) y `costo_por_deterioro_evitado_miles` (Tabla 38 y Figura 9 del informe) |
+| `capitulo5_poblacion_objetivo.csv` | Grupo A, B o C de la propuesta | Créditos nacionales, % de vigentes y créditos en la CDMX (Tabla 35) |
+| `capitulo5_hueco_cdmx.csv` | Ámbito (nacional, CDMX) | Créditos con problemas, sin programa reciente, % sin programa y activos en ilusión de pago sin programa |
