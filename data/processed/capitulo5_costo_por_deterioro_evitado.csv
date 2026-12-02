@@ -1,0 +1,8 @@
+clave,programa,costo_mdp,deterioro_evitado,costo_por_deterioro_evitado_miles
+uma_pesos_2019,Reestructura de UMA a pesos (2019-2024),48851.42346442588,218844.17143333334,223.22469519965045
+congelamiento_2025,Congelamiento del saldo (diciembre de 2025),15641.022117367782,17101.869633333314,914.5796601607705
+pensionados_2025,Apoyo a jubilados y pensionados (2025),1816.624665559736,177100.14226666663,10.257612683474715
+deteriorados_2026,Reestructura para créditos deteriorados (noviembre de 2026),1628.972812059053,59584.109000000004,27.339047934056595
+ampliacion_pensionados,Alternativa A: reestructura 2026 extendida a pensionados,34495.27270422417,155481.12926666666,221.86147519588124
+preventiva_activos,Alternativa B: conversión preventiva para activos en ilusión de pago,8399.426131214086,15238.767699999999,551.1880157615426
+preventiva_activos_focalizada,Alternativa B focalizada con la regla de alerta,421.16096668560607,3497.7102333333332,120.41047959660106

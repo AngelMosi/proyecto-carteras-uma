@@ -61,6 +61,7 @@ proyecto_carteras_uma/
 | `src/programas.py` | Reglas de elegibilidad y condiciones de los programas oficiales; proyección y costo | Lo usa el notebook 07 |
 | `src/hpc_cpu.py` | Evalúa los programas sobre la cartera en bloques y mide secuencial contra paralelo | `python -m src.hpc_cpu` |
 | `scripts/construir_notebook_0X.py` | Regenera los notebooks 05 a 08 desde su fuente | `python scripts/construir_notebook_05.py` |
+| `scripts/calculos_capitulo5.py` | Cálculos del capítulo 5 que no están en el notebook 07: alternativa B focalizada, paquete inicial, costo por crédito que deja de estar deteriorado, población objetivo y hueco de la CDMX (y la Figura 9) | `python scripts/calculos_capitulo5.py` |
 | `scripts/hpc_asistente.py` | Tabla y gráfica de la prueba 3 de alto rendimiento (asistente con GPU y en paralelo) | `python scripts/hpc_asistente.py` |
 | `scripts/construir_corpus_chatbot.py` | Arma el corpus del asistente en `data/chatbot/corpus/` | `python scripts/construir_corpus_chatbot.py` |
 | `scripts/capturas_interfaz.js` | Capturas del dashboard y de «Mi crédito» en `figures/capturas/` | `node scripts/capturas_interfaz.js` (con el asistente corriendo) |
