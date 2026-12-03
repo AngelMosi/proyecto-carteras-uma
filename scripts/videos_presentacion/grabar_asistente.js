@@ -1,7 +1,7 @@
-// Uso (desde scripts/video_asistente/, con el asistente en el puerto 8001 y replay_ollama.py en el 11434):
+// Uso (desde scripts/videos_presentacion/, con el asistente en el puerto 8001 y replay_ollama.py en el 11434):
 //   python -m uvicorn asistente.app:app --port 8001          (desde la raíz del repositorio)
 //   python replay_ollama.py ../../asistente/evaluacion/resultados/2026-12-01_0128_nemotron-3.5-bolt-e4b-artemis-q4-k-xl_1h_gpu.csv
-//   node grabar.js claro      y      node grabar.js oscuro
+//   node grabar_asistente.js claro      y      node grabar_asistente.js oscuro
 // Después: ffmpeg -ss <inicio> -i crudo_<tema>/*.webm -t <duracion> -c:v libx264 -crf 28 asistente_<tema>.mp4 (inicio y duración en tiempos_<tema>.json).
 // Graba la demostración del asistente («Mi crédito») en un tema: node grabar.js claro|oscuro
 const { chromium } = require('playwright');
