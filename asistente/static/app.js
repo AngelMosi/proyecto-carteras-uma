@@ -36,7 +36,8 @@ $$('.nav button').forEach(b => b.addEventListener('click', () => ir(b.dataset.vi
 $$('[data-go]').forEach(b => b.addEventListener('click', () => ir(b.dataset.go)));
 
 // ---------------------------------------------------------------- gráficas (SVG)
-const COLOR = {uma: '#f5cc54', banda: 'rgba(245,204,84,0.18)', pesos: '#8cdbac', nomina: '#9fb0c0'};
+// Los colores salen de variables CSS (tema-claro.css), así la gráfica cambia con el tema sin recalcularse.
+const COLOR = {uma: 'var(--g-uma)', banda: 'var(--g-banda)', pesos: 'var(--g-pesos)', nomina: 'var(--g-nomina)'};
 const pct = x => (x * 100).toFixed(1) + ' %';
 
 // Una sola gráfica por sección: la UMA como franja entre su subida mínima y máxima (2017-2026), su promedio como línea,
@@ -58,11 +59,11 @@ function banda(r, campo, {extra = null, refs = [], etiquetaExtra = ''} = {}) {
   g += `<text x="${W - m.r}" y="${H - 1}" text-anchor="end">años</text>`;
   const arriba = lo.map((q, i) => ({x: q.x, y: Math.max(q.y, hi[i] ? hi[i].y : q.y)}));
   const abajo = lo.map((q, i) => ({x: q.x, y: Math.min(q.y, hi[i] ? hi[i].y : q.y)}));
-  g += `<path d="${linea(arriba)} ${abajo.slice().reverse().map(q => 'L' + X(q.x).toFixed(1) + ' ' + Y(q.y).toFixed(1)).join(' ')} Z" fill="${COLOR.banda}" stroke="none"/>`;
-  refs.forEach(q => { g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(q.y)}" y2="${Y(q.y)}" stroke="#9fb0c0" stroke-dasharray="5 4"/><text x="${W - m.r - 4}" y="${Y(q.y) - 5}" text-anchor="end">${esc(q.label)}</text>`; });
-  if (ex.length) g += `<path d="${linea(ex)}" fill="none" stroke="${COLOR.nomina}" stroke-width="1.8" stroke-dasharray="6 4"/>`;
-  g += `<path d="${linea(ps)}" fill="none" stroke="${COLOR.pesos}" stroke-width="3" stroke-linejoin="round"/>`;
-  g += `<path d="${linea(md)}" fill="none" stroke="${COLOR.uma}" stroke-width="2.6" stroke-linejoin="round"/>`;
+  g += `<path d="${linea(arriba)} ${abajo.slice().reverse().map(q => 'L' + X(q.x).toFixed(1) + ' ' + Y(q.y).toFixed(1)).join(' ')} Z" style="fill:${COLOR.banda}" stroke="none"/>`;
+  refs.forEach(q => { g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(q.y)}" y2="${Y(q.y)}" style="stroke:${COLOR.nomina}" stroke-dasharray="5 4"/><text x="${W - m.r - 4}" y="${Y(q.y) - 5}" text-anchor="end">${esc(q.label)}</text>`; });
+  if (ex.length) g += `<path d="${linea(ex)}" fill="none" style="stroke:${COLOR.nomina}" stroke-width="1.8" stroke-dasharray="6 4"/>`;
+  g += `<path d="${linea(ps)}" fill="none" style="stroke:${COLOR.pesos}" stroke-width="3" stroke-linejoin="round"/>`;
+  g += `<path d="${linea(md)}" fill="none" style="stroke:${COLOR.uma}" stroke-width="2.6" stroke-linejoin="round"/>`;
   const ley = [`<span><i style="background:${COLOR.banda};outline:1px solid ${COLOR.uma}"></i>En UMA: entre lo mínimo y lo máximo que ha subido</span>`,
     `<span><i style="background:${COLOR.uma}"></i>En UMA, si sube como en promedio</span>`, `<span><i style="background:${COLOR.pesos}"></i>En pesos</span>`]
     .concat(ex.length ? [`<span><i class="punteada"></i>${esc(etiquetaExtra)}</span>`] : []).join('');
@@ -386,3 +387,18 @@ $('#form-amort').addEventListener('submit', async ev => {
   } catch (e) { err.textContent = e.message; }
   finally { btn.disabled = false; }
 });
+
+// ---------------------------------------------------------------- tema claro / oscuro (para proyectar con luz ambiental)
+function aplicarTema(t) {
+  if (t !== 'claro') t = 'oscuro';
+  document.documentElement.dataset.tema = t;
+  const b = $('#tema'); if (b) b.textContent = t === 'claro' ? '◐ Tema oscuro' : '◐ Tema claro';
+  try { localStorage.setItem('baticuenta-tema', t); } catch (e) { /* sin almacenamiento: solo esta sesión */ }
+}
+(function () {
+  let t = 'oscuro';
+  try { t = localStorage.getItem('baticuenta-tema') || 'oscuro'; } catch (e) { /* sin almacenamiento */ }
+  aplicarTema(t);
+  const b = $('#tema');
+  if (b) b.addEventListener('click', () => aplicarTema(document.documentElement.dataset.tema === 'claro' ? 'oscuro' : 'claro'));
+})();

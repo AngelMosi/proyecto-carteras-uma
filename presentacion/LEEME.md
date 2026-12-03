@@ -11,6 +11,7 @@ videos (recorrido del dashboard y del asistente) y el guion van dentro del archi
 |---|---|
 | Flechas, «Siguiente» y «Anterior» | Cambiar de diapositiva |
 | `F` o «Pantalla completa» | Pantalla completa |
+| `T` o «Tema claro / Tema oscuro» | Cambia el tema; el claro se ve mejor al proyectar con luz en la sala. La elección se recuerda en ese navegador |
 | `M` o «Secciones» | Índice de las 12 diapositivas |
 | `N` o «Guion» | Notas del orador de la diapositiva |
 | `Inicio` / `Fin` | Primera / última diapositiva |

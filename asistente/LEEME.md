@@ -57,6 +57,8 @@ python -m uvicorn asistente.app:app --port 8001  # abre http://127.0.0.1:8001
 ```
 Atajos para la demostración: `/#tengo-activo`, `/#tengo-pensionado`, `/#solicitar`, `/#asistente`.
 
+El botón «Tema claro / Tema oscuro» (arriba a la derecha) cambia los colores para proyectar con luz en la sala; los estilos del tema claro están en `static/tema-claro.css` y la elección se recuerda en el navegador.
+
 ## Evaluación (banco de preguntas)
 
 `asistente/evaluacion/banco_preguntas.csv` tiene 42 preguntas con lo que se espera de cada una: temas del corpus,
