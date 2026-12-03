@@ -1,0 +1,77 @@
+/* Tema claro para proyectar con luz ambiental (dic-2026). El tema oscuro original no cambia:
+   todo lo de este archivo aplica solo con <html data-tema="claro">. El botón «Tema» lo alterna (app.js). */
+
+/* Colores de las gráficas, por tema */
+:root { --g-uma: #f5cc54; --g-banda: rgba(245, 204, 84, .18); --g-pesos: #8cdbac; --g-nomina: #9fb0c0; }
+
+html[data-tema="claro"] {
+    color-scheme: light;
+    --background: #F3F5F8;
+    --panel: #FFFFFF;
+    --border: #B6C2D0;
+    --muted: #415266;
+    --text: #0F1C2B;
+    --yellow: #8A5D00;          /* acentos de texto: ámbar oscuro, legible sobre blanco */
+    --cyan: #126B7A;
+    --green: #11744F;
+    --red: #B42318;
+    --g-uma: #C98A00;
+    --g-banda: rgba(242, 183, 5, .24);
+    --g-pesos: #159A6A;
+    --g-nomina: #6B7B8E;
+}
+
+/* Fondo: sin el ambiente nocturno */
+html[data-tema="claro"] .environment { background: linear-gradient(160deg, #F7F9FB, #E9EEF4); }
+html[data-tema="claro"] .environment::before,
+html[data-tema="claro"] .environment::after { display: none; }
+
+/* Barra lateral: se queda oscura (marca), con sus propios colores */
+html[data-tema="claro"] .sidebar {
+    --text: #F4F7FA; --muted: #C9D5E0; --yellow: #F5CC54; --border: #3E566E;
+    color: var(--text);
+    background: #1E3348;
+}
+
+/* Tarjetas y paneles */
+html[data-tema="claro"] .panel { background: #FFFFFF; box-shadow: 0 2px 10px rgba(15, 28, 43, .08); }
+html[data-tema="claro"] .avatar { border-color: #D9A30066; background: #F2B7051A; }
+html[data-tema="claro"] .messages { scrollbar-color: #B6C2D0 transparent; }
+html[data-tema="claro"] .msg.user { border-color: #B6C2D0; background: #E6EEF6; }
+html[data-tema="claro"] .chip { color: #1F3A52; background: #EEF3F8; border-color: #C4D0DD; }
+html[data-tema="claro"] input,
+html[data-tema="claro"] .parameters select { background: #FFFFFF; border-color: #AAB7C8; color: var(--text); }
+html[data-tema="claro"] .btn { background: #F1F4F8; }
+html[data-tema="claro"] .btn.primary { color: #181b20; background: #F2B705; border-color: #D9A300; }
+html[data-tema="claro"] .path-item > span { border-color: #B6C2D0; }
+html[data-tema="claro"] .notice { background: #FFF6DB; }
+html[data-tema="claro"] .modo[aria-pressed="true"] { box-shadow: inset 0 0 0 1px var(--yellow); background: #FFF8E3; }
+
+/* Barras, insignias y tablas (proyecto.css y mi-credito.css) */
+html[data-tema="claro"] .stack { background: #DCE3EB; }
+html[data-tema="claro"] .c1 { background: #2FB37F; }
+html[data-tema="claro"] .c2 { background: #F2B705; }
+html[data-tema="claro"] .c3 { background: #E8605E; }
+html[data-tema="claro"] .c4,
+html[data-tema="claro"] .single { background: #2A9BB0; }
+html[data-tema="claro"] .pct-bad,
+html[data-tema="claro"] .msg.err,
+html[data-tema="claro"] .crit .no { color: #B42318; }
+html[data-tema="claro"] .crit .ok { color: #11744F; }
+html[data-tema="claro"] .badge.sano { background: #7FD3A8; }
+html[data-tema="claro"] .badge.ilusion { background: #F5CC54; }
+html[data-tema="claro"] .badge.deteriorado { background: #F49A93; }
+html[data-tema="claro"] .chart-box text { fill: #44546A; }
+html[data-tema="claro"] .chart-box .axis { stroke: #9AA8B8; }
+html[data-tema="claro"] .chart-box .grid { stroke: #E1E7EE; }
+html[data-tema="claro"] .mini-table th,
+html[data-tema="claro"] .mini-table td { border-bottom-color: #D6DEE7; }
+html[data-tema="claro"] .explica { background: #F5F8FB; border-color: #D6DEE7; }
+html[data-tema="claro"] .alerta { background: rgba(180, 35, 24, .06); border-color: rgba(180, 35, 24, .35); color: #8A1C14; }
+html[data-tema="claro"] .lg i.punteada { border-top-color: #6B7B8E; }
+html[data-tema="claro"] .ayuda:hover::after,
+html[data-tema="claro"] .ayuda:focus::after { background: #FFFFFF; box-shadow: 0 6px 20px rgba(15, 28, 43, .18); }
+
+/* Botón de tema (en la barra superior; funciona en ambos temas) */
+.tema-btn { margin-left: auto; margin-right: 10px; padding: 4px 10px; font-size: 12px; color: var(--text); background: transparent; border: 1px solid var(--border); border-radius: 5px; }
+.tema-btn:hover { border-color: var(--yellow); }
