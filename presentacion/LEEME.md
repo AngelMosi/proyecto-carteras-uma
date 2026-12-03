@@ -3,8 +3,14 @@
 Presentación de 10 minutos para el coloquio (Producto 4). Es un resumen del informe: no forma parte de él.
 
 ## Cómo abrirla
-Doble clic en `presentacion/index.html`. Abre en Chrome o Edge, sin internet ni instalar nada: las imágenes, los dos
-videos (recorrido del dashboard y del asistente) y el guion van dentro del archivo (7.7 MB).
+Doble clic en `presentacion/index.html`. Abre en Chrome o Edge, sin internet ni instalar nada: las imágenes, los
+videos (recorrido del dashboard y del asistente) y el guion van dentro del archivo (9.8 MB).
+
+El video del asistente (diapositiva 11) tiene una versión para cada tema y cambia junto con él; también está suelto en
+`presentacion/videos/`. Se grabó sin Nemotron: el cálculo y el rechazo corren en vivo, y la respuesta sobre la ilusión de
+pago es la salida real de Nemotron de la evaluación con GPU del 1 de diciembre, reproducida por
+`scripts/video_asistente/replay_ollama.py` y rotulada en el video como «prueba registrada». El video del dashboard
+(diapositiva 10) sigue en tema oscuro.
 
 ## Controles
 | Tecla o botón | Acción |
