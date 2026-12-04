@@ -83,3 +83,10 @@ Ver `docs/primeros_pasos.md`. Documentación de datos: `docs/diccionario_datos.m
 - Componente de Cómputo Cognitivo: página «Mi crédito» y asistente (`asistente/`)
 - Informe final: `reports/Reporte_PP801_final.pdf` (versión de entrega, 197 páginas) y `reports/Reporte_PP801_final.docx` (versión editable)
 - Repositorio completo como evidencia transversal
+
+## Licencia
+- **Código** (`src/`, `scripts/`, `asistente/`, `dashboard/`, `presentacion/`, `tests/`): licencia MIT, ver `LICENSE`.
+- **Documentos y resultados propios** (`reports/`, `docs/`, `notebooks/`, `figures/`, `data/processed/`, `data/synthetic/`): [Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Se pueden reutilizar citando al equipo.
+- **Materiales de terceros**, que conservan los términos de quien los publicó y no quedan cubiertos por estas licencias: los datos de `data/raw/` (CNSF, SNIIV, INEGI, Banxico y demás fuentes citadas en `docs/diccionario_datos.md`) y `docs/problema_prototipico_2026-2.pdf` (UNRC).
+
+Los datos de acreditados de este repositorio son simulados: no corresponden a personas reales.
