@@ -6,6 +6,7 @@ Problema Prototípico
 
 ## Ver en línea
 - Portada: https://angelmosi.github.io/proyecto-carteras-uma/
+- Guía de entregables (PDF): https://angelmosi.github.io/proyecto-carteras-uma/reports/Guia_de_entregables.pdf
 - Dashboard: https://angelmosi.github.io/proyecto-carteras-uma/dashboard/
 - Presentación ejecutiva: https://angelmosi.github.io/proyecto-carteras-uma/presentacion/
 
