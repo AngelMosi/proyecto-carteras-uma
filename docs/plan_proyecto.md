@@ -4,7 +4,7 @@ Actualizado el 1 de diciembre de 2026. Entrega: 1 de enero de 2027.
 
 ## 1. Información general
 - **Nombre**: Ciencia de datos para la gestión del riesgo en carteras hipotecarias indexadas a UMAs
-- **Equipo**: Angel (líder e integración), Daniela (datos, diagnóstico y dashboard), Diego (modelado y cómputo cognitivo), Daniel (asistente, HPC y documentación técnica)
+- **Equipo**: Angel (líder, integración y asistente con Daniel), Daniela (datos, diagnóstico y dashboard), Diego (modelado, cómputo cognitivo y redacción del reporte final), Daniel (asistente con Angel, HPC y documentación técnica)
 
 ## 2. Objetivos
 1. Diagnosticar con evidencia el comportamiento de carteras indexadas a UMA.
