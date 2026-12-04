@@ -7,10 +7,10 @@ Problema Prototípico
 ## Equipo
 | Integrante | Rol principal |
 |------------|---------------|
-| **Angel**     | Líder de Proyecto + Integración |
+| **Angel**     | Líder de Proyecto, integración y asistente (con Daniel) |
 | **Daniela**   | Datos, Diagnóstico y Dashboard |
-| **Diego**     | Modelado y Cómputo Cognitivo |
-| **Daniel**    | Asistente, HPC y Documentación técnica |
+| **Diego**     | Modelado, Cómputo Cognitivo y redacción del reporte final |
+| **Daniel**    | Asistente (con Angel), HPC y documentación técnica |
 
 ## Objetivo
 Diseñar un sistema predictivo de riesgo crediticio que permita:

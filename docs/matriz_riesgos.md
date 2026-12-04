@@ -9,7 +9,7 @@ Escala 1 (bajo) a 3 (alto). Prioridad = probabilidad × impacto. Actualizada el 
 | R3 | El modelo sobre datos sintéticos se percibe como circular | 2 | 3 | 6 | Explicar la calibración, reportar sensibilidad a los supuestos, no presentarlo como predicción real | Diego |
 | R4 | Sin datos de CDMX en mora | 3 | 2 | 6 | Calibrar y validar con cifras nacionales; presentar CDMX como segmento de la cartera simulada con la limitación declarada; pedir por transparencia beneficiarios por entidad para una comprobación local | Daniela |
 | R5 | Conclusiones anteriores erróneas quedan en el documento o el dashboard | 2 | 3 | 6 | Solo se citan los notebooks 01-03; revisión cruzada antes de entregar | Angel |
-| R6 | El panel HTML existente no coincide con las cifras corregidas | 2 | 2 | 4 | Rehacer el dashboard sobre `data/processed/` | Daniel |
+| R6 | El panel HTML existente no coincide con las cifras corregidas | 2 | 2 | 4 | Rehacer el dashboard sobre `data/processed/` | Daniela |
 | R7 | Un TFOVIS no representa a toda la cartera | 3 | 2 | 6 | Declararlo; si hay tiempo, agregar otras emisiones | Daniela |
 | R8 | Integrante sin disponibilidad en la última semana | 2 | 2 | 4 | Todo en GitHub; ninguna tarea con un solo conocedor | Angel |
 | R9 | Las tres referencias de la rúbrica no se localizan | 2 | 1 | 2 | Preguntar al profesor esta semana | Angel |
