@@ -5,12 +5,14 @@ Licenciatura en Ciencia de Datos para Negocios – 8° Semestre 2026-2
 Problema Prototípico
 
 ## Equipo
-| Integrante | Rol principal |
-|------------|---------------|
-| **Angel**     | Líder de Proyecto, integración y asistente (con Daniel) |
-| **Daniela**   | Datos, Diagnóstico y Dashboard |
-| **Diego**     | Modelado, Cómputo Cognitivo y redacción del reporte final |
-| **Daniel**    | Asistente (con Angel), HPC y documentación técnica |
+| Integrante | Rol asignado | Contribución principal |
+|------------|--------------|------------------------|
+| **Angel Monsivais Lara** | Líder e integración | Integración y asistente (con Daniel) |
+| **Daniela Ochoa Romero** | Datos y diagnóstico | Dashboard |
+| **Diego Emiliano Sixtos Genis** | Modelado y cómputo cognitivo | Redacción del reporte final |
+| **Daniel Oswaldo Jiménez Cortés** | Dashboard, alto rendimiento y documentación técnica | Asistente (con Angel) y alto rendimiento |
+
+El rol asignado es el del plan del proyecto (reporte, sección 7.4). Todos los integrantes colaboraron en todos los paquetes, como indica el propio reporte; la última columna dice quién realizó cada componente.
 
 ## Objetivo
 Diseñar un sistema predictivo de riesgo crediticio que permita:
