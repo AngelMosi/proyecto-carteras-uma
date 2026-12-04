@@ -81,7 +81,7 @@ Ver `docs/primeros_pasos.md`. Documentación de datos: `docs/diccionario_datos.m
 - Producto 3: Propuesta de intervención
 - Producto 4: Dashboard (`dashboard/index.html`, se abre en el navegador sin instalar nada); la presentación ejecutiva de 10 minutos está en `presentacion/index.html` (ver `presentacion/LEEME.md`) y se expone en el coloquio
 - Componente de Cómputo Cognitivo: página «Mi crédito» y asistente (`asistente/`)
-- Informe final: `reports/Reporte_PP801_final.pdf` (versión de entrega, 197 páginas) y `reports/Reporte_PP801_final.docx` (versión editable)
+- Informe final: `reports/Reporte_Baticuenta.pdf` (versión de entrega, 208 páginas)
 - Repositorio completo como evidencia transversal
 
 ## Licencia

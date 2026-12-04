@@ -37,7 +37,7 @@ Actualizado el 1 de diciembre de 2026. Entrega: 1 de enero de 2027.
 | Incidente Alto Rendimiento | Tres pruebas medidas (descarga, procesos y asistente con GPU); sección 6.4 y `docs/hpc.md`. La de procesos se repitió en la laptop (12 núcleos): 6.8 veces más rápido con 8 procesos |
 | Incidente Ciberseguridad | Estrategia redactada (sección 6.3 del informe) |
 | Incidente Gestión de Proyectos | Plan de recuperación redactado (capítulo 7 del informe) |
-| Informe final | `reports/Reporte_PP801_final.pdf` (entrega) y `.docx` (editable) |
+| Informe final | `reports/Reporte_Baticuenta.pdf` (entrega) |
 
 ## 6. Calendario
 | Fechas | Entregables | Responsables |
