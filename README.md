@@ -4,6 +4,11 @@
 Licenciatura en Ciencia de Datos para Negocios – 8° Semestre 2026-2  
 Problema Prototípico
 
+## Ver en línea
+- Portada: https://angelmosi.github.io/proyecto-carteras-uma/
+- Dashboard: https://angelmosi.github.io/proyecto-carteras-uma/dashboard/
+- Presentación ejecutiva: https://angelmosi.github.io/proyecto-carteras-uma/presentacion/
+
 ## Equipo
 | Integrante | Rol asignado | Contribución principal |
 |------------|--------------|------------------------|

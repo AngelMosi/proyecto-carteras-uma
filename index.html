@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Baticuenta · Equipo 5</title>
+<meta name="description" content="Ciencia de datos para la gestión del riesgo en carteras hipotecarias indexadas a UMAs (FOVISSSTE, Ciudad de México).">
+<style>
+:root{--fondo:#F6F8FA;--tarjeta:#FFFFFF;--texto:#13212F;--suave:#4A5A6A;--borde:#D9E0E7;--acento:#8A5D00;--linea:#F2B705}
+@media (prefers-color-scheme:dark){:root{--fondo:#0F1824;--tarjeta:#1B2B3A;--texto:#F4F7FA;--suave:#B5C2CF;--borde:#2E4153;--acento:#efc457;--linea:#efc457}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:48px 16px 40px}
+.eti{letter-spacing:3px;font-weight:800;font-size:13px;color:var(--acento);text-transform:uppercase}
+h1{font-size:clamp(26px,4.5vw,38px);line-height:1.2;margin:8px 0 12px;border-left:6px solid var(--linea);padding-left:14px}
+p.lead{color:var(--suave);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+a.card{display:block;background:var(--tarjeta);border:1px solid var(--borde);border-radius:12px;padding:20px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+a.card:hover,a.card:focus-visible{border-color:var(--acento);transform:translateY(-2px);outline:none}
+a.card b{display:block;font-size:19px;margin-bottom:6px}
+a.card span{color:var(--suave);font-size:15px}
+footer{margin-top:36px;color:var(--suave);font-size:14px}
+footer a{color:var(--acento)}
+</style>
+</head>
+<body>
+<main>
+<div class="eti">Problema prototípico · UNRC 2026-2</div>
+<h1>Ciencia de datos para la gestión del riesgo en carteras hipotecarias indexadas a UMAs</h1>
+<p class="lead">Caso FOVISSSTE, Ciudad de México. Equipo 5, Grupo 801 · Licenciatura en Ciencia de Datos para Negocios.</p>
+<div class="grid">
+<a class="card" href="dashboard/"><b>Dashboard</b><span>Diagnóstico de la cartera, alerta temprana y escenarios de reestructuración.</span></a>
+<a class="card" href="presentacion/"><b>Presentación ejecutiva</b><span>Las 12 diapositivas del coloquio. Flechas para avanzar; tecla T cambia el tema.</span></a>
+<a class="card" href="reports/Reporte_Baticuenta.pdf"><b>Reporte final</b><span>Documento completo en PDF.</span></a>
+<a class="card" href="https://github.com/AngelMosi/proyecto-carteras-uma"><b>Repositorio</b><span>Código, notebooks, datos procesados y documentación.</span></a>
+</div>
+<footer>Los resultados de la Ciudad de México son estimaciones de una microsimulación calibrada con fuentes oficiales, no datos de acreditados reales. Código bajo licencia MIT; documentos bajo <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>.</footer>
+</main>
+</body>
+</html>
